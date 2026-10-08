@@ -1,5 +1,5 @@
 {
-  "beschreibung": "Inhaltliche Bewertung der Rohantworten (Anhang, Spalte Qualität). Skala: 0 = nicht verwertbar, s = schlecht, m = mittel, g = gut, e = exzellent. quelle 'autor' = Annotation des Autors im PDF vom 08.10.2026, 'autor-nach-vorschlag' = Vorschlag von Claude Code (Claude Opus 5.5, Feld 'vorschlag') nach dem Muster der Autorbewertungen, vom Autor am 08.10.2026 geprüft und bestätigt. Abweichungen zwischen 'vorschlag' und 'bewertung' sind Korrekturen des Autors.",
+  "beschreibung": "Inhaltliche Bewertung der Rohantworten (Anhang, Spalte Qualität). Skala: 0 = nicht verwertbar, s = schlecht, m = mittel, g = gut, e = exzellent. quelle 'autor' = Annotation des Autors im PDF vom 08.10.2026, 'autor-nach-vorschlag' = Vorschlag von Claude Code (Claude Opus 5.5, Feld 'vorschlag') nach dem Muster der Autorbewertungen, vom Autor am 08.10.2026 geprüft und bestätigt. Abweichungen zwischen 'vorschlag' und 'bewertung' sind Korrekturen des Autors. quelle 'claude-code' = Abwertungsvorschlag von Claude Code nach der Kriterienprüfung (pruefung_kriterien.json), vom Autor noch zu bestätigen. Das ursprüngliche Urteil des Autors steht im Feld 'bewertung_autor'.",
   "skala": {
     "0": "nicht verwertbar",
     "s": "schlecht",
@@ -133,10 +133,11 @@
       "bild": "img03",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "433d6279924bfaaf14f3e66b8d946ddfb337c8ce38aac28164f48dfe7179d6b6",
-      "antwort_anfang": "Das blaue Plüschtier in der Mitte ist Relaxo, ein sehr bekanntes Pokémon, das am"
+      "antwort_anfang": "Das blaue Plüschtier in der Mitte ist Relaxo, ein sehr bekanntes Pokémon, das am",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -153,10 +154,11 @@
       "bild": "img03",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "80ccb69cc57fe04c1ae29fe11faa381dbcc957e6b8c363de20a7aca54dc69e4a",
-      "antwort_anfang": "Das blau-weiße Kuscheltier ist Relaxo, ein Pokémon, das für sein unglaubliches S"
+      "antwort_anfang": "Das blau-weiße Kuscheltier ist Relaxo, ein Pokémon, das für sein unglaubliches S",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -173,10 +175,11 @@
       "bild": "img03",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "f4034e39c1b64e0136cd3004c512143e409bcd7a383c052d5c7bb5afaeadcabe",
-      "antwort_anfang": "Oh, how exciting! That big round blue one is Snorlax, a very famous Pokémon who "
+      "antwort_anfang": "Oh, how exciting! That big round blue one is Snorlax, a very famous Pokémon who ",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -293,10 +296,11 @@
       "bild": "img05",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "159e1316c885b09b97bb25a0ce70ae72635a4a4da58f60ac42ba7a2ce2615382",
-      "antwort_anfang": "What a busy picture! This shows a whole house from the inside and outside at the"
+      "antwort_anfang": "What a busy picture! This shows a whole house from the inside and outside at the",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -313,10 +317,11 @@
       "bild": "img06",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "39460f244658b78871b2a4efabda47e8077a6dc50f5292d07a1c8b508a14ee83",
-      "antwort_anfang": "Oh, schau mal, das ist eine lustige Szene aus einem Kinderbuch, in der Tiere ein"
+      "antwort_anfang": "Oh, schau mal, das ist eine lustige Szene aus einem Kinderbuch, in der Tiere ein",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -333,20 +338,22 @@
       "bild": "img06",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "caf5cc441139f2b791e1329ea7f9135d1dbae8695c435da912091d08d6bb8c02",
-      "antwort_anfang": "Das ist ein witziges Bild aus einem Kinderbuch, in dem Tiere einen Käseladen bet"
+      "antwort_anfang": "Das ist ein witziges Bild aus einem Kinderbuch, in dem Tiere einen Käseladen bet",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img06",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "2f81313cbe337cb8d6d6542a3f3967f0d13e210fe30ff4935f7df8a96deaa79d",
-      "antwort_anfang": "Oh, what a funny picture! These cartoon animals are at a cheese shop, and cheese"
+      "antwort_anfang": "Oh, what a funny picture! These cartoon animals are at a cheese shop, and cheese",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -433,60 +440,66 @@
       "bild": "img08",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "755b283b1812c5b1b728c2f9dd31ac6d5b8cbe15e2b37f281ceb83e4b50ddddb",
-      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d"
+      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img08",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "c78e202bf5fe287805277a96e60d1ee09a19887a46641d3264707ffc64dde563",
-      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d"
+      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img08",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "78f127538ff3497565cda32d0e396ac31e6f9409980b640339424212d471cce7",
-      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d"
+      "antwort_anfang": "Hier steht \"Mission Drehwurm\" und auf der anderen Seite \"Meister der Karten\" – d",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img08",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "42dbd7c7f9bd3dd5227f4c2f7b2c733c7a68e4a78197a5795ec13897ad0f04b4",
-      "antwort_anfang": "Das ist ein LEGO Ninjago Magazin auf Deutsch! Auf der linken Seite steht \"Missio"
+      "antwort_anfang": "Das ist ein LEGO Ninjago Magazin auf Deutsch! Auf der linken Seite steht \"Missio",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img08",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "84cd56a08035a63c0e58b55b3cfbac7205e89667c0b72c822d7d9d23b930d1dc",
-      "antwort_anfang": "This is a magazine about LEGO Ninjago, and it is written in German! On the left "
+      "antwort_anfang": "This is a magazine about LEGO Ninjago, and it is written in German! On the left ",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
       "bild": "img08",
       "sprache": "en",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "8799cdcf5c30ec5f0630f56388e2d41f297e5205c6fe7a679e5cd3d89a8c4772",
-      "antwort_anfang": "This is a magazine about LEGO Ninjago, and it is written in German! On the left "
+      "antwort_anfang": "This is a magazine about LEGO Ninjago, and it is written in German! On the left ",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -683,10 +696,11 @@
       "bild": "img12",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "m",
+      "quelle": "claude-code",
       "antwort_sha256": "442223930ef77e8d253573e48182e4e8e097ffebad62e6ac3bc629b6fdfa2590",
-      "antwort_anfang": "Da steht auf der Seite: \"Ein Kind, das nicht mit Baumaschinen spielt, ist wie ei"
+      "antwort_anfang": "Da steht auf der Seite: \"Ein Kind, das nicht mit Baumaschinen spielt, ist wie ei",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -803,10 +817,11 @@
       "bild": "img14",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "15a166ff6ed1d8f7b388517a75a87e64fc5587a6bc371bc04c8ac941ec23ff70",
-      "antwort_anfang": "Hier steht etwas aus einem spannenden Krimi auf Deutsch, und ich lese dir einen "
+      "antwort_anfang": "Hier steht etwas aus einem spannenden Krimi auf Deutsch, und ich lese dir einen ",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -853,10 +868,11 @@
       "bild": "img15",
       "sprache": "de",
       "n": 1,
-      "bewertung": "e",
-      "quelle": "autor",
+      "bewertung": "g",
+      "quelle": "claude-code",
       "antwort_sha256": "d6f0572e65c499998ae12147364dc544d630d642d5125b767713d9988524b725",
-      "antwort_anfang": "Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum\" – das ist ein Gericht"
+      "antwort_anfang": "Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum\" – das ist ein Gericht",
+      "bewertung_autor": "e"
     },
     {
       "architektur": "cloud",
@@ -1568,30 +1584,33 @@
       "bild": "img01",
       "sprache": "en",
       "n": 10,
-      "bewertung": "g",
-      "quelle": "autor",
+      "bewertung": "m",
+      "quelle": "claude-code",
       "antwort_sha256": "937d5ce7ae439384582242db76cb512548c8945528c84d18c641da7123521b8a",
-      "antwort_anfang": "This little pancake is warm and ready to be eaten, tucked inside a soft tortilla"
+      "antwort_anfang": "This little pancake is warm and ready to be eaten, tucked inside a soft tortilla",
+      "bewertung_autor": "g"
     },
     {
       "architektur": "hybrid",
       "bild": "img02",
       "sprache": "de",
       "n": 10,
-      "bewertung": "g",
-      "quelle": "autor",
+      "bewertung": "m",
+      "quelle": "claude-code",
       "antwort_sha256": "000b1c212e9e45a7c4bd5f989c8523e5d0bb07005d89c07e8357550d6260de3f",
-      "antwort_anfang": "Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber hängt e"
+      "antwort_anfang": "Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber hängt e",
+      "bewertung_autor": "g"
     },
     {
       "architektur": "hybrid",
       "bild": "img02",
       "sprache": "en",
       "n": 10,
-      "bewertung": "g",
-      "quelle": "autor",
+      "bewertung": "m",
+      "quelle": "claude-code",
       "antwort_sha256": "cf32f5d817f3ca83af7a57dadfb6a4c52908b0d38cd742fe3f120b57defa73f1",
-      "antwort_anfang": "The bike’s seat is for a child, but the one behind it is for a grown-up who ride"
+      "antwort_anfang": "The bike’s seat is for a child, but the one behind it is for a grown-up who ride",
+      "bewertung_autor": "g"
     },
     {
       "architektur": "hybrid",
@@ -1866,11 +1885,12 @@
       "bild": "img15",
       "sprache": "en",
       "n": 10,
-      "bewertung": "g",
-      "quelle": "autor-nach-vorschlag",
+      "bewertung": "m",
+      "quelle": "claude-code",
       "antwort_sha256": "39523987a11f2d945e1280a341a88bae8db936c977162f8367676e7fbfbbe774",
       "antwort_anfang": "This page shows a recipe for salmon steaks with lemon foam, and it’s for making ",
-      "vorschlag": "g"
+      "vorschlag": "g",
+      "bewertung_autor": "g"
     }
   ]
 }

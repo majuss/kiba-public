@@ -317,6 +317,7 @@ def write_answer_table(records: list[dict], arch: str, out_dir: Path,
     distinct_total = sum(len({r.get("response_text") for r in g})
                          for g in groups.values())
     truncated = distinct_total > sample * len(groups)
+    all_distinct = distinct_total == len(runs)
 
     lines: list[str] = []
     any_cut = False
@@ -367,6 +368,9 @@ def write_answer_table(records: list[dict], arch: str, out_dir: Path,
         caption += (f" Je Bild und Sprache sind höchstens {sample} Antworten "
                     f"abgedruckt. Der vollständige Wortlaut aller Läufe steht in "
                     f"den Rohdaten (Abschnitt~\\ref{{sec:primaerdaten}}).")
+        if all_distinct:
+            caption += (f" Da jede Antwort nur einmal auftrat, sind es die Läufe 1 "
+                        f"bis {sample} in dieser Reihenfolge.")
 
     if any_cut:
         caption += (f" Antworten mit mehr als {MAX_ANSWER_CHARS} Zeichen sind "
@@ -387,6 +391,104 @@ def write_answer_table(records: list[dict], arch: str, out_dir: Path,
     print(f"  {path.name}: {len(runs)} Läufe, {len(groups)} Gruppen, "
           f"{distinct_total} verschiedene Antworten{note}")
     return path
+
+
+# --------------------------------------------------------------------------
+# Befunde der Kriterienpruefung
+# --------------------------------------------------------------------------
+
+CRITERIA_FILE = RATING_FILE.parent / "pruefung_kriterien.json"
+CRITERIA_ARCH = ["cloud", "hybrid", "edge-qwen3", "edge-qwen2"]
+
+
+def criteria_head(caption: str, label: str) -> str:
+    header = (r"\textbf{Antwort} & \textbf{Art} & \textbf{Befund und Beleg} & "
+              r"\textbf{Urteil} \\")
+    return "\n".join([
+        r"% Automatisch erzeugt von bench/make_appendix.py -- nicht von Hand aendern.",
+        r"\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.17\textwidth}"
+        r">{\raggedright\arraybackslash}p{0.09\textwidth}"
+        r">{\raggedright\arraybackslash}p{0.45\textwidth}"
+        r">{\raggedright\arraybackslash}p{0.165\textwidth}@{}}",
+        r"\caption{" + caption + "}",
+        r"\label{tab:" + label + r"} \\",
+        r"\toprule", header, r"\midrule", r"\endfirsthead",
+        r"\multicolumn{4}{@{}l}{\small\itshape Fortsetzung von "
+        r"Tabelle~\ref{tab:" + label + r"}} \\",
+        r"\toprule", header, r"\midrule", r"\endhead",
+        r"\midrule",
+        r"\multicolumn{4}{r@{}}{\small\itshape Fortsetzung auf der nächsten Seite} \\",
+        r"\endfoot", r"\bottomrule", r"\endlastfoot", "",
+    ])
+
+
+def beleg_tex(beleg: str) -> str:
+    """Beleg als Text, URLs als \\url, damit sie umbrechen."""
+    parts = []
+    for part in [b.strip() for b in (beleg or "").split(",") if b.strip()]:
+        parts.append(r"\url{" + part + "}" if part.startswith("http")
+                     else tex_escape(part))
+    return ", ".join(parts)
+
+
+def write_criteria_table(out_dir: Path) -> Path | None:
+    """Alle Befunde und Hinweise der Kriterienpruefung, eine Zeile je Befund.
+
+    Antworten ohne Befund und Antworten in Wiederholungsschleife oder
+    Zeichenzerfall stehen nicht einzeln in der Tabelle. Die Beschriftung nennt
+    ihre Zahl, damit die Liste nicht als vollstaendige Bewertung erscheint.
+    """
+    if not CRITERIA_FILE.is_file():
+        return None
+    data = json.loads(CRITERIA_FILE.read_text(encoding="utf-8"))
+    ratings = json.loads(RATING_FILE.read_text(encoding="utf-8"))["bewertungen"]
+    by_sha = {(b["architektur"], b["antwort_sha256"]): b for b in ratings}
+
+    rows: list[str] = []
+    listed = 0
+    for arch in CRITERIA_ARCH:
+        checks = sorted((p for p in data["pruefungen"] if p["architektur"] == arch
+                         and (p["befunde"] or p["hinweise"])),
+                        key=lambda p: (p["bild"], p["sprache"], p.get("lauf") or 0))
+        for p in checks:
+            listed += 1
+            short = ARCH_SHORT_CRIT.get(arch, arch)
+            first = rf"{short} {p['bild']} {p['sprache']}"
+            if p.get("lauf"):
+                first += rf"\newline Lauf {p['lauf']}"
+            b = by_sha.get((arch, p["antwort_sha256"]), {})
+            value = RATING_LABEL.get(b.get("bewertung", ""), "")
+            if b.get("quelle") == "claude-code" and b.get("bewertung_autor"):
+                verdict = (RATING_LABEL[b["bewertung_autor"]] + r" $\rightarrow$ "
+                           + value + "*")
+            else:
+                verdict = value
+            items = ([("Befund", f) for f in p["befunde"]]
+                     + [("Hinweis", f) for f in p["hinweise"]])
+            for i, (art, f) in enumerate(items):
+                cell = rf"\textit{{{f['kriterium']}:}} {tex_escape(f['detail'])}"
+                if f.get("beleg"):
+                    cell += rf"\newline{{\footnotesize Beleg: {beleg_tex(f['beleg'])}}}"
+                rows.append(f"{first if i == 0 else ''} & {art} & {cell} & "
+                            f"{verdict if i == 0 else ''} \\\\")
+            rows.append(r"\addlinespace")
+
+    total = len(data["pruefungen"])
+    caption = (f"Befunde der Kriterienprüfung. Aufgeführt sind {listed} der {total} "
+               r"bewerteten Antworten, die übrigen sind ohne Befund oder nicht "
+               r"lesbar. \textit{Befund} heißt, die Antwort gilt als nicht "
+               r"semantisch korrekt. \textit{Hinweis} heißt, die Stelle ist "
+               r"ungenau, begründet nach der Regel aber keinen Befund. Vorbereitet von "
+               r"Claude Code, mit * markierte Urteile sind Vorschläge.")
+    lines = [criteria_head(caption, "kriterien_befunde")] + rows + [r"\end{longtable}", ""]
+    path = out_dir / "kriterien_befunde.tex"
+    path.write_text("\n".join(lines), encoding="utf-8")
+    print(f"  {path.name}: {listed} Antworten mit Befund oder Hinweis")
+    return path
+
+
+ARCH_SHORT_CRIT = {"cloud": "Cloud", "hybrid": "On-Prem.",
+                   "edge-qwen3": "Qwen3-2B", "edge-qwen2": "Qwen2-2B"}
 
 
 # --------------------------------------------------------------------------
@@ -792,7 +894,7 @@ def validate(paths: list[Path]) -> list[str]:
             if line.strip().startswith("%"):
                 continue
             stripped = re.sub(
-                r"\\(?:label|ref|input|texttt|includegraphics)"
+                r"\\(?:label|ref|input|texttt|includegraphics|url)"
                 r"(?:\[[^\]]*\])?\{[^}]*\}", "", line)
             for ch in ("_", "#"):
                 if re.search(r"(?<!\\)" + re.escape(ch), stripped):
@@ -847,6 +949,9 @@ def main() -> int:
             print(f"  antworten_{arch}.tex: Platzhalter (keine Laeufe)")
         written.append(path)
 
+    crit = write_criteria_table(args.out)
+    if crit is not None:
+        written.append(crit)
     written.append(write_latency_table(records, args.out))
     written.append(write_series_table(records, args.files, args.out))
     written.append(write_image_table(records, args.out))

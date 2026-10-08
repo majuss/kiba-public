@@ -36,7 +36,9 @@ und jede Zeile der Rohdaten enthält die SHA-256 der verwendeten Bilddatei.
 | `bench/pronunciation.py` | Aussprachekorrekturen für Piper, Stand der Messung | Kapitel 5 |
 | `bench/check_prompts.py` | prüft vor jedem Lauf, dass alle Quellen wortgleich denselben Prompt nutzen | Kapitel 4 |
 | `bench/results/*_20260910_*`, `*_20260914_*` | die vier Messreihen der Arbeit, je Lauf eine JSON-Zeile, dazu `_env.json` mit Softwareständen und Prüfsummen und `_antworten.txt` zum Lesen | Kapitel 6, Anhang |
-| `bench/results/bewertung_qualitaet.json` | inhaltliches Urteil des Autors je Antwort | Abschnitt Inhaltliche Bewertung |
+| `bench/results/bewertung_qualitaet.json` | Gesamturteil des Autors je Antwort, Abwertungsvorschläge von Claude Code mit `quelle: claude-code` und dem ursprünglichen Urteil in `bewertung_autor` | Abschnitt Inhaltliche Bewertung |
+| `bench/results/pruefung_kriterien.json` | Einzelkriterien je bewerteter Antwort: formale Verwertbarkeit, Antwortsprache, Befunde und Hinweise mit Beleg, semantisch korrekt ja/nein. Vorbereitet von Claude Code, vom Autor zu bestätigen | Abschnitt Inhaltliche Bewertung, Anhang |
+| `bench/results/stift_protokoll_202608_202609.jsonl` | Zeitmarken des Stifts aus der Erprobung: Zeit vom Tastendruck bis zur Sprachausgabe und Serveranteile je Anfrage | Abschnitt Wartezeit am Gerät |
 | `bench/results/energie_20260915_*`, `edge_qwen3vl_20260915_energie*` | Energiemessung am Edge-PoC mit vollständiger Zeitreihe | Abschnitt Energiebedarf |
 | `bench/results/stift_strom_202609.json` | Stromaufnahme des Stifts je Betriebszustand | Abschnitt Energiebedarf |
 | `bench/results/audiodauer_*.json` | Wiedergabedauer jeder Antwort | Akkulaufzeit |
@@ -44,6 +46,7 @@ und jede Zeile der Rohdaten enthält die SHA-256 der verwendeten Bilddatei.
 | `bench/results/kontrolle_cpu_20260915.jsonl` | Kontrollversuch ohne Beschleuniger | Ursachenanalyse Edge |
 | `bench/summarize.py`, `bench/responses.py` | Mediane, Spannweiten und Antworttexte | Kapitel 6 |
 | `bench/textqualitaet.py` | formale Verwertbarkeit der Antworten | Kapitel 6 |
+| `bench/stift_latenz.py` | Median, 90. Perzentil und Anteil über 5 s der Wartezeit am Gerät | Kapitel 6 |
 | `bench/make_appendix.py` | erzeugt die Tabellen des Anhangs | Anhang |
 | `bench/akku_szenarien.py`, `bench/audio_dauer.py` | Modellrechnung der Akkulaufzeit | Kapitel 6 |
 | `bench/messe_energie.py`, `bench/plot_energie.py` | Energiemessung und ihre Abbildung | Kapitel 6 |
@@ -59,6 +62,7 @@ python3 summarize.py results/*_20260910_*.jsonl results/*_20260914_*.jsonl --com
 python3 responses.py results/hybrid_*.jsonl --unique --lang de
 python3 textqualitaet.py --selbsttest
 python3 check_prompts.py
+python3 stift_latenz.py results/stift_protokoll_202608_202609.jsonl
 ```
 
 Die Tabellen und Abbildungen der Arbeit entstehen direkt aus den Rohdaten.
