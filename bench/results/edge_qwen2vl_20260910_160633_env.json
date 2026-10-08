@@ -1,0 +1,33 @@
+{
+  "timestamp_utc": "2026-09-10T14:06:26.700055+00:00",
+  "hostname": "kiba-cm",
+  "kernel": "6.18.39+rpt-rpi-2712",
+  "machine": "aarch64",
+  "python_version": "3.13.5",
+  "hailort_python_version": "5.1.1",
+  "hailo_h10_all_version": "5.1.1",
+  "hailortcli_identify": "Executing on device: 0001:01:00.0\nIdentifying board\nControl Protocol Version: 2\nFirmware Version: 5.1.1 (release,app)\nLogger Version: 0\nDevice Architecture: HAILO10H",
+  "hef_path": "/home/majuss/kiba-bench/models/Qwen2-VL-2B-Instruct.hef",
+  "hef_sha256": "ae02a43fd4cf62ae3da4b6535cc0e2827c214635da34d4053914d9e70924a751",
+  "hef_bytes": 2344333123,
+  "prompt_sha256": {
+    "de": "d1b2b7e0de11818fdd3470667ec0f0f6411e545fd855486590c497bef529f33f",
+    "en": "94d56716b163565c2bfb17007a53b6f0dbe65e02c9e5d30637ee086131a77160"
+  },
+  "tts_model": "de_DE-thorsten-medium",
+  "tts_model_sha256": "7e64762d8e5118bb578f2eea6207e1a35a8e0c30595010b666f983fc87bb7819",
+  "tts_sample_rate": 22050,
+  "tts_synthesis_config": {
+    "length_scale": 0.9,
+    "noise_scale": 0.75,
+    "noise_w_scale": 0.9
+  },
+  "model_load_s": 9.937133269000014,
+  "input_frame_shape": [
+    336,
+    336,
+    3
+  ],
+  "input_frame_format_order": "FormatOrder.NHWC",
+  "input_frame_format_type": "uint8"
+}

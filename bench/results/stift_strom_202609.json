@@ -1,0 +1,14 @@
+{
+  "beschreibung": "Stromaufnahme des Stift-Prototyps (XIAO ESP32-S3 Sense, OV3660, MAX98357A) im Akkubetrieb, Einzelablesungen des Autors",
+  "mitgeteilt": "2026-09-27",
+  "messgeraet": "Fluke 115, Messbereich 6,000 A DC (Auflösung 0,001 A, Genauigkeit ±(1,0 % + 3 Digits))",
+  "anordnung": "Multimeter in Reihe zur Akkuversorgung; Spannung einmalig abgelesen und als konstant angenommen",
+  "spannung_v": 3.94,
+  "zustaende": {
+    "deep_sleep": {"strom_a": 0.030, "hinweis": "Kamera und Verstärker bleiben versorgt (keine Abschaltung vorhanden)"},
+    "wach_leerlauf": {"strom_a": 0.120, "hinweis": "wach, WLAN verbunden, keine Übertragung oder Wiedergabe; Wert als ca. angegeben"},
+    "anfrage": {"strom_a": 0.200, "hinweis": "WLAN aktiv und Wiedergabe über den Lautsprecher"}
+  },
+  "akku": {"typ": "18650 Li-Ion", "nennkapazitaet_mah": 3500},
+  "nicht_erfasst": "zeitlicher Stromverlauf (keine Aufzeichnung), Einschaltspitzen, Anteil einzelner Bauteile"
+}

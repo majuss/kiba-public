@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+*.bak
+# Werkzeug für die Energiemessung, wird lokal gebaut (siehe README)
+bench/tools/
+# Ausgabe der Generatoren ohne KIBA_THESIS
+out/
+# Bildsatz der Arbeit: liegt lokal unter images/, ist aber nicht veröffentlicht
+images/

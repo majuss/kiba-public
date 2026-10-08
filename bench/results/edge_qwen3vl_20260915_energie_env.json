@@ -1,0 +1,25 @@
+{
+  "timestamp_utc": "2026-09-15T08:33:07.938602+00:00",
+  "hostname": "kiba-cm",
+  "kernel": "6.18.39+rpt-rpi-2712",
+  "machine": "aarch64",
+  "python_version": "3.13.5",
+  "hailort_python_version": "5.3.0",
+  "hailo_h10_all_version": null,
+  "hailortcli_identify": "Executing on device: pci/0001:01:00.0\nIdentifying board\nControl Protocol Version: 2\nFirmware Version: 5.3.0 (release,app)\nLogger Version: 0\nDevice Architecture: HAILO10H",
+  "hef_path": "models/Qwen3-VL-2B-Instruct.hef",
+  "hef_sha256": "3e302b1d0bdc4beaf4ff982cb34f18bc957d3acd1e20e275eb0dd3536b3043a7",
+  "hef_bytes": 3185773502,
+  "prompt_sha256": {
+    "de": "d1b2b7e0de11818fdd3470667ec0f0f6411e545fd855486590c497bef529f33f",
+    "en": "94d56716b163565c2bfb17007a53b6f0dbe65e02c9e5d30637ee086131a77160"
+  },
+  "model_load_s": 8.23609842899998,
+  "input_frame_shape": [
+    288,
+    512,
+    3
+  ],
+  "input_frame_format_order": "FormatOrder.NHWC",
+  "input_frame_format_type": "uint8"
+}

@@ -1,0 +1,2512 @@
+Antworttexte: hybrid_qwen3vl_20260910_161146.jsonl
+Architektur : hybrid
+Modell      : Qwen3-VL-8B-Instruct
+==============================================================================
+
+[img01_alltag_einfach_.jpg] de warmup
+  60 tok  ·  1.35 s  ·  Audio 1.22 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 1
+  60 tok  ·  1.32 s  ·  Audio 1.18 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 2
+  60 tok  ·  1.32 s  ·  Audio 1.16 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 3
+  60 tok  ·  1.31 s  ·  Audio 1.18 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 4
+  60 tok  ·  1.32 s  ·  Audio 1.16 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 5
+  60 tok  ·  1.31 s  ·  Audio 1.16 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 6
+  60 tok  ·  1.32 s  ·  Audio 1.19 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 7
+  60 tok  ·  1.32 s  ·  Audio 1.16 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 8
+  60 tok  ·  1.33 s  ·  Audio 1.18 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 9
+  60 tok  ·  1.32 s  ·  Audio 1.19 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] de rep 10
+  60 tok  ·  1.32 s  ·  Audio 1.16 s
+  Das ist ein kleiner, goldbrauner Kuchen, der auf einem Teller liegt und
+  warm duftet – er ist perfekt zum Essen, wenn man Hunger hat. Man kann ihn
+  mit Honig oder Marmelade belegen, und er macht den Tag noch schöner.
+
+[img01_alltag_einfach_.jpg] en warmup
+  60 tok  ·  1.32 s  ·  Audio 1.04 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 1
+  60 tok  ·  1.31 s  ·  Audio 1.00 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 2
+  60 tok  ·  1.31 s  ·  Audio 1.00 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 3
+  60 tok  ·  1.30 s  ·  Audio 1.03 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 4
+  60 tok  ·  1.31 s  ·  Audio 1.02 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 5
+  60 tok  ·  1.32 s  ·  Audio 1.04 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 6
+  60 tok  ·  1.32 s  ·  Audio 1.05 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 7
+  60 tok  ·  1.31 s  ·  Audio 1.00 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 8
+  60 tok  ·  1.31 s  ·  Audio 1.02 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 9
+  60 tok  ·  1.31 s  ·  Audio 1.01 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img01_alltag_einfach_.jpg] en rep 10
+  60 tok  ·  1.31 s  ·  Audio 1.02 s
+  This little pancake is warm and ready to be eaten, tucked inside a soft
+  tortilla like a cozy hug. It’s made with love, probably in a kitchen where
+  someone smiled while flipping it, and it’s waiting to be shared with
+  someone who’ll enjoy its gentle crunch and sweet taste.
+
+[img02_alltag_komplex_.jpg] de warmup
+  95 tok  ·  1.72 s  ·  Audio 1.44 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 1
+  95 tok  ·  1.67 s  ·  Audio 1.41 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 2
+  95 tok  ·  1.68 s  ·  Audio 1.38 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 3
+  95 tok  ·  1.67 s  ·  Audio 1.38 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 4
+  95 tok  ·  1.68 s  ·  Audio 1.41 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 5
+  95 tok  ·  1.68 s  ·  Audio 1.37 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 6
+  95 tok  ·  1.68 s  ·  Audio 1.39 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 7
+  95 tok  ·  1.69 s  ·  Audio 1.37 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 8
+  95 tok  ·  1.70 s  ·  Audio 1.43 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 9
+  95 tok  ·  1.68 s  ·  Audio 1.37 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] de rep 10
+  95 tok  ·  1.69 s  ·  Audio 1.39 s
+  Das Fahrrad hat einen Sitz, der für zwei Kinder gemacht ist, und darüber
+  hängt ein Kasten voller bunter Aufkleber – vielleicht hat jemand dort
+  seine Lieblingsbilder oder Erinnerungen an Reisen oder Freunde angebracht.
+  Man kann sich vorstellen, wie es einmal ein Abenteuer war, als jemand mit
+  diesem Fahrrad durch die Gegend gefahren ist und dabei viele neue Dinge
+  entdeckt hat.
+
+[img02_alltag_komplex_.jpg] en warmup
+  60 tok  ·  1.32 s  ·  Audio 1.17 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 1
+  60 tok  ·  1.32 s  ·  Audio 1.13 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 2
+  60 tok  ·  1.32 s  ·  Audio 1.13 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 3
+  60 tok  ·  1.32 s  ·  Audio 1.14 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 4
+  60 tok  ·  1.32 s  ·  Audio 1.12 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 5
+  60 tok  ·  1.31 s  ·  Audio 1.13 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 6
+  60 tok  ·  1.32 s  ·  Audio 1.14 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 7
+  60 tok  ·  1.31 s  ·  Audio 1.12 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 8
+  60 tok  ·  1.32 s  ·  Audio 1.12 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 9
+  60 tok  ·  1.32 s  ·  Audio 1.13 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img02_alltag_komplex_.jpg] en rep 10
+  60 tok  ·  1.32 s  ·  Audio 1.14 s
+  The bike’s seat is for a child, but the one behind it is for a grown-up
+  who rides with them—like a cozy little car on wheels. The green box above
+  holds memories, maybe stickers from trips, and the tools under the table
+  are for fixing things, not for racing.
+
+[img03_alltag_mittel_.jpg] de warmup
+  73 tok  ·  1.48 s  ·  Audio 1.19 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 1
+  73 tok  ·  1.45 s  ·  Audio 1.14 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 2
+  73 tok  ·  1.45 s  ·  Audio 1.13 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 3
+  73 tok  ·  1.45 s  ·  Audio 1.18 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 4
+  73 tok  ·  1.46 s  ·  Audio 1.14 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 5
+  73 tok  ·  1.45 s  ·  Audio 1.13 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 6
+  73 tok  ·  1.45 s  ·  Audio 1.14 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 7
+  73 tok  ·  1.45 s  ·  Audio 1.13 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 8
+  73 tok  ·  1.45 s  ·  Audio 1.16 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 9
+  73 tok  ·  1.45 s  ·  Audio 1.13 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] de rep 10
+  73 tok  ·  1.44 s  ·  Audio 1.14 s
+  Das Plüschtier da auf dem Sofa ist ein sanfter Träumer, der immer bereit
+  ist, jemandem eine warme Umarmung zu geben. Manchmal schläft es sogar,
+  wenn man ihm eine Geschichte vorsagt, und dann träumt es von Abenteuern,
+  die es noch nie erlebt hat.
+
+[img03_alltag_mittel_.jpg] en warmup
+  53 tok  ·  1.24 s  ·  Audio 1.10 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 1
+  53 tok  ·  1.24 s  ·  Audio 1.06 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 2
+  53 tok  ·  1.25 s  ·  Audio 1.08 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 3
+  53 tok  ·  1.25 s  ·  Audio 1.08 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 4
+  53 tok  ·  1.25 s  ·  Audio 1.06 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 5
+  53 tok  ·  1.24 s  ·  Audio 1.06 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 6
+  53 tok  ·  1.25 s  ·  Audio 1.06 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 7
+  53 tok  ·  1.25 s  ·  Audio 1.09 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 8
+  53 tok  ·  1.25 s  ·  Audio 1.08 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 9
+  53 tok  ·  1.24 s  ·  Audio 1.06 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img03_alltag_mittel_.jpg] en rep 10
+  53 tok  ·  1.25 s  ·  Audio 1.07 s
+  That sleepy blue friend on the couch is a cozy hug buddy, made to be
+  cuddled and loved, not to do anything else. It’s from a world of colorful
+  adventures, where it’s known for being gentle and always ready to share a
+  quiet moment.
+
+[img04_bilderbuch_einfach_.jpg] de warmup
+  74 tok  ·  1.48 s  ·  Audio 1.18 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 1
+  74 tok  ·  1.47 s  ·  Audio 1.16 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 2
+  74 tok  ·  1.45 s  ·  Audio 1.16 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 3
+  74 tok  ·  1.46 s  ·  Audio 1.15 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 4
+  74 tok  ·  1.46 s  ·  Audio 1.18 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 5
+  74 tok  ·  1.46 s  ·  Audio 1.18 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 6
+  74 tok  ·  1.46 s  ·  Audio 1.15 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 7
+  74 tok  ·  1.46 s  ·  Audio 1.15 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 8
+  74 tok  ·  1.46 s  ·  Audio 1.16 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 9
+  74 tok  ·  1.46 s  ·  Audio 1.15 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] de rep 10
+  74 tok  ·  1.46 s  ·  Audio 1.15 s
+  Das ist ein kleiner Hund, der sich freut, weil er sein Futter hat – und
+  zwar in einer roten Schüssel, die ihm besonders gut gefällt. Man kann
+  sehen, wie er mit dem Kopf leicht zur Seite schaut, als würde er sagen:
+  „Ich bin ja so glücklich, dass ich jetzt essen darf!“
+
+[img04_bilderbuch_einfach_.jpg] en warmup
+  65 tok  ·  1.38 s  ·  Audio 1.27 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 1
+  65 tok  ·  1.38 s  ·  Audio 1.24 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 2
+  65 tok  ·  1.38 s  ·  Audio 1.24 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 3
+  65 tok  ·  1.38 s  ·  Audio 1.23 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 4
+  65 tok  ·  1.39 s  ·  Audio 1.25 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 5
+  65 tok  ·  1.37 s  ·  Audio 1.22 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 6
+  65 tok  ·  1.37 s  ·  Audio 1.24 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 7
+  65 tok  ·  1.39 s  ·  Audio 1.26 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 8
+  65 tok  ·  1.38 s  ·  Audio 1.23 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 9
+  65 tok  ·  1.39 s  ·  Audio 1.26 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img04_bilderbuch_einfach_.jpg] en rep 10
+  65 tok  ·  1.38 s  ·  Audio 1.24 s
+  This little dog is probably happy because it’s about to eat from its red
+  bowl, and the fluffy circle on its back might be a special treat or a toy
+  that makes it feel cozy. It’s a fun picture that shows how dogs love their
+  food and playtime, and maybe that’s why it’s so cheerful!
+
+[img05_bilderbuch_komplex_.jpg] de warmup
+  105 tok  ·  1.80 s  ·  Audio 1.46 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 1
+  105 tok  ·  1.78 s  ·  Audio 1.45 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 2
+  105 tok  ·  1.78 s  ·  Audio 1.48 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 3
+  105 tok  ·  1.77 s  ·  Audio 1.49 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 4
+  105 tok  ·  1.78 s  ·  Audio 1.45 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 5
+  105 tok  ·  1.80 s  ·  Audio 1.48 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 6
+  105 tok  ·  1.78 s  ·  Audio 1.49 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 7
+  105 tok  ·  1.79 s  ·  Audio 1.45 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 8
+  105 tok  ·  1.78 s  ·  Audio 1.49 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 9
+  105 tok  ·  1.78 s  ·  Audio 1.44 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] de rep 10
+  105 tok  ·  1.78 s  ·  Audio 1.47 s
+  Im Bild ist ein großer, lebendiger Tag zu sehen, in dem viele Menschen in
+  verschiedenen Räumen und auf der Straße miteinander interagieren – man
+  kann erkennen, wie jemand kocht, wie Kinder spielen und wie jemand in der
+  Dusche ist. Es ist besonders spannend, dass alles in einem großen Bild
+  zusammengefasst ist, als ob man durch ein Fenster in ein ganzes Leben
+  blickt, das voller Alltagsmomente ist.
+
+[img05_bilderbuch_komplex_.jpg] en warmup
+  57 tok  ·  1.29 s  ·  Audio 1.02 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 1
+  57 tok  ·  1.28 s  ·  Audio 0.98 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 2
+  57 tok  ·  1.29 s  ·  Audio 1.01 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 3
+  57 tok  ·  1.27 s  ·  Audio 1.02 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 4
+  57 tok  ·  1.29 s  ·  Audio 0.99 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 5
+  57 tok  ·  1.30 s  ·  Audio 1.00 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 6
+  57 tok  ·  1.29 s  ·  Audio 1.03 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 7
+  57 tok  ·  1.30 s  ·  Audio 1.01 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 8
+  57 tok  ·  1.29 s  ·  Audio 0.99 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 9
+  57 tok  ·  1.30 s  ·  Audio 1.02 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img05_bilderbuch_komplex_.jpg] en rep 10
+  57 tok  ·  1.29 s  ·  Audio 0.98 s
+  Look at that little red scooter—maybe it’s for racing down the sidewalk or
+  zooming past friends! I wonder where it came from, and what makes it so
+  fun to ride—perhaps it’s the way it glides, or the sound it makes when you
+  push off.
+
+[img06_bilderbuch_mittel_.jpg] de warmup
+  69 tok  ·  1.44 s  ·  Audio 1.18 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 1
+  69 tok  ·  1.41 s  ·  Audio 1.12 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 2
+  69 tok  ·  1.40 s  ·  Audio 1.16 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 3
+  69 tok  ·  1.42 s  ·  Audio 1.15 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 4
+  69 tok  ·  1.40 s  ·  Audio 1.11 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 5
+  69 tok  ·  1.41 s  ·  Audio 1.12 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 6
+  69 tok  ·  1.40 s  ·  Audio 1.16 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 7
+  69 tok  ·  1.40 s  ·  Audio 1.12 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 8
+  69 tok  ·  1.41 s  ·  Audio 1.16 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 9
+  69 tok  ·  1.42 s  ·  Audio 1.17 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] de rep 10
+  69 tok  ·  1.42 s  ·  Audio 1.14 s
+  Der Elefant trägt einen Korb, um die köstlichen Käsesorten zu holen, die
+  die Kuh auf dem Markt verkauft. Die kleine Maus springt dabei voller
+  Freude zwischen den Käsesorten, als ob sie selbst ein Teil des leckeren
+  Geschmacks wäre.
+
+[img06_bilderbuch_mittel_.jpg] en warmup
+  75 tok  ·  1.50 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 1
+  75 tok  ·  1.50 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 2
+  75 tok  ·  1.49 s  ·  Audio 1.37 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 3
+  75 tok  ·  1.47 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 4
+  75 tok  ·  1.49 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 5
+  75 tok  ·  1.49 s  ·  Audio 1.42 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 6
+  75 tok  ·  1.50 s  ·  Audio 1.42 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 7
+  75 tok  ·  1.49 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 8
+  75 tok  ·  1.48 s  ·  Audio 1.37 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 9
+  75 tok  ·  1.48 s  ·  Audio 1.37 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img06_bilderbuch_mittel_.jpg] en rep 10
+  75 tok  ·  1.48 s  ·  Audio 1.38 s
+  This little book shows a funny scene where a cow is slicing cheese and an
+  elephant is watching with a big hat, but the real magic is in the story
+  behind it — maybe it’s from a cozy kitchen where animals share snacks and
+  laugh together. The cheese is probably for everyone to enjoy, and the
+  flies buzzing around add a silly, playful touch to the whole moment.
+
+[img07_katalog_einfach_.jpg] de warmup
+  87 tok  ·  1.61 s  ·  Audio 1.16 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 1
+  87 tok  ·  1.60 s  ·  Audio 1.14 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 2
+  87 tok  ·  1.59 s  ·  Audio 1.14 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 3
+  87 tok  ·  1.59 s  ·  Audio 1.13 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 4
+  87 tok  ·  1.59 s  ·  Audio 1.17 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 5
+  87 tok  ·  1.58 s  ·  Audio 1.18 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 6
+  87 tok  ·  1.60 s  ·  Audio 1.16 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 7
+  87 tok  ·  1.60 s  ·  Audio 1.17 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 8
+  87 tok  ·  1.60 s  ·  Audio 1.15 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 9
+  87 tok  ·  1.59 s  ·  Audio 1.17 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] de rep 10
+  87 tok  ·  1.59 s  ·  Audio 1.13 s
+  Das ist ein großes, fliegendes Schiff mit Flügeln und Zähnen, das wie ein
+  Traum aus einem Albtraum aussieht. Es kann mit kleinen Figuren bespielt
+  werden, die auf dem Schiff oder in der Luft fliegen. Wenn du es
+  zusammenbaust, kannst du es mit deiner Fantasie auf Reisen schicken und
+  Geschichten erfinden.
+
+[img07_katalog_einfach_.jpg] en warmup
+  94 tok  ·  1.65 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 1
+  94 tok  ·  1.66 s  ·  Audio 0.99 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 2
+  94 tok  ·  1.67 s  ·  Audio 1.03 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 3
+  94 tok  ·  1.66 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 4
+  94 tok  ·  1.66 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 5
+  94 tok  ·  1.65 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 6
+  94 tok  ·  1.65 s  ·  Audio 1.01 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 7
+  94 tok  ·  1.66 s  ·  Audio 1.02 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 8
+  94 tok  ·  1.65 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 9
+  94 tok  ·  1.66 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img07_katalog_einfach_.jpg] en rep 10
+  94 tok  ·  1.66 s  ·  Audio 1.00 s
+  Look at that big, scary ship with wings and teeth—it’s a dream monster
+  that flies through nightmares! It’s made to scare and chase, like a pirate
+  ship from a scary dream, and it’s special because it’s built to look like
+  a dragon with a giant mouth full of sharp teeth. The words “Alles Neu
+  August” mean “Everything New August,” so it’s a brand-new toy that came
+  out in August, just for fun and adventure.
+
+[img08_katalog_komplex_.jpg] de warmup
+  98 tok  ·  1.73 s  ·  Audio 1.06 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 1
+  98 tok  ·  1.69 s  ·  Audio 1.07 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 2
+  98 tok  ·  1.69 s  ·  Audio 1.04 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 3
+  98 tok  ·  1.70 s  ·  Audio 1.03 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 4
+  98 tok  ·  1.70 s  ·  Audio 1.03 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 5
+  98 tok  ·  1.69 s  ·  Audio 1.03 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 6
+  98 tok  ·  1.70 s  ·  Audio 1.07 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 7
+  98 tok  ·  1.70 s  ·  Audio 1.06 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 8
+  98 tok  ·  1.71 s  ·  Audio 1.07 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 9
+  98 tok  ·  1.70 s  ·  Audio 1.04 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] de rep 10
+  98 tok  ·  1.69 s  ·  Audio 1.06 s
+  Das ist ein magisches Buch, in dem du mit Figuren und Karten spielst und
+  Rätsel löst. Es gibt eine Reihe von Charakteren, die du in einer
+  bestimmten Reihenfolge anordnen musst, und auf der anderen Seite kannst du
+  mit Kartenkämpfen und Tipps für neue Spieler experimentieren. Es ist wie
+  ein Abenteuer, das du mit deinen Freunden oder allein erleben kannst.
+
+[img08_katalog_komplex_.jpg] en warmup
+  72 tok  ·  1.42 s  ·  Audio 0.91 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 1
+  72 tok  ·  1.44 s  ·  Audio 0.92 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 2
+  72 tok  ·  1.43 s  ·  Audio 0.95 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 3
+  72 tok  ·  1.43 s  ·  Audio 0.92 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 4
+  72 tok  ·  1.43 s  ·  Audio 0.91 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 5
+  72 tok  ·  1.43 s  ·  Audio 0.91 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 6
+  72 tok  ·  1.42 s  ·  Audio 0.92 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 7
+  72 tok  ·  1.43 s  ·  Audio 0.95 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 8
+  72 tok  ·  1.43 s  ·  Audio 0.92 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 9
+  72 tok  ·  1.43 s  ·  Audio 0.91 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img08_katalog_komplex_.jpg] en rep 10
+  72 tok  ·  1.43 s  ·  Audio 0.95 s
+  Look at this page—it’s like a secret mission map for tiny heroes! The
+  characters are ready to fight with cards and magic, and someone’s even
+  holding up a deck like a treasure. One part says “Meister der Karten,”
+  which means “Master of the Cards,” so maybe they’re learning how to win
+  big with clever tricks and teamwork.
+
+[img09_katalog_mittel_.jpg] de warmup
+  80 tok  ·  1.56 s  ·  Audio 1.36 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 1
+  80 tok  ·  1.52 s  ·  Audio 1.34 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 2
+  80 tok  ·  1.53 s  ·  Audio 1.31 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 3
+  80 tok  ·  1.54 s  ·  Audio 1.35 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 4
+  80 tok  ·  1.52 s  ·  Audio 1.35 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 5
+  80 tok  ·  1.53 s  ·  Audio 1.32 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 6
+  80 tok  ·  1.54 s  ·  Audio 1.36 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 7
+  80 tok  ·  1.54 s  ·  Audio 1.33 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 8
+  80 tok  ·  1.53 s  ·  Audio 1.34 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 9
+  80 tok  ·  1.53 s  ·  Audio 1.35 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] de rep 10
+  80 tok  ·  1.53 s  ·  Audio 1.35 s
+  Das ist ein Buch voller magischer Welten, wo kleine Figuren in großen
+  Räumen spielen und zaubern – man kann sich vorstellen, wie sie durch die
+  Luft fliegen oder mit einem Zauberstab zaubern. Es gibt auch ein kleines
+  Schild, das sagt „NEU“, was bedeutet, dass etwas ganz besonders und neu
+  entdeckt werden kann.
+
+[img09_katalog_mittel_.jpg] en warmup
+  57 tok  ·  1.30 s  ·  Audio 1.15 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 1
+  57 tok  ·  1.30 s  ·  Audio 1.11 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 2
+  57 tok  ·  1.30 s  ·  Audio 1.12 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 3
+  57 tok  ·  1.30 s  ·  Audio 1.10 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 4
+  57 tok  ·  1.28 s  ·  Audio 1.12 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 5
+  57 tok  ·  1.31 s  ·  Audio 1.12 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 6
+  57 tok  ·  1.30 s  ·  Audio 1.11 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 7
+  57 tok  ·  1.30 s  ·  Audio 1.10 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 8
+  57 tok  ·  1.29 s  ·  Audio 1.14 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 9
+  57 tok  ·  1.30 s  ·  Audio 1.10 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img09_katalog_mittel_.jpg] en rep 10
+  57 tok  ·  1.31 s  ·  Audio 1.11 s
+  Look at this magical book—it shows scenes from a wizarding world where
+  students learn spells and play games with flying brooms and enchanted
+  hoops. One part says “NEU,” which means something new and exciting is
+  being introduced, like a special toy or adventure waiting to be
+  discovered.
+
+[img10_kinderbuch_einfach_.jpg] de warmup
+  83 tok  ·  1.58 s  ·  Audio 1.18 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 1
+  83 tok  ·  1.55 s  ·  Audio 1.12 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 2
+  83 tok  ·  1.55 s  ·  Audio 1.12 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 3
+  83 tok  ·  1.55 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 4
+  83 tok  ·  1.55 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 5
+  83 tok  ·  1.55 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 6
+  83 tok  ·  1.56 s  ·  Audio 1.15 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 7
+  83 tok  ·  1.55 s  ·  Audio 1.12 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 8
+  83 tok  ·  1.54 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 9
+  83 tok  ·  1.55 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] de rep 10
+  83 tok  ·  1.55 s  ·  Audio 1.13 s
+  Das kleine Reh schaut fröhlich her – es ist ein kleiner, neugieriger
+  Waldbewohner, der gerne die Welt entdeckt. Der große und der kleine Bär
+  sagen „Brumm“, das ist ihr Laut, mit dem sie sich begrüßen oder sich
+  freuen. Manchmal klingen solche Worte wie ein warmer Kuss aus dem Wald.
+
+[img10_kinderbuch_einfach_.jpg] en warmup
+  79 tok  ·  1.50 s  ·  Audio 1.02 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 1
+  79 tok  ·  1.50 s  ·  Audio 0.99 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 2
+  79 tok  ·  1.50 s  ·  Audio 1.01 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 3
+  79 tok  ·  1.50 s  ·  Audio 1.00 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 4
+  79 tok  ·  1.50 s  ·  Audio 1.04 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 5
+  79 tok  ·  1.49 s  ·  Audio 1.00 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 6
+  79 tok  ·  1.51 s  ·  Audio 1.01 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 7
+  79 tok  ·  1.51 s  ·  Audio 1.02 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 8
+  79 tok  ·  1.49 s  ·  Audio 0.99 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 9
+  79 tok  ·  1.49 s  ·  Audio 0.99 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img10_kinderbuch_einfach_.jpg] en rep 10
+  79 tok  ·  1.49 s  ·  Audio 0.99 s
+  Das kleine Reh schaut fröhlich her – es freut sich, dass es so schön im
+  Wald ist. Der große und der kleine Bär sagen „Brumm“, weil sie sich warm
+  halten und ihre Freunde begrüßen. Die Bären sind besonders, weil sie so
+  groß und freundlich sind, und das Reh ist glücklich, dass es sie sieht.
+
+[img11_kinderbuch_komplex_.jpg] de warmup
+  119 tok  ·  1.94 s  ·  Audio 1.41 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 1
+  119 tok  ·  1.92 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 2
+  119 tok  ·  1.93 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 3
+  119 tok  ·  1.92 s  ·  Audio 1.40 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 4
+  119 tok  ·  1.92 s  ·  Audio 1.40 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 5
+  119 tok  ·  1.92 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 6
+  119 tok  ·  1.91 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 7
+  119 tok  ·  1.92 s  ·  Audio 1.40 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 8
+  119 tok  ·  1.92 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 9
+  119 tok  ·  1.92 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] de rep 10
+  119 tok  ·  1.92 s  ·  Audio 1.39 s
+  Das ist ein Buch mit vielen bunten Bildern, auf denen Dinge zu sehen sind,
+  die man im Alltag braucht – zum Beispiel ein Kran, der riesige Bauzeilen
+  hochzieht, oder ein Käse, der lecker schmeckt. Manche Dinge, wie das Jo-Jo
+  oder der Jogginganzug, sind lustig und helfen beim Spielen oder Bewegen.
+  Wenn du etwas magst, kannst du es dir vorstellen, wie es funktioniert, und
+  dann erzählen wir gemeinsam, was es sonst noch kann.
+
+[img11_kinderbuch_komplex_.jpg] en warmup
+  51 tok  ·  1.23 s  ·  Audio 1.02 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 1
+  51 tok  ·  1.22 s  ·  Audio 0.98 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 2
+  51 tok  ·  1.23 s  ·  Audio 0.98 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 3
+  51 tok  ·  1.23 s  ·  Audio 1.01 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 4
+  51 tok  ·  1.23 s  ·  Audio 0.98 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 5
+  51 tok  ·  1.23 s  ·  Audio 1.00 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 6
+  51 tok  ·  1.22 s  ·  Audio 0.99 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 7
+  51 tok  ·  1.23 s  ·  Audio 0.99 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 8
+  51 tok  ·  1.23 s  ·  Audio 1.00 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 9
+  51 tok  ·  1.23 s  ·  Audio 0.99 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img11_kinderbuch_komplex_.jpg] en rep 10
+  51 tok  ·  1.22 s  ·  Audio 0.99 s
+  Look at that big red crane—it helps build tall buildings and bridges,
+  lifting heavy things up high! The cheese next to it is yummy and comes
+  from cows, and the little carousel is where kids can ride horses and feel
+  like royalty for a while.
+
+[img12_kinderbuch_mittel_.jpg] de warmup
+  75 tok  ·  1.49 s  ·  Audio 1.07 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 1
+  75 tok  ·  1.48 s  ·  Audio 1.04 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 2
+  75 tok  ·  1.47 s  ·  Audio 1.00 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 3
+  75 tok  ·  1.47 s  ·  Audio 1.01 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 4
+  75 tok  ·  1.47 s  ·  Audio 1.01 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 5
+  75 tok  ·  1.48 s  ·  Audio 1.04 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 6
+  75 tok  ·  1.47 s  ·  Audio 1.01 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 7
+  75 tok  ·  1.47 s  ·  Audio 1.01 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 8
+  75 tok  ·  1.47 s  ·  Audio 1.00 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 9
+  75 tok  ·  1.48 s  ·  Audio 1.06 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] de rep 10
+  75 tok  ·  1.48 s  ·  Audio 1.05 s
+  Der große gelbe Kran hebt schweres Material hoch, damit die Bauleute das
+  Haus bauen können. Er ist wie ein Riese, der mit seinem Arm alles genau an
+  die richtige Stelle bringt. Wenn du ihn siehst, weißt du, dass bald ein
+  neues Gebäude entsteht – vielleicht sogar ein Spielhaus für dich!
+
+[img12_kinderbuch_mittel_.jpg] en warmup
+  64 tok  ·  1.36 s  ·  Audio 1.06 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 1
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 2
+  64 tok  ·  1.38 s  ·  Audio 1.08 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 3
+  64 tok  ·  1.35 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 4
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 5
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 6
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 7
+  64 tok  ·  1.37 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 8
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 9
+  64 tok  ·  1.36 s  ·  Audio 1.05 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img12_kinderbuch_mittel_.jpg] en rep 10
+  64 tok  ·  1.37 s  ·  Audio 1.09 s
+  Look at that big yellow crane—it lifts heavy things up to the top of the
+  building so workers can put bricks in place. The green truck is there to
+  bring more materials, and the workers are busy building something strong
+  and tall. One worker even has a bucket, maybe to carry water or tools for
+  the job.
+
+[img13_text_einfach_.jpg] de warmup
+  53 tok  ·  1.26 s  ·  Audio 0.96 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 1
+  53 tok  ·  1.24 s  ·  Audio 0.94 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 2
+  53 tok  ·  1.25 s  ·  Audio 0.97 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 3
+  53 tok  ·  1.24 s  ·  Audio 0.97 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 4
+  53 tok  ·  1.25 s  ·  Audio 0.94 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 5
+  53 tok  ·  1.25 s  ·  Audio 0.95 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 6
+  53 tok  ·  1.24 s  ·  Audio 0.94 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 7
+  53 tok  ·  1.24 s  ·  Audio 0.93 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 8
+  53 tok  ·  1.24 s  ·  Audio 0.94 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 9
+  53 tok  ·  1.25 s  ·  Audio 0.94 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] de rep 10
+  53 tok  ·  1.24 s  ·  Audio 0.93 s
+  Leon schnuppert an der Blume und findet sie sehr gut riechend. Das ist ein
+  schönes Gefühl, wenn du etwas Duftendes entdeckst – es ist wie ein
+  kleiner, frischer Kuss für die Nase.
+
+[img13_text_einfach_.jpg] en warmup
+  67 tok  ·  1.39 s  ·  Audio 1.07 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 1
+  67 tok  ·  1.39 s  ·  Audio 1.08 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 2
+  67 tok  ·  1.38 s  ·  Audio 1.08 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 3
+  67 tok  ·  1.39 s  ·  Audio 1.08 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 4
+  67 tok  ·  1.39 s  ·  Audio 1.07 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 5
+  67 tok  ·  1.38 s  ·  Audio 1.07 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 6
+  67 tok  ·  1.38 s  ·  Audio 1.08 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 7
+  67 tok  ·  1.38 s  ·  Audio 1.06 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 8
+  67 tok  ·  1.40 s  ·  Audio 1.10 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 9
+  67 tok  ·  1.38 s  ·  Audio 1.07 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img13_text_einfach_.jpg] en rep 10
+  67 tok  ·  1.39 s  ·  Audio 1.07 s
+  Look at the little boy sniffing the flower — he’s enjoying its sweet
+  smell, just like the girl running with her own bouquet. The word “Riechen”
+  means to smell, and it’s how we discover the hidden magic in flowers,
+  grass, and even rain — a quiet way to feel the world around us.
+
+[img14_text_komplex_.jpg] de warmup
+  88 tok  ·  1.63 s  ·  Audio 1.05 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 1
+  88 tok  ·  1.60 s  ·  Audio 1.03 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 2
+  88 tok  ·  1.60 s  ·  Audio 1.05 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 3
+  88 tok  ·  1.60 s  ·  Audio 1.02 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 4
+  88 tok  ·  1.60 s  ·  Audio 1.06 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 5
+  88 tok  ·  1.60 s  ·  Audio 1.02 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 6
+  88 tok  ·  1.60 s  ·  Audio 1.07 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 7
+  88 tok  ·  1.61 s  ·  Audio 1.06 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 8
+  88 tok  ·  1.60 s  ·  Audio 1.02 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 9
+  88 tok  ·  1.60 s  ·  Audio 1.03 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] de rep 10
+  88 tok  ·  1.61 s  ·  Audio 1.03 s
+  Das ist ein Buch, in dem jemand über einen Mord spricht und versucht, die
+  Wahrheit zu finden. Es geht darum, dass jemand, der etwas weiß, nicht
+  redet, und die Polizei versucht, herauszufinden, was wirklich passiert
+  ist. Manchmal ist es schwer, die Wahrheit zu finden, wenn die Menschen,
+  die es wissen, nicht reden wollen.
+
+[img14_text_komplex_.jpg] en warmup
+  91 tok  ·  1.63 s  ·  Audio 1.03 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 1
+  91 tok  ·  1.62 s  ·  Audio 1.08 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 2
+  91 tok  ·  1.63 s  ·  Audio 1.05 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 3
+  91 tok  ·  1.63 s  ·  Audio 1.03 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 4
+  91 tok  ·  1.62 s  ·  Audio 1.04 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 5
+  91 tok  ·  1.62 s  ·  Audio 1.04 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 6
+  91 tok  ·  1.63 s  ·  Audio 1.07 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 7
+  91 tok  ·  1.63 s  ·  Audio 1.04 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 8
+  91 tok  ·  1.63 s  ·  Audio 1.04 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 9
+  91 tok  ·  1.63 s  ·  Audio 1.04 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img14_text_komplex_.jpg] en rep 10
+  91 tok  ·  1.62 s  ·  Audio 1.03 s
+  This is a page from a book with German text, and it seems to be part of a
+  mystery or detective story. One line says, “Er redet nicht,” which means
+  “He doesn’t talk.” That’s interesting because it suggests someone is being
+  quiet or hiding something, maybe a character who’s important to the story.
+  The words tell us the book is about solving a puzzle, and the writer is
+  trying to figure out what really happened.
+
+[img15_text_mittel_.jpg] de warmup
+  93 tok  ·  1.69 s  ·  Audio 1.26 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 1
+  93 tok  ·  1.65 s  ·  Audio 1.20 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 2
+  93 tok  ·  1.66 s  ·  Audio 1.20 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 3
+  93 tok  ·  1.66 s  ·  Audio 1.22 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 4
+  93 tok  ·  1.65 s  ·  Audio 1.19 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 5
+  93 tok  ·  1.66 s  ·  Audio 1.20 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 6
+  93 tok  ·  1.66 s  ·  Audio 1.21 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 7
+  93 tok  ·  1.66 s  ·  Audio 1.21 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 8
+  93 tok  ·  1.66 s  ·  Audio 1.21 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 9
+  93 tok  ·  1.66 s  ·  Audio 1.24 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] de rep 10
+  93 tok  ·  1.65 s  ·  Audio 1.21 s
+  Das ist ein Rezeptbuch, in dem man lernen kann, wie man leckere
+  Fischsteaks mit einem fruchtigen Zitronen-Schaum zubereitet. Der Schaum
+  wird aus Ei, Zitronensaft und Butter gemacht und schmeckt besonders frisch
+  und saftig. Man kann es als Tischdekoration oder als Geschenk für
+  jemanden, der gerne kocht, verwenden.
+
+[img15_text_mittel_.jpg] en warmup
+  68 tok  ·  1.40 s  ·  Audio 1.08 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 1
+  68 tok  ·  1.41 s  ·  Audio 1.08 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 2
+  68 tok  ·  1.41 s  ·  Audio 1.11 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 3
+  68 tok  ·  1.40 s  ·  Audio 1.07 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 4
+  68 tok  ·  1.40 s  ·  Audio 1.08 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 5
+  68 tok  ·  1.40 s  ·  Audio 1.09 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 6
+  68 tok  ·  1.41 s  ·  Audio 1.12 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 7
+  68 tok  ·  1.40 s  ·  Audio 1.07 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 8
+  68 tok  ·  1.40 s  ·  Audio 1.08 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 9
+  68 tok  ·  1.40 s  ·  Audio 1.08 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.
+
+[img15_text_mittel_.jpg] en rep 10
+  68 tok  ·  1.42 s  ·  Audio 1.11 s
+  This page shows a recipe for salmon steaks with lemon foam, and it’s for
+  making a special dinner that tastes bright and fresh. The lemon foam is
+  made by mixing egg whites, lemon juice, and sugar until it becomes light
+  and fluffy, like clouds—then it’s gently folded into melted butter to make
+  it creamy and delicious.

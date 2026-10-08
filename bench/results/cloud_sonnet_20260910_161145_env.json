@@ -1,0 +1,28 @@
+{
+  "timestamp_utc": "2026-09-10T14:11:45.081463+00:00",
+  "hostname": "sturmwind",
+  "kernel": "6.12.101+deb13-amd64",
+  "machine": "x86_64",
+  "python_version": "3.13.5",
+  "prompt_sha256": {
+    "de": "d1b2b7e0de11818fdd3470667ec0f0f6411e545fd855486590c497bef529f33f",
+    "en": "94d56716b163565c2bfb17007a53b6f0dbe65e02c9e5d30637ee086131a77160"
+  },
+  "architecture": "cloud",
+  "model": "claude-sonnet-4-6",
+  "max_tokens": 1024,
+  "anthropic_sdk_version": "0.122.0",
+  "pricing_usd_per_mtok": {
+    "input": 3.0,
+    "output": 15.0
+  },
+  "endpoint": "messages.stream",
+  "tts_model": "de_DE-thorsten-medium",
+  "tts_model_sha256": "7e64762d8e5118bb578f2eea6207e1a35a8e0c30595010b666f983fc87bb7819",
+  "tts_sample_rate": 22050,
+  "tts_synthesis_config": {
+    "length_scale": 0.9,
+    "noise_scale": 0.75,
+    "noise_w_scale": 0.9
+  }
+}

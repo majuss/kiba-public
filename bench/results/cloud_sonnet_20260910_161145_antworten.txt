@@ -1,0 +1,2968 @@
+Antworttexte: cloud_sonnet_20260910_161145.jsonl
+Architektur : cloud
+Modell      : claude-sonnet-4-6
+==============================================================================
+
+[img01_alltag_einfach_.jpg] de warmup
+  129 tok  ·  4.88 s  ·  Audio 3.32 s  ·  $0.0076
+  Das hier ist ein Pfannkuchen, und weißt du was Lustiges daran? Früher
+  haben Menschen Pfannkuchen gemacht, bevor es Backöfen gab, einfach indem
+  sie Teig auf einem heißen Stein über dem Feuer gebacken haben. Die braunen
+  Flecken oben drauf entstehen, weil die Hitze in der Pfanne den Teig an
+  diesen Stellen besonders stark erhitzt und er dort knusprig und golden
+  wird.
+
+[img01_alltag_einfach_.jpg] de rep 1
+  140 tok  ·  4.93 s  ·  Audio 3.66 s  ·  $0.0077
+  Das sind Pfannkuchen, und die werden in einer heißen Pfanne mit etwas
+  Butter gebacken, bis sie goldbraune Flecken bekommen, genau wie du sie
+  siehst. Das Tolle an Pfannkuchen ist, dass man sie mit ganz vielen
+  verschiedenen Sachen essen kann, zum Beispiel mit Zucker, Marmelade oder
+  Apfelmus. In manchen Ländern nennt man sie auch Crêpes und macht sie ganz
+  dünn und zart, damit man sie aufrollen oder falten kann.
+
+[img01_alltag_einfach_.jpg] de rep 2
+  138 tok  ·  5.96 s  ·  Audio 4.41 s  ·  $0.0077
+  Das ist ein Pfannkuchen, und der entsteht, wenn man Mehl, Eier und Milch
+  zu einem flüssigen Teig verrührt und ihn dann in einer heißen Pfanne
+  backt. Die braunen Stellen zeigen dir genau, wo der Teig die heiße Pfanne
+  berührt hat und dabei knusprig geworden ist. In Frankreich heißen
+  Pfannkuchen übrigens Crêpes, und die werden so dünn gemacht, dass man fast
+  hindurchschauen kann!
+
+[img01_alltag_einfach_.jpg] de rep 3
+  152 tok  ·  6.43 s  ·  Audio 3.82 s  ·  $0.0079
+  Das sind Pfannkuchen, die gerade frisch in der Pfanne gebacken wurden! Man
+  macht sie aus einem flüssigen Teig aus Mehl, Eiern und Milch, den man in
+  eine heiße Pfanne gießt, und die braunen Flecken zeigen genau die Stellen,
+  wo der Teig besonders schön warm geworden ist. Das Tolle an Pfannkuchen
+  ist, dass man sie mit so vielen verschiedenen Dingen belegen kann, zum
+  Beispiel mit Marmelade, Apfelmus oder Zucker mit Zitrone.
+
+[img01_alltag_einfach_.jpg] de rep 4
+  149 tok  ·  8.73 s  ·  Audio 7.34 s  ·  $0.0079
+  Das sind Pfannkuchen, und sie werden in einer heißen Pfanne gebacken,
+  indem man flüssigen Teig hineingießt und ihn dann umdreht, wenn eine Seite
+  goldbraun ist. Der Teig besteht meistens aus Mehl, Eiern und Milch, die
+  man zusammenrührt. Das Tolle an Pfannkuchen ist, dass man sie mit ganz
+  vielen verschiedenen Dingen essen kann, zum Beispiel mit Apfelmus, Zucker,
+  Marmelade oder sogar mit Käse.
+
+[img01_alltag_einfach_.jpg] de rep 5
+  165 tok  ·  5.82 s  ·  Audio 4.06 s  ·  $0.0081
+  Das sind Pfannkuchen, und die kommen aus einer ganz alten Idee: Schon vor
+  Tausenden von Jahren haben Menschen Teig aus Mehl, Ei und Milch in einer
+  heißen Pfanne gebacken. Das Tolle daran ist, dass man sie süß mit
+  Marmelade oder Zucker essen kann, aber auch herzhaft mit Käse oder Gemüse.
+  Die braunen Flecken oben drauf zeigen, dass die Pfannkuchen schön warm und
+  knusprig gebacken wurden, denn genau dort hat die Hitze der Pfanne den
+  Teig besonders stark berührt.
+
+[img01_alltag_einfach_.jpg] de rep 6
+  119 tok  ·  5.46 s  ·  Audio 3.53 s  ·  $0.0074
+  Das hier ist ein Pfannkuchen, und weißt du was Witziges? Er heißt auf
+  Französisch "Crêpe", weil er so schön dünn und zart ist, fast wie ein
+  feines Tuch! Man macht ihn aus Mehl, Eiern und Milch, rührt alles zusammen
+  und lässt den Teig dann in einer heißen Pfanne flach auseinanderlaufen,
+  bis er goldbraun wird.
+
+[img01_alltag_einfach_.jpg] de rep 7
+  142 tok  ·  6.19 s  ·  Audio 3.58 s  ·  $0.0078
+  Das sind Pfannkuchen, und weißt du was Spannendes? Man macht sie aus ganz
+  einfachen Zutaten, die fast jeder zu Hause hat: Mehl, Eier und Milch
+  werden zusammengerührt und dann in einer heißen Pfanne gebacken. Die
+  braunen Flecken darauf entstehen, weil der Teig in der heißen Pfanne
+  karamellisiert, das bedeutet, der Zucker im Teig wird durch die Hitze
+  goldbraun und riecht dabei ganz wunderbar.
+
+[img01_alltag_einfach_.jpg] de rep 8
+  129 tok  ·  5.91 s  ·  Audio 3.53 s  ·  $0.0076
+  Das ist ein Pfannkuchen, und weißt du was? Er wird aus ganz einfachen
+  Zutaten gemacht, die fast jeder zuhause hat: Mehl, Eier und Milch werden
+  zusammengerührt und dann in einer heißen Pfanne gebacken. Die braunen
+  Flecken auf dem Pfannkuchen zeigen genau, wo er die Pfanne berührt hat und
+  schön knusprig geworden ist, das riecht dann so lecker nach Zuhause!
+
+[img01_alltag_einfach_.jpg] de rep 9
+  116 tok  ·  5.45 s  ·  Audio 3.40 s  ·  $0.0074
+  Das ist ein Pfannkuchen, und weißt du was Lustiges? In Deutschland nennen
+  wir ihn Pfannkuchen oder Crêpe, aber er wird nicht im Ofen gebacken,
+  sondern in einer heißen Pfanne gebraten, deshalb heißt er so! Der Teig
+  besteht meistens nur aus drei Zutaten, die fast jeder zuhause hat: Mehl,
+  Eier und Milch.
+
+[img01_alltag_einfach_.jpg] de rep 10
+  87 tok  ·  3.68 s  ·  Audio 2.24 s  ·  $0.0069
+  Das ist ein Pfannkuchen! Er wird aus Mehl, Eiern und Milch gemacht und
+  dann in einer Pfanne mit etwas Butter goldbraun gebacken. Die braunen
+  Flecken darauf zeigen, dass er schön heiß war und an diesen Stellen
+  besonders knusprig geworden ist.
+
+[img01_alltag_einfach_.jpg] en warmup
+  107 tok  ·  4.17 s  ·  Audio 3.18 s  ·  $0.0069
+  That looks like a crepe, which is a very thin pancake that people make by
+  pouring a tiny bit of batter into a hot pan and swirling it around so it
+  spreads out really wide and flat. Crepes come from France, where people
+  eat them with all sorts of yummy fillings like strawberries and cream,
+  chocolate, or even cheese and ham. The best part is you can roll them up
+  or fold them into a triangle, like a little tasty parcel!
+
+[img01_alltag_einfach_.jpg] en rep 1
+  85 tok  ·  3.53 s  ·  Audio 2.01 s  ·  $0.0066
+  Oh, you found a crepe! A crepe is like a very thin, flat pancake that
+  people in France have been making for hundreds of years, and you can fill
+  it with yummy things like chocolate, jam, or cheese. The golden-brown
+  spots you can see on top happened because the pan was nice and hot, which
+  is what gives it that delicious toasty flavour!
+
+[img01_alltag_einfach_.jpg] en rep 2
+  85 tok  ·  4.82 s  ·  Audio 3.52 s  ·  $0.0066
+  That is a crepe, which is like a very thin pancake that comes from France!
+  People make them by pouring a runny batter into a hot pan and swirling it
+  around so it spreads out really wide and thin. You can fill them with all
+  sorts of yummy things like strawberries and cream, or even cheese and ham
+  if you want a savoury one.
+
+[img01_alltag_einfach_.jpg] en rep 3
+  99 tok  ·  4.69 s  ·  Audio 3.02 s  ·  $0.0068
+  That is a crepe, which is like a very thin and flat pancake! It comes from
+  France, where people have been making them for hundreds of years, and you
+  can fill them with sweet things like strawberries and cream, or even
+  savoury things like cheese and ham. The trick to making them so thin is
+  pouring just a tiny bit of batter into the pan and then tilting it quickly
+  so it spreads all the way to the edges.
+
+[img01_alltag_einfach_.jpg] en rep 4
+  94 tok  ·  6.48 s  ·  Audio 4.77 s  ·  $0.0067
+  That is a crepe, which is like a very thin and flat pancake! It comes from
+  France, where people have been making them for hundreds of years, and you
+  can fill them with sweet things like chocolate or strawberries, or even
+  savoury things like cheese and ham. The trick to making them so thin is to
+  quickly swirl the batter around a hot pan so it spreads out as wide as
+  possible before it sets.
+
+[img01_alltag_einfach_.jpg] en rep 5
+  85 tok  ·  4.16 s  ·  Audio 2.73 s  ·  $0.0066
+  That is a crepe, which is like a very thin and flat pancake! It comes from
+  France, where people have been making them for hundreds of years, and they
+  can be filled with sweet things like chocolate or strawberries, or even
+  savoury things like cheese and ham. The trick to making them so thin is to
+  swirl the batter around the pan really quickly before it sets.
+
+[img01_alltag_einfach_.jpg] en rep 6
+  88 tok  ·  4.13 s  ·  Audio 2.72 s  ·  $0.0066
+  That is a crepe, which is a very thin pancake that comes from France!
+  People make them by pouring a runny batter into a hot pan and swirling it
+  around so it spreads out really wide and flat. You can fill a crepe with
+  all sorts of yummy things like strawberries and cream, chocolate spread,
+  or even cheese and ham if you like savoury food.
+
+[img01_alltag_einfach_.jpg] en rep 7
+  91 tok  ·  5.73 s  ·  Audio 4.00 s  ·  $0.0066
+  That is a crepe, which is like a very thin pancake! It comes from France,
+  where people have been making them for hundreds of years, and you can fill
+  them with sweet things like chocolate or fruit, or even savoury things
+  like cheese and ham. The brown spots you can see are where the batter got
+  a little kiss of heat from the hot pan, and that is what makes it taste so
+  yummy!
+
+[img01_alltag_einfach_.jpg] en rep 8
+  97 tok  ·  9.03 s  ·  Audio 8.51 s  ·  $0.0067
+  That is a pancake, and it looks like it has been cooked in a pan on a hot
+  stove until those lovely golden-brown spots appeared! Pancakes are made
+  from a simple mixture of flour, eggs, and milk that gets poured into a hot
+  pan and bubbles up as it cooks. The fun part is that you can put almost
+  anything on top, like syrup, jam, or even a squeeze of lemon with sugar!
+
+[img01_alltag_einfach_.jpg] en rep 9
+  84 tok  ·  4.59 s  ·  Audio 3.12 s  ·  $0.0065
+  That is a crepe, which is like a very thin and flat pancake! It comes from
+  France, where people have been making them for hundreds of years, and they
+  can be filled with sweet things like chocolate or strawberries, or even
+  with cheese and ham. The trick to making them so thin is to swirl the
+  batter quickly around a hot pan before it has time to set.
+
+[img01_alltag_einfach_.jpg] en rep 10
+  85 tok  ·  3.74 s  ·  Audio 2.18 s  ·  $0.0066
+  That is a crepe, which is like a very thin and flat pancake! It comes from
+  France, where people have been making them for hundreds of years, and you
+  can fill them with sweet things like chocolate or strawberries, or even
+  savoury things like cheese and ham. The trick to making them so thin is to
+  swirl the batter quickly around a hot pan before it sets!
+
+[img02_alltag_komplex_.jpg] de warmup
+  123 tok  ·  6.92 s  ·  Audio 5.55 s  ·  $0.0075
+  Das Fahrrad hat hinten einen besonderen Kindersitz, damit ein kleines Kind
+  sicher mitfahren kann, denn es ist noch zu klein, um selbst zu strampeln.
+  Der weiche Polster im Sitz ist dazu da, dass die Fahrt auch auf holprigen
+  Straßen nicht wehtut. Und das Fahrrad steht gerade in einer Werkstatt, wo
+  Erwachsene es reparieren und pflegen, damit es wieder sicher fährt.
+
+[img02_alltag_komplex_.jpg] de rep 1
+  166 tok  ·  8.00 s  ·  Audio 5.86 s  ·  $0.0081
+  Ein Fahrrad mit einem Kindersitz hinten – das ist ein ganz besonderer
+  Platz, denn von dort oben kann ein Kind alles sehen, während jemand
+  anderes in die Pedale tritt! Der Kindersitz hat Gurte und Seitenteile,
+  damit das Kind sicher sitzt und nicht wackelt, egal wie holprig der Weg
+  wird. Und das Fahrrad steht gerade in einer Werkstatt, wo man Dinge
+  reparieren und in Ordnung bringen kann – vielleicht bekommt es gerade eine
+  Runderneuerung, damit es wieder flott durch die Gegend fahren kann!
+
+[img02_alltag_komplex_.jpg] de rep 2
+  145 tok  ·  8.19 s  ·  Audio 6.75 s  ·  $0.0078
+  Das ist ein Fahrrad mit einem besonderen Kindersitz hinten drauf, damit
+  ein kleines Kind sicher mitfahren kann, während jemand in die Pedale
+  tritt. Das Fahrrad steht gerade in einer Werkstatt, wo man es reparieren
+  oder pflegen kann, denn dort liegen viele Werkzeuge und Werkzeugkästen
+  herum. Das Tolle an einem Fahrrad ist, dass es ganz ohne Motor fährt,
+  einfach weil du mit deinen Beinen Kraft erzeugst und das Rad sich dreht.
+
+[img02_alltag_komplex_.jpg] de rep 3
+  138 tok  ·  6.66 s  ·  Audio 5.42 s  ·  $0.0077
+  Dieses Fahrrad hat hinten einen ganz besonderen Sitz mit weicher
+  Polsterung – das ist ein Kindersitz, damit ein kleines Kind sicher
+  mitfahren kann! Das Fahrrad steht gerade in einer Werkstatt, wo man es
+  reparieren oder pflegen kann, denn rundherum liegen viele Werkzeuge.
+  Wusstest du, dass ein Fahrrad ganz ohne Motor funktioniert – einfach weil
+  du in die Pedale trittst und deine Beine die Kraft liefern?
+
+[img02_alltag_komplex_.jpg] de rep 4
+  127 tok  ·  6.43 s  ·  Audio 5.52 s  ·  $0.0075
+  Dieses Fahrrad hat hinten einen ganz besonderen Kindersitz, damit ein
+  kleines Kind sicher mitfahren kann, während Papa oder Mama in die Pedale
+  tritt. Das Fahrrad steht gerade in einer Werkstatt, wo man es reparieren
+  oder pflegen kann, denn auf dem Tisch liegen viele Werkzeuge. Werkzeug ist
+  wie ein Helfer für die Hände, damit man Schrauben festdrehen oder Teile
+  austauschen kann.
+
+[img02_alltag_komplex_.jpg] de rep 5
+  153 tok  ·  6.75 s  ·  Audio 4.77 s  ·  $0.0079
+  Das ist ein Fahrrad mit einem ganz besonderen Kindersitz hinten drauf – da
+  kann ein kleines Kind sicher mitfahren, während Mama oder Papa in die
+  Pedale tritt! Das Fahrrad steht gerade in einer Werkstatt, wo man Dinge
+  reparieren und basteln kann – man erkennt das an den vielen Werkzeugkästen
+  und dem Werktisch hinten. Das Tolle an einer Werkstatt ist, dass dort
+  kaputte Sachen wieder zum Leben erweckt werden, fast wie ein Krankenhaus
+  für Fahrräder und andere Gegenstände!
+
+[img02_alltag_komplex_.jpg] de rep 6
+  150 tok  ·  5.04 s  ·  Audio 3.69 s  ·  $0.0079
+  Das ist ein Fahrrad mit einem ganz besonderen Kindersitz hinten drauf – so
+  können Erwachsene ihre kleinen Kinder sicher mitnehmen, auch wenn die noch
+  nicht selbst Fahrrad fahren können. Das Fahrrad steht gerade in einer
+  Werkstatt, denn da sieht man viele Werkzeuge und Schubladen, und
+  vielleicht wird es gerade repariert oder auf Vordermann gebracht. Das
+  Tolle an Fahrrädern ist, dass sie ganz ohne Benzin fahren – nur mit der
+  Kraft der Beine!
+
+[img02_alltag_komplex_.jpg] de rep 7
+  144 tok  ·  5.87 s  ·  Audio 4.50 s  ·  $0.0078
+  Das ist ein Fahrrad mit einem ganz besonderen Kindersitz hinten drauf – so
+  ein Sitz ist extra dafür gemacht, dass kleine Kinder sicher mitfahren
+  können, mit Gurten und einer weichen Polsterung. Das Fahrrad steht gerade
+  in einer Werkstatt, wo man es reparieren oder einstellen kann, denn im
+  Hintergrund siehst du viele Werkzeuge. Übrigens können Fahrräder mit
+  Kindersitz manchmal sogar zwei Kinder transportieren – einen vorne und
+  einen hinten!
+
+[img02_alltag_komplex_.jpg] de rep 8
+  155 tok  ·  7.31 s  ·  Audio 5.57 s  ·  $0.0080
+  Das ist ein Fahrrad mit einem besonderen Kindersitz hinten drauf, damit
+  ein kleines Kind sicher mitfahren kann, während jemand es durch die Stadt
+  fährt. Das Fahrrad steht gerade in einer Werkstatt, wo man es reparieren
+  oder einstellen kann, denn dort gibt es viele Werkzeuge und Schubladen mit
+  allem, was man dazu braucht. Besonders spannend ist, dass Fahrräder ganz
+  ohne Motor fahren können, weil die Kraft deiner Beine über die Pedale und
+  eine Kette direkt die Räder antreibt!
+
+[img02_alltag_komplex_.jpg] de rep 9
+  137 tok  ·  6.56 s  ·  Audio 5.11 s  ·  $0.0077
+  Dieses Fahrrad hat hinten einen besonderen Kindersitz, damit ein kleines
+  Kind sicher mitfahren kann, während Mama oder Papa in die Pedale treten.
+  Das Fahrrad steht gerade in einer Werkstatt, wo man es reparieren oder
+  einstellen kann, zum Beispiel wenn die Bremsen nicht mehr richtig
+  funktionieren. In einer Werkstatt gibt es viele Werkzeuge, wie
+  Schraubenzieher und Zangen, mit denen man fast alles wieder in Ordnung
+  bringen kann.
+
+[img02_alltag_komplex_.jpg] de rep 10
+  148 tok  ·  7.80 s  ·  Audio 6.48 s  ·  $0.0079
+  Dieses Fahrrad hat hinten einen ganz besonderen Sitz, nämlich einen
+  Kindersitz, damit ein kleines Kind sicher mitfahren kann, ohne selbst in
+  die Pedale treten zu müssen. Das Fahrrad steht gerade in einer Werkstatt,
+  wo jemand es repariert oder wartet, denn ringsum liegen Werkzeuge und
+  Ersatzteile. In einer Werkstatt kann man zum Beispiel kaputte Bremsen
+  reparieren oder neue Reifen aufziehen, damit das Fahrrad wieder sicher
+  fährt.
+
+[img02_alltag_komplex_.jpg] en warmup
+  104 tok  ·  10.51 s  ·  Audio 8.40 s  ·  $0.0068
+  Oh, how exciting, I can see a bicycle with a special seat on the back!
+  That seat is called a child seat, and it is made just so a grown-up can
+  take a little one along for the ride, safe and cosy, with a padded cushion
+  to keep them comfortable. Behind the bike you can see a workbench with
+  lots of tools, which means someone in this room loves fixing and building
+  things, maybe even keeping that very bike in tip-top shape!
+
+[img02_alltag_komplex_.jpg] en rep 1
+  72 tok  ·  6.63 s  ·  Audio 5.37 s  ·  $0.0064
+  Oh, what a cool bike this is! It has a special seat on the back where a
+  little child can sit safely while a grown-up does the pedalling, so they
+  can ride together on adventures. The workshop behind it is full of tools,
+  which means someone is taking really good care of this bike to keep it
+  running smoothly.
+
+[img02_alltag_komplex_.jpg] en rep 2
+  100 tok  ·  7.62 s  ·  Audio 5.47 s  ·  $0.0068
+  Oh, what a cool thing to look at! This is a bicycle with a special seat on
+  the back where a little child can sit safely while a grown-up pedals, and
+  behind it you can see a workbench with lots of tools, which means someone
+  is probably fixing or building things here. The green box on the shelf has
+  lots of fun stickers on it, and people often put stickers on their boxes
+  to make them feel more personal and easy to find!
+
+[img02_alltag_komplex_.jpg] en rep 3
+  76 tok  ·  7.33 s  ·  Audio 5.69 s  ·  $0.0064
+  Oh, what a cool bike this is! It has a special seat on the back so a child
+  can ride along safely, held in place so they do not fall off while the
+  grown-up pedals. And look at all those tools in the back — this bike is
+  being fixed up and taken care of, just like you take care of your
+  favourite toys!
+
+[img02_alltag_komplex_.jpg] en rep 4
+  93 tok  ·  7.29 s  ·  Audio 6.08 s  ·  $0.0067
+  Oh, look at this cool bicycle with a special seat on the back just for a
+  child, maybe someone just like you! That cosy padded seat with the little
+  armrests keeps a small passenger safe and snug while a grown-up pedals
+  them around. And all those red toolboxes in the background are where
+  someone keeps their wrenches and screwdrivers to fix the bike when
+  something goes wobbly!
+
+[img02_alltag_komplex_.jpg] en rep 5
+  80 tok  ·  6.63 s  ·  Audio 5.06 s  ·  $0.0065
+  Oh, what a cool bike this is! It has a special seat on the back so a
+  grown-up can take a child along for the ride, and that soft padding makes
+  it comfy even on bumpy roads. The room around it looks like a workshop
+  where people fix and repair things, which means this bike is probably
+  getting some care today to make it ride perfectly again!
+
+[img02_alltag_komplex_.jpg] en rep 6
+  85 tok  ·  7.37 s  ·  Audio 5.70 s  ·  $0.0066
+  Oh, look at this cool bicycle in a workshop! The special seat at the back
+  is called a child seat, and it is made just for little ones like you, so a
+  grown-up can take you along for a ride safely strapped in. The room around
+  the bike is full of tools, which means someone is working hard to fix or
+  build something on this bicycle to make it ready to go!
+
+[img02_alltag_komplex_.jpg] en rep 7
+  88 tok  ·  7.37 s  ·  Audio 5.33 s  ·  $0.0066
+  Oh, what a cool bike this is! It has a special seat on the back called a
+  child seat, which means a grown-up uses this bike to take a little kid
+  along for the ride safely. The room it is sitting in looks like a
+  workshop, where people fix and build things, and you can see lots of tools
+  and boxes all around, which is probably where this bike gets looked after
+  and repaired.
+
+[img02_alltag_komplex_.jpg] en rep 8
+  74 tok  ·  6.84 s  ·  Audio 5.36 s  ·  $0.0064
+  Oh, what a cool bike this is! It has a special seat on the back so a child
+  can ride along safely, held snug while a grown-up pedals. This bike is
+  being looked after in a workshop, and you can see all the tools nearby
+  that are used to fix and tune bikes so they keep rolling smoothly and
+  safely.
+
+[img02_alltag_komplex_.jpg] en rep 9
+  70 tok  ·  7.08 s  ·  Audio 5.63 s  ·  $0.0063
+  Oh, what a cool bike this is! It has a special seat on the back so a
+  child, maybe just like you, can sit there safely while a grown-up does all
+  the pedalling. That seat has soft padding and straps to keep the little
+  passenger cosy and snug, even on a bumpy ride!
+
+[img02_alltag_komplex_.jpg] en rep 10
+  68 tok  ·  6.57 s  ·  Audio 5.51 s  ·  $0.0063
+  Oh, what a cool bicycle this is! It has a special seat on the back so a
+  child can ride along safely, held in place with straps so they do not fall
+  off. Bicycles like this are great for families because grown-ups can bring
+  their little ones along on adventures without needing a car!
+
+[img03_alltag_mittel_.jpg] de warmup
+  142 tok  ·  9.45 s  ·  Audio 8.43 s  ·  $0.0078
+  Das große blaue Kuscheltier ist Relaxo, ein Pokémon, das am liebsten
+  schläft und isst – es kann bis zu zwei Wochen durchschlafen, ohne
+  aufzuwachen! Das orangefarbene Kuscheltier daneben sieht aus wie Glurak,
+  ein feuriger Drache, der aus einer kleinen Eidechse zu einem mächtigen
+  Flieger heranwächst. Die beiden sind beste Freunde auf dem Sofa und warten
+  bestimmt auf ihr nächstes Abenteuer mit dir!
+
+[img03_alltag_mittel_.jpg] de rep 1
+  181 tok  ·  7.53 s  ·  Audio 5.42 s  ·  $0.0084
+  Das blaue Plüschtier in der Mitte ist Relaxo, ein sehr bekanntes Pokémon,
+  das am liebsten schläft und isst – es kann sogar einen ganzen Monat lang
+  schlafen, ohne aufzuwachen! Das orangefarbene Plüschtier rechts daneben
+  ist Glurak, ein Feuer-Drachen-Pokémon, das aus einer kleinen Eidechse
+  namens Glumanda heranwächst. Beide Pokémon kommen aus einem Spiel und
+  einer Zeichentrickserie, in der Kinder als Trainer auf Abenteuerreise
+  gehen und Freundschaften mit solchen besonderen Wesen schließen.
+
+[img03_alltag_mittel_.jpg] de rep 2
+  151 tok  ·  8.85 s  ·  Audio 7.99 s  ·  $0.0079
+  Das blaue, runde Kuscheltier ist Relaxo, ein Pokémon, das für seine
+  Faulheit berühmt ist: Es schläft fast den ganzen Tag und wacht nur zum
+  Essen auf! Das orangefarbene Kuscheltier daneben ist Glurak, ein
+  Feuer-Drachen-Pokémon, das mit seinen Flügeln fliegen und Feuer spucken
+  kann. Beide kommen aus der Welt der Pokémon, in der Kinder als Trainer
+  besondere Tiere sammeln und mit ihnen auf Abenteuer gehen.
+
+[img03_alltag_mittel_.jpg] de rep 3
+  156 tok  ·  7.16 s  ·  Audio 5.59 s  ·  $0.0080
+  Das blau-weiße Kuscheltier ist Relaxo, ein Pokémon, das für sein
+  unglaubliches Schlaftalent bekannt ist – es kann bis zu 18 Stunden am Tag
+  dösen! Relaxo ist so schwer und gemütlich, dass es sich einfach nirgends
+  hinsetzen kann, ohne sofort einzuschlafen. Das orangefarbene Kuscheltier
+  daneben sieht aus wie Glurak, ein Feuer-Drachen-Pokémon, das eigentlich
+  ein treuer Freund von Relaxo in der Pokémon-Welt ist.
+
+[img03_alltag_mittel_.jpg] de rep 4
+  135 tok  ·  7.69 s  ·  Audio 6.25 s  ·  $0.0077
+  Das blaue Plüschtier ist Relaxo, ein sehr beliebtes Pokémon, das am
+  liebsten schläft und isst und dabei immer ganz zufrieden lächelt. Relaxo
+  ist so gemütlich und entspannt, dass es im Pokémon-Spiel sogar manchmal
+  mitten auf einer Straße schläft und die anderen gar nicht durchlässt!
+  Neben Relaxo liegt noch ein weiteres Pokémon-Plüschtier, das orangefarben
+  ist und Flügel hat.
+
+[img03_alltag_mittel_.jpg] de rep 5
+  172 tok  ·  9.65 s  ·  Audio 8.34 s  ·  $0.0082
+  Das große blaue Plüschtier ist Relaxo, ein Pokémon, das für seine extreme
+  Schlaffheit und seinen riesigen Hunger bekannt ist – es kann bis zu 400
+  Kilogramm wiegen und schläft fast den ganzen Tag! Das orangefarbene
+  Plüschtier daneben ist Glurak, ein Feuer-Drachen-Pokémon, das Flammen aus
+  seinem Maul spucken kann. Beide kommen aus der Welt von Pokémon, einem
+  japanischen Spiel und einer Zeichentrickserie, in der Kinder diese
+  besonderen Tiere sammeln und mit ihnen Abenteuer erleben.
+
+[img03_alltag_mittel_.jpg] de rep 6
+  157 tok  ·  7.01 s  ·  Audio 5.61 s  ·  $0.0080
+  Das blaue Kuscheltier ist Relaxo, ein Pokémon, das für seine unglaubliche
+  Faulheit bekannt ist – es schläft fast den ganzen Tag und frisst dabei bis
+  zu 400 Kilogramm Essen! Neben ihm liegt ein weiteres Pokémon-Kuscheltier,
+  das orange aussieht und wahrscheinlich Glurak ist, ein feuriger Drache.
+  Pokémon-Kuscheltiere sind so beliebt, weil Kinder ihre Lieblinge aus dem
+  Spiel oder der Serie einfach in die Arme nehmen möchten.
+
+[img03_alltag_mittel_.jpg] de rep 7
+  145 tok  ·  6.05 s  ·  Audio 3.95 s  ·  $0.0078
+  Das ist ein Snorlax, eines der berühmtesten Pokémon überhaupt! Snorlax ist
+  dafür bekannt, dass er am liebsten schläft und isst, manchmal sogar mitten
+  auf einer Straße, sodass alle anderen nicht mehr vorbeikommen. Und das
+  andere Plüschtier daneben ist ein Glurak, ein feuriger Drache, der
+  eigentlich der Freund von Snorlax sein könnte, auch wenn die beiden in der
+  Pokémon-Welt ganz unterschiedliche Kräfte haben.
+
+[img03_alltag_mittel_.jpg] de rep 8
+  140 tok  ·  4.61 s  ·  Audio 3.12 s  ·  $0.0077
+  Das blaue Plüschtier ist Relaxo, ein bekanntes Pokémon, das für seine
+  Schlaffreudigkeit und seinen riesigen Bauch geliebt wird. Relaxo ist so
+  entspannt, dass es im Spiel fast nichts aus der Ruhe bringt und am
+  liebsten einfach döst. Das orange Plüschtier daneben sieht aus wie Glurak,
+  ein feuriger Drache, der eigentlich das genaue Gegenteil von Relaxo ist,
+  nämlich wild und voller Energie!
+
+[img03_alltag_mittel_.jpg] de rep 9
+  146 tok  ·  5.48 s  ·  Audio 4.23 s  ·  $0.0078
+  Das blaue Kuscheltier ist Relaxo, ein berühmtes Pokémon, das am liebsten
+  isst und schläft und sich kaum etwas aus dem Trubel der Welt macht. Das
+  orangefarbene Pokémon daneben sieht aus wie Glurak, ein Feuer-Drache, der
+  eigentlich sehr wild und stark ist. Es ist lustig, dass die beiden hier so
+  friedlich nebeneinander auf dem Sofa sitzen, denn in der Pokémon-Welt
+  wären sie normalerweise Gegner im Kampf!
+
+[img03_alltag_mittel_.jpg] de rep 10
+  139 tok  ·  5.51 s  ·  Audio 3.82 s  ·  $0.0077
+  Das blaue Plüschtier auf dem Sofa ist Relaxo, ein Pokémon, das für seine
+  riesige Größe und seine extreme Schlaf- und Fresssucht bekannt ist. Relaxo
+  schläft fast den ganzen Tag und wacht nur auf, um zu essen, danach dreht
+  es sich einfach um und schläft weiter. In den Pokémon-Spielen ist Relaxo
+  so schwer und entspannt, dass es manchmal mitten auf einer Straße schläft
+  und den ganzen Verkehr blockiert!
+
+[img03_alltag_mittel_.jpg] en warmup
+  114 tok  ·  8.14 s  ·  Audio 5.51 s  ·  $0.0070
+  Oh, you found a Snorlax! Snorlax is a Pokémon who loves to eat and sleep
+  more than anything else in the world — in the games, he is so big and
+  heavy that he blocks entire roads and you have to play a special flute
+  just to wake him up. Next to him it looks like there might be a Charizard
+  plush too, and those two are actually very different friends — one just
+  wants to nap, and the other loves to fly and breathe fire!
+
+[img03_alltag_mittel_.jpg] en rep 1
+  100 tok  ·  6.91 s  ·  Audio 5.28 s  ·  $0.0068
+  Oh, those are Pokémon plushies! The big round blue one is Snorlax, a
+  Pokémon who loves to sleep and eat more than anything else — in the games,
+  he even blocks whole roads and you need a special flute to wake him up!
+  The orange one next to him looks like it could be Charizard, a
+  fire-breathing dragon Pokémon that is one of the most loved of all time.
+
+[img03_alltag_mittel_.jpg] en rep 2
+  111 tok  ·  6.82 s  ·  Audio 4.24 s  ·  $0.0069
+  Oh, how exciting! That big round blue one is Snorlax, a very famous
+  Pokémon who loves to eat and sleep all day long — in the Pokémon world, he
+  can sleep for twenty hours straight and only wakes up when he is hungry
+  again! The orange one beside him looks like it could be Charizard, a
+  fire-breathing dragon Pokémon, and together they are best friends resting
+  on the sofa just like you might do on a cozy afternoon.
+
+[img03_alltag_mittel_.jpg] en rep 3
+  109 tok  ·  5.54 s  ·  Audio 3.33 s  ·  $0.0069
+  Oh, how wonderful! Those are plush toys of Snorlax and Charizard, two very
+  famous Pokémon characters from a Japanese cartoon and video game series
+  that has been loved by children all around the world since the 1990s.
+  Snorlax loves to eat and sleep all day, while Charizard is a fierce
+  fire-breathing dragon, and even though they are so different, here they
+  are snuggled together on the sofa like the best of friends!
+
+[img03_alltag_mittel_.jpg] en rep 4
+  127 tok  ·  4.75 s  ·  Audio 2.41 s  ·  $0.0072
+  Oh, how cool, you have got a Snorlax plushie! Snorlax is a Pokémon who
+  loves to eat and sleep more than almost anything else, and in the Pokémon
+  games you even have to play a special flute to wake him up when he is
+  blocking the road. Next to him it looks like there is a Charizard plushie
+  too, and those two are actually total opposites, because Charizard is full
+  of fire and energy while Snorlax just wants to take a big cozy nap!
+
+[img03_alltag_mittel_.jpg] en rep 5
+  82 tok  ·  3.99 s  ·  Audio 2.37 s  ·  $0.0065
+  Oh, how fun! Those are plush toys of Pokémon, which are imaginary
+  creatures from a very popular Japanese game, cartoon and card series that
+  started in the 1990s. The big round blue and white one is Snorlax, a
+  Pokémon famous for sleeping almost all day and only waking up when it is
+  very, very hungry!
+
+[img03_alltag_mittel_.jpg] en rep 6
+  116 tok  ·  4.49 s  ·  Audio 2.54 s  ·  $0.0070
+  Oh, you found Snorlax and what looks like Charizard! Snorlax is a Pokémon
+  who loves to eat and sleep more than almost anything else, and his tummy
+  is so big because he needs to eat hundreds of kilograms of food before he
+  can fall asleep. Charizard is a fire-breathing dragon Pokémon, and even
+  though he looks fierce, he is actually very loyal and only breathes fire
+  at opponents who are strong enough to be a real challenge for him!
+
+[img03_alltag_mittel_.jpg] en rep 7
+  84 tok  ·  3.63 s  ·  Audio 2.01 s  ·  $0.0065
+  Oh, how exciting! That big round blue one is Snorlax, a Pokémon famous for
+  sleeping almost all day long and only waking up when it is very, very
+  hungry. And the orange one next to it looks like Charizard, a Pokémon that
+  can fly and breathe fire, which makes them quite an unlikely pair of sofa
+  friends!
+
+[img03_alltag_mittel_.jpg] en rep 8
+  113 tok  ·  4.68 s  ·  Audio 2.23 s  ·  $0.0070
+  Oh, those are Pokémon plushies! The big round blue and white one is
+  Snorlax, a Pokémon who loves sleeping and eating more than anything else —
+  in the Pokémon games, he is so heavy that he blocks entire roads and you
+  need a special flute to wake him up! The orange one next to him looks like
+  it could be Charizard, a fierce fire-breathing dragon Pokémon who is
+  actually very loyal to trainers who are kind to him.
+
+[img03_alltag_mittel_.jpg] en rep 9
+  111 tok  ·  5.73 s  ·  Audio 2.71 s  ·  $0.0069
+  Oh, how exciting, you have two Pokémon plushies there! The big round blue
+  one is Snorlax, a Pokémon famous for doing almost nothing but eating and
+  sleeping all day long, and kids everywhere love him because he is so cosy
+  and cuddly. The orange one beside him looks like it could be Charizard, a
+  powerful fire-breathing dragon Pokémon that starts out as a tiny little
+  Charmander before it grows up and learns to fly!
+
+[img03_alltag_mittel_.jpg] en rep 10
+  113 tok  ·  5.59 s  ·  Audio 3.98 s  ·  $0.0070
+  Oh, those are Pokémon plushies, and the big round blue one is Snorlax!
+  Snorlax is famous for being incredibly sleepy and hungry — in the Pokémon
+  games and cartoon, it can sleep for most of the day and needs a special
+  flute music to wake it up. The orange one next to it looks like it could
+  be Charizard, a fire-breathing dragon Pokémon who is one of the most loved
+  Pokémon of all time!
+
+[img04_bilderbuch_einfach_.jpg] de warmup
+  103 tok  ·  4.31 s  ·  Audio 3.25 s  ·  $0.0072
+  Das ist ein Hündchen, das gerade zu seinem Fressnapf läuft –
+  wahrscheinlich hat es Hunger und freut sich riesig auf sein Futter! Hunde
+  haben eine super feine Nase und können ihr Essen schon riechen, lange
+  bevor sie es sehen. Deshalb wedeln sie so aufgeregt mit dem Schwanz, wenn
+  es Zeit zum Fressen ist!
+
+[img04_bilderbuch_einfach_.jpg] de rep 1
+  147 tok  ·  5.96 s  ·  Audio 4.80 s  ·  $0.0078
+  Das ist ein niedlicher Hund aus einem Kinderbuch oder einer Spielkarte,
+  und sein Bauch fühlt sich bestimmt ganz flauschig und rau an, weil er aus
+  echtem Stoff gemacht ist, damit Kinder ihn anfassen können. Das nennt man
+  ein Fühlbuch oder eine Fühlkarte, und die gibt es, damit kleine Kinder
+  lernen, wie sich verschiedene Dinge anfühlen. Der Hund schaut gerade auf
+  sein rotes Napf mit Leckerlis und freut sich bestimmt sehr auf sein
+  Mittagessen!
+
+[img04_bilderbuch_einfach_.jpg] de rep 2
+  101 tok  ·  5.58 s  ·  Audio 4.12 s  ·  $0.0072
+  Das ist ein fröhlicher Hund, der gerade zu seinem roten Futternapf schaut!
+  Hunde fressen aus einem Napf, weil sie keine Hände haben, um einen Teller
+  festzuhalten. Weißt du, was Hunde am liebsten mögen? Sie lieben es,
+  gestreichelt zu werden und mit Menschen zusammen zu sein – fast noch mehr
+  als Fressen!
+
+[img04_bilderbuch_einfach_.jpg] de rep 3
+  135 tok  ·  5.52 s  ·  Audio 3.98 s  ·  $0.0077
+  Das ist ein fröhlicher Hund aus einem Kinderbuch, und das Flauschige auf
+  seinem Bauch fühlt sich ganz weich an, wenn man es berührt – das nennt man
+  ein Fühlbuch! Der Hund hat ein rotes Halsband um, daran erkennt man, dass
+  er ein Haustier ist und einen Menschen hat, der ihn liebt und pflegt. In
+  seiner Schüssel liegen Leckerlis, denn Hunde brauchen jeden Tag zu
+  fressen, genau wie du!
+
+[img04_bilderbuch_einfach_.jpg] de rep 4
+  138 tok  ·  5.18 s  ·  Audio 3.92 s  ·  $0.0077
+  Das ist ein Hund aus einem Kinderbuch, und sein Bauch fühlt sich bestimmt
+  ganz flauschig und weich an, weil er aus echtem Stoff gemacht ist! Der
+  Hund steht vor seinem Napf, und darin liegt sein Futter, das sind kleine
+  Happen, die extra für Hunde gemacht werden, damit sie groß und stark
+  bleiben. Hunde freuen sich immer riesig auf ihr Futter und wedeln dabei
+  ganz aufgeregt mit dem Schwanz, genau wie dieser Hund hier!
+
+[img04_bilderbuch_einfach_.jpg] de rep 5
+  102 tok  ·  4.36 s  ·  Audio 2.88 s  ·  $0.0072
+  Das ist ein kleines Hündchen, das gerade zu seinem Fressnapf läuft – und
+  weißt du was? Hunde haben eine super-feine Nase und können schon von weit
+  weg riechen, wenn ihr Futter fertig ist! Der flauschige Bauch des Hundes
+  fühlt sich bestimmt ganz weich an, so wie echtes Hundefell.
+
+[img04_bilderbuch_einfach_.jpg] de rep 6
+  146 tok  ·  5.76 s  ·  Audio 4.54 s  ·  $0.0078
+  Das ist ein Hund aus einem Kinderbuch oder einer Spielkarte, und sein
+  Bauch fühlt sich wahrscheinlich flauschig und rau an, weil dort echtes
+  Textil aufgeklebt ist, damit man ihn anfassen kann. Der Hund steht vor
+  seinem Napf, und Hunde freuen sich immer besonders auf ihr Futter, genau
+  wie du dich über dein Lieblingsessen freust. Das Tolle an solchen Büchern
+  ist, dass man nicht nur lesen, sondern auch fühlen und entdecken kann!
+
+[img04_bilderbuch_einfach_.jpg] de rep 7
+  128 tok  ·  5.10 s  ·  Audio 3.62 s  ·  $0.0076
+  Das ist ein fröhlicher kleiner Hund mit einem roten Halsband, und er steht
+  vor seinem Napf voller Leckerlis! Hunde fressen am liebsten aus einem
+  eigenen Napf, weil sie so genau wissen, dass das Futter nur für sie ist.
+  Das Flauschige auf seinem Bauch fühlt sich wahrscheinlich ganz weich an,
+  weil das Buch möchte, dass du spürst, wie kuschelig ein Hundefell ist!
+
+[img04_bilderbuch_einfach_.jpg] de rep 8
+  98 tok  ·  4.36 s  ·  Audio 3.47 s  ·  $0.0071
+  Das ist ein fröhlicher Hund, der gleich aus seinem roten Napf fressen
+  wird! Hunde haben immer Hunger nach dem Spielen, genau wie du vielleicht
+  nach dem Toben draußen. Das Flauschige auf dem Bauch des Hundes fühlt sich
+  bestimmt ganz weich an, wenn du es mit dem Finger berührst.
+
+[img04_bilderbuch_einfach_.jpg] de rep 9
+  149 tok  ·  5.16 s  ·  Audio 3.67 s  ·  $0.0079
+  Das ist ein kleines Buch oder eine Karte mit einem aufgeklebten Stück
+  echtem, flauschigem Stoff auf dem Hund – das kannst du nämlich wirklich
+  anfassen und fühlen! Solche Bücher nennt man Fühlbücher, und sie sind
+  dafür gemacht, dass Kinder nicht nur schauen, sondern auch mit den Fingern
+  entdecken, wie sich verschiedene Dinge anfühlen. Der Hund hier hat gerade
+  sein Futter vor sich und wartet sicher schon ganz ungeduldig aufs Fressen!
+
+[img04_bilderbuch_einfach_.jpg] de rep 10
+  142 tok  ·  6.62 s  ·  Audio 4.79 s  ·  $0.0078
+  Das ist ein Hund aus einem Kinderbuch, und sein Bauch fühlt sich bestimmt
+  ganz flauschig und kuschelig an, denn er ist mit echtem Stoff gemacht! Der
+  Hund schaut auf sein rotes Napf voller Leckerlis, und genau so freuen sich
+  echte Hunde auch immer riesig, wenn es Futter gibt. Wusstest du, dass
+  Hunde ihren Schwanz wedeln, wenn sie glücklich sind, und dieser Hund
+  wedelt bestimmt gerade ganz aufgeregt!
+
+[img04_bilderbuch_einfach_.jpg] en warmup
+  82 tok  ·  5.48 s  ·  Audio 4.56 s  ·  $0.0065
+  That puppy has a fluffy tummy made of real soft material you can touch,
+  which makes the picture extra special and fun to feel! The red bowl is
+  called a food bowl, and dogs eat from it every single day because they
+  cannot open the fridge themselves. Dogs wag their tails when they are
+  happy, and this little pup looks very excited about dinnertime!
+
+[img04_bilderbuch_einfach_.jpg] en rep 1
+  109 tok  ·  7.21 s  ·  Audio 5.96 s  ·  $0.0069
+  That fluffy round patch on the doggy's tummy is not just a picture — you
+  can actually touch it and feel that it is soft and fuzzy, like a real
+  puppy's fur! The little red bowl next to the dog is full of kibble, which
+  is the crunchy food that dogs eat every single day to stay strong and
+  happy. Did you know that dogs wag their tails when they are excited about
+  dinner, just like you might jump up and down when your favourite food is
+  ready?
+
+[img04_bilderbuch_einfach_.jpg] en rep 2
+  105 tok  ·  7.40 s  ·  Audio 6.37 s  ·  $0.0069
+  That is a page from a touch-and-feel book, and the fluffy patch on the
+  dog's tummy is made from a special soft material so you can stroke it,
+  just like real fur! The little dog is wearing a collar with a tag on it,
+  which is how people know who a dog belongs to if it ever gets lost. Dogs
+  have bowls like that red one because they like to eat and drink at the
+  same spot every day, almost like having their very own little table!
+
+[img04_bilderbuch_einfach_.jpg] en rep 3
+  83 tok  ·  4.96 s  ·  Audio 3.26 s  ·  $0.0065
+  Oh, what a cute puppy card! That fluffy round tummy you can feel in the
+  middle is made of a special bumpy material so your fingers can touch it
+  and feel something different, almost like stroking a real dog's fur. The
+  puppy is about to eat from his bowl, and dogs need to eat every single day
+  to stay strong and happy, just like you do!
+
+[img04_bilderbuch_einfach_.jpg] en rep 4
+  95 tok  ·  5.66 s  ·  Audio 3.47 s  ·  $0.0067
+  Oh, what a lovely puppy card! The fluffy part in the middle is real
+  texture you can touch with your fingers, because this is a touch-and-feel
+  book or card that helps little children learn what a dog's fur feels like
+  without needing a real dog right there. Dogs like this one wear a collar
+  with a tag on it so that if they ever get lost, someone can find out where
+  they live and bring them safely home!
+
+[img04_bilderbuch_einfach_.jpg] en rep 5
+  110 tok  ·  4.72 s  ·  Audio 4.72 s  ·  $0.0069
+  That puppy on the card has a fuzzy tummy you can actually touch and feel,
+  which makes it a special kind of book or card called a "touch and feel" —
+  they are made to help little children learn what different things feel
+  like, like soft fur or rough bark. The dog's bowl is full of kibble, which
+  is the crunchy food that real dogs eat every day to stay healthy and
+  strong. Dogs wag their tails when they are happy, just like this one seems
+  to be doing!
+
+[img04_bilderbuch_einfach_.jpg] en rep 6
+  81 tok  ·  3.30 s  ·  Audio 2.08 s  ·  $0.0065
+  Oh, what a fluffy little puppy! That fuzzy round tummy is made from a
+  special soft material you can actually touch and feel, because this book
+  was made to help you learn with your fingers as well as your eyes. Dogs
+  like this one have a food bowl so they can eat their kibble every day,
+  just like you have your own plate at dinnertime!
+
+[img04_bilderbuch_einfach_.jpg] en rep 7
+  75 tok  ·  3.61 s  ·  Audio 2.06 s  ·  $0.0064
+  What a fluffy puppy! That round fuzzy part in the middle is actually a
+  texture you can touch and feel, which makes the book extra fun because
+  your fingers can feel how soft a dog's fur really is. Dogs wag their tails
+  and eat kibble from bowls just like the one in the picture when they are
+  happy and hungry!
+
+[img04_bilderbuch_einfach_.jpg] en rep 8
+  89 tok  ·  4.82 s  ·  Audio 3.07 s  ·  $0.0066
+  Oh, what a sweet puppy card! Do you feel that fluffy, bumpy part on the
+  puppy's tummy? That is called a texture, and it is there so you can touch
+  it with your fingers and feel what fur might feel like in real life. The
+  puppy has a little bowl of food, just like real dogs do, because dogs need
+  to eat every single day to stay happy and healthy!
+
+[img04_bilderbuch_einfach_.jpg] en rep 9
+  82 tok  ·  6.46 s  ·  Audio 4.79 s  ·  $0.0065
+  Oh, what a sweet puppy card! Did you notice that fluffy round part on the
+  dog's tummy? That is real fuzzy material that you can actually touch and
+  feel, which makes the card extra special and fun for little hands. The
+  dog's red bowl is called a food bowl, and puppies eat from it every single
+  day, just like you eat from your plate!
+
+[img04_bilderbuch_einfach_.jpg] en rep 10
+  75 tok  ·  5.54 s  ·  Audio 4.29 s  ·  $0.0064
+  Oh, what a fluffy puppy! That round fuzzy part in the middle is a
+  touch-and-feel patch, so you can stroke it and feel soft fur just like a
+  real dog. The red bowl next to him is called a food bowl, and puppies eat
+  from bowls like that every single day so they grow big and strong!
+
+[img05_bilderbuch_komplex_.jpg] de warmup
+  174 tok  ·  7.08 s  ·  Audio 4.71 s  ·  $0.0082
+  Das ist ein Wimmelbild von einem Haus, das man von innen und außen
+  gleichzeitig sehen kann, als wäre die Wand weggenommen worden. In echten
+  Häusern kann man natürlich nicht durch die Wände schauen, aber so ein
+  Schnittbild hilft uns zu verstehen, was in den verschiedenen Zimmern
+  passiert, zum Beispiel im Badezimmer, in der Küche oder im Schlafzimmer.
+  Das Spannende an Wimmelbildern ist, dass immer ganz viele kleine
+  Geschichten gleichzeitig passieren, und jedes Mal, wenn man genau
+  hinschaut, entdeckt man etwas Neues!
+
+[img05_bilderbuch_komplex_.jpg] de rep 1
+  142 tok  ·  5.28 s  ·  Audio 3.32 s  ·  $0.0078
+  Was du hier siehst, ist ein Haus von innen und von außen gleichzeitig, so
+  als ob jemand die Wände weggenommen hätte, damit wir alles auf einmal
+  sehen können. In echten Häusern kann man das natürlich nicht, aber in
+  Büchern ist das ein toller Trick, der sich "Schnittzeichnung" nennt. So
+  können wir schauen, was die Familie in der Küche, im Bad und im Garten
+  gleichzeitig macht, fast wie eine Superheldenpower, durch Wände zu sehen!
+
+[img05_bilderbuch_komplex_.jpg] de rep 2
+  177 tok  ·  6.47 s  ·  Audio 4.53 s  ·  $0.0083
+  Was du hier siehst, ist ein Wimmelbild von einem Haus – und das Tolle
+  daran ist, dass man wie durch eine Zauberwand hindurchschauen kann, also
+  sowohl die Räume drinnen als auch den Garten draußen auf einmal sieht. In
+  echten Häusern hat jedes Zimmer eine eigene Aufgabe: Im Schlafzimmer
+  schläft man, in der Küche wird gekocht, und im Badezimmer wäscht man sich.
+  Wimmelbücher sind so gemacht, dass man immer wieder etwas Neues entdeckt –
+  schau mal, ob du ein Tier oder einen Feuerwehrmann findest!
+
+[img05_bilderbuch_komplex_.jpg] de rep 3
+  167 tok  ·  5.48 s  ·  Audio 3.13 s  ·  $0.0081
+  Was du hier siehst, ist ein Schnitt durch ein Zuhause, so als ob jemand
+  das Dach und die Wände weggenommen hätte, damit wir hineinschauen können.
+  In jedem Zimmer passiert gerade etwas anderes: Im Badezimmer wäscht sich
+  jemand, in der Küche wird gekocht, und draußen spielen Kinder auf der
+  Straße. So ein Bild nennt man einen Querschnitt, und Architekten, also die
+  Menschen, die Häuser planen, zeichnen solche Bilder, um zu zeigen, wie ein
+  Haus von innen aussehen soll.
+
+[img05_bilderbuch_komplex_.jpg] de rep 4
+  184 tok  ·  6.67 s  ·  Audio 4.09 s  ·  $0.0084
+  Was du hier siehst, ist ein Schnittbild eines Hauses – so als würde man
+  die Wand wegnehmen und direkt hineinschauen, wie in einem Puppenhaus! In
+  einem echten Haus kann man natürlich nicht durch die Wände sehen, aber so
+  ein Bild hilft uns zu verstehen, was in den verschiedenen Zimmern
+  passiert: im Schlafzimmer wird geschlafen, im Bad gewaschen, in der Küche
+  gekocht und im Flur zieht man die Schuhe aus. Das Spannende ist, dass
+  draußen vor dem Haus das Leben genauso weitergeht – mit Kindern, die
+  spielen, und Erwachsenen, die arbeiten.
+
+[img05_bilderbuch_komplex_.jpg] de rep 5
+  148 tok  ·  5.01 s  ·  Audio 2.69 s  ·  $0.0079
+  Was du hier siehst, ist ein Wimmelbilder-Querschnitt durch ein ganzes Haus
+  und seine Umgebung! In einem echten Haus gibt es viele Zimmer, die man
+  normalerweise nicht gleichzeitig sehen kann, weil Wände dazwischen sind –
+  hier wurden die Wände einfach weggemalt, damit du überall hineinschauen
+  kannst. Das Tolle ist, dass in jedem Zimmer gerade etwas anderes passiert,
+  genau wie in einer echten Familie, wo alle gleichzeitig verschiedene Dinge
+  tun.
+
+[img05_bilderbuch_komplex_.jpg] de rep 6
+  126 tok  ·  4.78 s  ·  Audio 3.23 s  ·  $0.0075
+  Was du hier siehst, ist ein Wimmelbilderbuch, das zeigt, wie eine ganze
+  Familie ihren Alltag erlebt: drinnen im Haus und draußen auf der Straße.
+  Das Tolle an so einem Wimmelbild ist, dass man jedes Mal, wenn man genauer
+  hinschaut, etwas Neues entdeckt, das man vorher noch gar nicht gesehen
+  hat. Such doch mal, ob du ein Tier findest, das gerade Unfug macht!
+
+[img05_bilderbuch_komplex_.jpg] de rep 7
+  164 tok  ·  5.13 s  ·  Audio 3.03 s  ·  $0.0081
+  Was du hier siehst, ist ein Wimmelbilder-Haus, bei dem man durch die Wände
+  hindurchschauen kann, als wäre es aufgeschnitten wie ein Puppenhaus. In
+  einem echten Haus würde man natürlich nur die Außenwände sehen, aber der
+  Zeichner hat uns einen geheimen Blick nach drinnen geschenkt, damit wir
+  entdecken können, was in jedem Zimmer passiert. Das Tolle an Wimmelbildern
+  ist, dass man sie immer wieder anschauen kann und jedes Mal etwas Neues
+  entdeckt, das man vorher noch nicht gesehen hat!
+
+[img05_bilderbuch_komplex_.jpg] de rep 8
+  153 tok  ·  4.99 s  ·  Audio 3.15 s  ·  $0.0079
+  Was du hier siehst, ist ein Haus von innen und außen gleichzeitig, so als
+  ob jemand die Wände weggenommen hätte, damit wir hineinschauen können. In
+  einem echten Haus kann man natürlich nicht durch die Wände schauen, aber
+  Zeichner machen das manchmal, damit wir sehen, was in jedem Zimmer
+  passiert. Das Besondere daran ist, dass in diesem Haus ganz viele
+  verschiedene Dinge gleichzeitig passieren, genau wie in deinem Zuhause, wo
+  manchmal jeder etwas anderes macht.
+
+[img05_bilderbuch_komplex_.jpg] de rep 9
+  150 tok  ·  6.34 s  ·  Audio 4.47 s  ·  $0.0079
+  Was du hier siehst, ist ein Wimmelb­uch – und das ist etwas ganz
+  Besonderes! Darin steckt das Leben vieler Menschen gleichzeitig: Im Haus
+  schlafen, essen und waschen sich die Leute, draußen spielen Kinder, ein
+  Feuerwehrmann ist unterwegs, und ein Hund tobt herum. Ein Wimmelbuch hat
+  keine Geschichte zum Vorlesen – stattdessen erfindet du selbst eine, indem
+  du immer neue Dinge entdeckst, die du vorher noch nicht gesehen hast.
+
+[img05_bilderbuch_komplex_.jpg] de rep 10
+  187 tok  ·  6.19 s  ·  Audio 3.82 s  ·  $0.0084
+  Was du hier siehst, ist ein Wimmelb­uch – ein ganz besonderes Bilderbuch,
+  das kei­ne Geschichte mit Wörtern erzählt, sondern mit ganz vielen kleinen
+  Szenen auf einmal. Man schaut rein und entdeckt immer wieder etwas Neues:
+  ein Kind auf dem Roller, eine Katze, die durch die Gegend springt, oder
+  jemand auf der Toilette – und jedes Mal, wenn du schaust, fällt dir etwas
+  auf, das du vorher noch gar nicht gesehen hattest. Das Tolle an
+  Wimmelbüchern ist, dass du dir die Geschichte selbst ausdenken kannst,
+  denn es gibt kein Richtig oder Falsch!
+
+[img05_bilderbuch_komplex_.jpg] en warmup
+  76 tok  ·  4.94 s  ·  Audio 3.24 s  ·  $0.0064
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, like someone sliced it open so you can peek into every
+  room at once — that is called a cross-section. You can see people eating,
+  sleeping, washing, and playing, because a home is always full of different
+  things happening all at the same moment!
+
+[img05_bilderbuch_komplex_.jpg] en rep 1
+  92 tok  ·  5.27 s  ·  Audio 3.46 s  ·  $0.0067
+  What a busy picture! This looks like a special kind of book that shows you
+  all the rooms inside a house at the same time, like if you cut the house
+  open and peeked inside — that is called a cross-section. You can see a
+  bedroom, a bathroom, a kitchen, and outside on the street too, which means
+  this book wants to show you how a whole family lives through their day,
+  from morning to night!
+
+[img05_bilderbuch_komplex_.jpg] en rep 2
+  92 tok  ·  4.52 s  ·  Audio 2.47 s  ·  $0.0067
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, like someone cut it open so you can peek in every room —
+  that is called a cross-section, and architects use drawings like this to
+  plan buildings. Outside you can see children playing, a dog causing
+  mischief, and even firefighters, which shows that a neighbourhood is full
+  of people all doing different things at the very same moment.
+
+[img05_bilderbuch_komplex_.jpg] en rep 3
+  106 tok  ·  4.82 s  ·  Audio 2.62 s  ·  $0.0069
+  What a busy picture! This looks like a special kind of book called a
+  "Wimmelbuch," which means "teeming book" in German — it is full of tiny
+  people all doing different things at the same time, so you can look at it
+  again and again and always find something new. Every person in the picture
+  has their own little story happening, like the children going to school,
+  the family eating together, and someone taking a bath — all at once, just
+  like in real life!
+
+[img05_bilderbuch_komplex_.jpg] en rep 4
+  78 tok  ·  4.29 s  ·  Audio 2.21 s  ·  $0.0065
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, like if someone sliced it open so you can peek into
+  every room — that kind of picture is called a cross-section. You can see
+  people eating, sleeping, washing, and even playing outside, because a
+  house is never really quiet — something is always happening somewhere!
+
+[img05_bilderbuch_komplex_.jpg] en rep 5
+  85 tok  ·  3.83 s  ·  Audio 2.17 s  ·  $0.0066
+  What a busy picture! This looks like a cross-section of a house, which
+  means someone has cut away the walls so you can peek inside all the rooms
+  at once, just like a dolls' house. Isn't it clever that you can see the
+  bedroom, the bathroom, the kitchen, and the garden all at the same time,
+  and watch what every person is doing on the same day?
+
+[img05_bilderbuch_komplex_.jpg] en rep 6
+  79 tok  ·  5.17 s  ·  Audio 3.66 s  ·  $0.0065
+  What a busy picture! This looks like a whole house cut open so you can
+  peek inside all the rooms at once, like a dolls' house — and that is
+  called a cross-section. Outside you can see children going to school with
+  their backpacks, and a dog who looks like he is causing a little mischief,
+  which happens in real houses too!
+
+[img05_bilderbuch_komplex_.jpg] en rep 7
+  84 tok  ·  4.20 s  ·  Audio 2.47 s  ·  $0.0065
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, so you can peek into every room just like a dollhouse —
+  that is something you cannot do with a real house! And look outside too,
+  where children are playing, riding scooters, and going to school, because
+  a home is not just the building but everything that happens around it as
+  well.
+
+[img05_bilderbuch_komplex_.jpg] en rep 8
+  97 tok  ·  4.88 s  ·  Audio 3.41 s  ·  $0.0067
+  What a busy picture! This shows a whole house with different rooms, like a
+  bedroom, a bathroom, and a kitchen, plus the garden and street outside —
+  it is like looking at a dolls' house cut open so you can peek inside every
+  room at once. The really cool thing is that a house keeps everyone safe
+  and warm, and each room has its own special job, just like the people in
+  your family each have their own things they like to do.
+
+[img05_bilderbuch_komplex_.jpg] en rep 9
+  94 tok  ·  6.35 s  ·  Audio 4.37 s  ·  $0.0067
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, so you can peek into every room like a little mouse —
+  that is called a cross-section. The people inside are doing all the things
+  families do every day, like eating breakfast, taking a bath, and getting
+  ready to go outside, and the children on the street are heading off on a
+  big adventure with their backpacks and scooters!
+
+[img05_bilderbuch_komplex_.jpg] en rep 10
+  94 tok  ·  5.68 s  ·  Audio 3.60 s  ·  $0.0067
+  What a busy picture! This shows a whole house from the inside and outside
+  at the same time, like someone cut it open so you can peek in — that is
+  called a cross-section, and architects use drawings just like this to plan
+  real buildings. Every room tells a little story: someone is sleeping,
+  someone is cooking, someone is on their way to school, and outside the
+  children are playing — just like a whole day happening all at once!
+
+[img06_bilderbuch_mittel_.jpg] de warmup
+  128 tok  ·  4.67 s  ·  Audio 3.19 s  ·  $0.0076
+  Ein Elefant, eine Maus und ein Hase stehen an einem Käsetresen, genau wie
+  in einem richtigen Käseladen! Käse wird aus Milch gemacht: Man wärmt die
+  Milch, lässt sie dick werden und presst sie dann in eine Form, wo sie
+  langsam reift und seinen leckeren Geschmack bekommt. Das Lustige ist, dass
+  manche Käsesorten jahrelang reifen müssen, bevor man sie essen darf!
+
+[img06_bilderbuch_mittel_.jpg] de rep 1
+  151 tok  ·  5.67 s  ·  Audio 2.96 s  ·  $0.0079
+  Oh, schau mal, das ist eine lustige Szene aus einem Kinderbuch, in der
+  Tiere einen Käseladen betreiben! Käse wird aus Milch gemacht und muss oft
+  wochenlang oder sogar monatelang reifen, bevor man ihn essen kann, deshalb
+  hat er so viele verschiedene Formen und Farben. Das Witzige daran ist,
+  dass echte Mäuse tatsächlich sehr gerne Käse mögen, und genau deshalb hat
+  der Zeichner wohl auch eine kleine Maus mitten in das Käseregal gesetzt!
+
+[img06_bilderbuch_mittel_.jpg] de rep 2
+  160 tok  ·  5.92 s  ·  Audio 4.34 s  ·  $0.0080
+  Was du da siehst, ist eine lustige Käsetheke – so einen Tresen gibt es in
+  echten Käseläden oder auf Märkten, wo viele verschiedene Käsesorten
+  ausliegen, damit man sie anschauen und probieren kann. Käse wird aus Milch
+  gemacht: Die Milch wird dick, dann geformt und manchmal wochenlang in
+  einem kühlen Keller gelagert, bis er seinen besonderen Geschmack bekommt.
+  Das Witzige auf dem Bild ist, dass die Tiere selbst einkaufen gehen –
+  genau wie du mit deinen Eltern!
+
+[img06_bilderbuch_mittel_.jpg] de rep 3
+  156 tok  ·  6.00 s  ·  Audio 4.11 s  ·  $0.0080
+  Das ist ein witziges Bild aus einem Kinderbuch, in dem Tiere einen
+  Käseladen betreiben – der Elefant ist der Kunde, und ein Känguru mit
+  Kochmütze arbeitet hinter der Theke. Käse wird schon seit Tausenden von
+  Jahren gemacht: Man wärmt Milch an, gibt etwas Besonderes dazu, und dann
+  wird die Milch fest – das ist dann Käse! Die vielen Löcher im gelben Käse
+  entstehen übrigens durch kleine Gasbläschen, die beim Reifen im Inneren
+  entstehen.
+
+[img06_bilderbuch_mittel_.jpg] de rep 4
+  129 tok  ·  4.93 s  ·  Audio 3.27 s  ·  $0.0076
+  Oh, schau mal, das ist ein lustiges Bild aus einem Kinderbuch, wo Tiere
+  einen Käseladen betreiben! Käse wird aus Milch gemacht und muss manchmal
+  wochenlang oder sogar monatelang reifen, bevor man ihn essen kann. Das
+  Besondere an Käse ist, dass es ihn in ganz vielen verschiedenen Formen
+  gibt, manche haben sogar Löcher drin, weil beim Reifen kleine Gasbläschen
+  entstehen!
+
+[img06_bilderbuch_mittel_.jpg] de rep 5
+  120 tok  ·  5.57 s  ·  Audio 4.43 s  ·  $0.0074
+  Schau mal, da ist ein lustiger Käseladen, in dem Tiere arbeiten und
+  einkaufen! Käse wird aus Milch gemacht und muss manchmal viele Wochen oder
+  sogar Monate reifen, bevor man ihn essen kann. Besonders spannend ist,
+  dass die großen Löcher im gelben Käse durch winzige Gasbläschen entstehen,
+  die beim Reifen im Käse eingeschlossen werden.
+
+[img06_bilderbuch_mittel_.jpg] de rep 6
+  125 tok  ·  5.07 s  ·  Audio 3.87 s  ·  $0.0075
+  Schau mal, da sind ganz viele lustige Tiere in einem Käseladen – ein
+  Elefant, ein Känguru und noch viele mehr! Käse wird aus Milch gemacht, und
+  je länger er reift, desto kräftiger schmeckt er. Das Spannende ist, dass
+  die Löcher im Käse entstehen, weil winzige Bläschen darin aufsteigen –
+  genau wie Luftblasen in einem Glas Wasser!
+
+[img06_bilderbuch_mittel_.jpg] de rep 7
+  139 tok  ·  5.07 s  ·  Audio 3.03 s  ·  $0.0077
+  Schau mal, das ist eine lustige Szene aus einem Bilderbuch, in der
+  verschiedene Tiere zusammen in einem Käseladen stehen! Käse wird aus Milch
+  hergestellt und es gibt ihn in ganz vielen Sorten, manche mit großen
+  Löchern drin, manche weich und cremig, und jeder schmeckt ein bisschen
+  anders. Das Spannende ist, dass Käse früher erfunden wurde, weil Menschen
+  Milch haltbar machen wollten, damit sie nicht so schnell schlecht wird.
+
+[img06_bilderbuch_mittel_.jpg] de rep 8
+  164 tok  ·  8.45 s  ·  Audio 6.25 s  ·  $0.0081
+  Was du da siehst, ist eine lustige Käsetheke, wie man sie in einem
+  richtigen Käseladen findet – dort liegt der Käse auf einem Tablett, damit
+  die Kunden ihn gut sehen und aussuchen können. Käse wird aus Milch
+  gemacht: Man wärmt die Milch, gibt etwas Besonderes dazu, damit sie fest
+  wird, und dann reift der Käse manchmal wochenlang in einem kühlen Raum,
+  bevor er gegessen werden darf. Das Witzige an dem Bild ist, dass die Tiere
+  selbst einkaufen gehen – so als wären sie Menschen!
+
+[img06_bilderbuch_mittel_.jpg] de rep 9
+  160 tok  ·  8.63 s  ·  Audio 6.61 s  ·  $0.0080
+  Schau mal, da ist ein lustiger Käseladen, in dem Tiere einkaufen – ein
+  Elefant, ein Bär und eine kleine Maus stehen vor einer großen Käsetheke!
+  Käse wird aus Milch gemacht: Man wärmt die Milch, lässt sie dick werden
+  und presst sie dann in eine Form – und je länger der Käse liegt, desto
+  stärker schmeckt er. Das Lustige ist, dass echte Käseläden früher oft
+  Mäuse als größte Feinde hatten, weil die so gerne naschen – und hier macht
+  die Maus das auch!
+
+[img06_bilderbuch_mittel_.jpg] de rep 10
+  132 tok  ·  5.73 s  ·  Audio 4.61 s  ·  $0.0076
+  Das ist eine lustige Zeichnung aus einem Kinderbuch, in der Tiere wie ein
+  Elefant, ein Känguru und eine Maus an einem Käsetresen stehen – so wie in
+  einem richtigen Käseladen! Käse wird aus Milch gemacht und muss oft
+  wochenlang oder sogar monatelang reifen, bevor man ihn essen kann. Das
+  Spannende dabei ist: Je länger Käse reift, desto kräftiger und würziger
+  schmeckt er!
+
+[img06_bilderbuch_mittel_.jpg] en warmup
+  71 tok  ·  3.67 s  ·  Audio 2.19 s  ·  $0.0063
+  Oh, what a funny picture! This looks like a cheese shop, where someone
+  sells lots of different kinds of cheese — and it seems like all the
+  animals have sneaked in to grab some! Cheese is made from milk, and it can
+  taste mild and soft or strong and smelly, depending on how long it has
+  been stored.
+
+[img06_bilderbuch_mittel_.jpg] en rep 1
+  68 tok  ·  5.03 s  ·  Audio 3.50 s  ·  $0.0063
+  Oh, what a funny picture! These cartoon animals are at a cheese shop, and
+  cheese is made from milk — it takes weeks or even months to become hard
+  and tasty, and that's why some cheeses have a strong smell. The little
+  mouse is probably the happiest one there, because mice absolutely love
+  cheese!
+
+[img06_bilderbuch_mittel_.jpg] en rep 2
+  99 tok  ·  5.13 s  ·  Audio 3.44 s  ·  $0.0068
+  Oh, what a funny picture! This looks like a cheese shop, and cheese is
+  made from milk — farmers collect milk from cows, and then people use a
+  special trick to turn it thick and solid, almost like magic. The animals
+  in the picture seem to be having a big adventure shopping for all the
+  different kinds of cheese, and did you know that the holes in Swiss cheese
+  are actually made by tiny bubbles of gas that get trapped inside while the
+  cheese is growing!
+
+[img06_bilderbuch_mittel_.jpg] en rep 3
+  79 tok  ·  5.10 s  ·  Audio 3.51 s  ·  $0.0065
+  Oh, what a funny picture! These cartoon animals are at a cheese counter,
+  just like in a real shop where a person behind the counter cuts and wraps
+  different kinds of cheese for you. Cheese is made from milk, and the holes
+  you can see in that big yellow piece are made by tiny bubbles of gas that
+  form inside while the cheese is slowly ripening!
+
+[img06_bilderbuch_mittel_.jpg] en rep 4
+  73 tok  ·  5.13 s  ·  Audio 3.58 s  ·  $0.0064
+  Oh, what a funny picture! These animal friends are at a cheese shop, and
+  cheese is made from milk — farmers collect the milk, warm it up, and let
+  it become thick and solid, which can take many weeks or even months! The
+  little mouse seems very excited, because mice in stories are almost always
+  the biggest cheese fans of all.
+
+[img06_bilderbuch_mittel_.jpg] en rep 5
+  84 tok  ·  5.69 s  ·  Audio 4.12 s  ·  $0.0065
+  Oh, what a funny picture! These animals are all in a cheese shop — cheese
+  comes in so many different shapes and colours, and the holes you can see
+  in that big yellow piece are actually made by tiny gas bubbles that form
+  inside the cheese while it is slowly growing and ripening. Isn't it funny
+  to imagine a kangaroo with a sword being in charge of the cheese counter!
+
+[img06_bilderbuch_mittel_.jpg] en rep 6
+  79 tok  ·  4.16 s  ·  Audio 2.19 s  ·  $0.0065
+  Oh, what a fun picture! This looks like a scene from a children's book,
+  where animals are working in a cheese shop — and cheese is made from milk,
+  which gets pressed and aged for weeks or even months to get its yummy
+  taste. The little mouse sneaking around the cheese is a classic joke,
+  because in stories mice always love cheese more than anything else!
+
+[img06_bilderbuch_mittel_.jpg] en rep 7
+  82 tok  ·  7.88 s  ·  Audio 6.32 s  ·  $0.0065
+  Oh, what a funny picture! This looks like a cheese shop, and all the
+  animals are having a big adventure there — the kangaroo is even holding a
+  sword made of a bread knife to protect the cheese! Did you know that
+  cheese is made from milk, and some cheeses have holes in them because tiny
+  bubbles of gas form inside while the cheese is growing and getting older?
+
+[img06_bilderbuch_mittel_.jpg] en rep 8
+  89 tok  ·  4.23 s  ·  Audio 2.29 s  ·  $0.0066
+  Oh, what a funny picture! These animal friends are at a cheese shop, and
+  cheese is really special because it is made from milk — people add
+  something called bacteria to the milk, and over time it turns thick and
+  firm and gets a delicious flavour. The big round cheese with holes in it
+  is called Swiss cheese, and the holes are actually made by tiny gas
+  bubbles that form inside while the cheese is growing!
+
+[img06_bilderbuch_mittel_.jpg] en rep 9
+  80 tok  ·  4.89 s  ·  Audio 3.12 s  ·  $0.0065
+  Oh, what a funny picture! This looks like a cheese shop where all kinds of
+  animals are working and shopping together — and did you notice the little
+  mouse sneaking around in the middle of all that cheese? Cheese is made
+  from milk, and it takes many days or even weeks before it is ready to eat,
+  which is why it comes in so many different shapes and colours!
+
+[img06_bilderbuch_mittel_.jpg] en rep 10
+  71 tok  ·  5.04 s  ·  Audio 3.62 s  ·  $0.0063
+  Oh, what a funny picture! This looks like a cheese shop where all kinds of
+  animals are buying and selling cheese together, and cheese is made from
+  milk that farmers collect from cows. The kangaroo is holding a big knife
+  because in cheese shops, they cut big wheels of cheese into smaller pieces
+  so everyone can take some home!
+
+[img07_katalog_einfach_.jpg] de warmup
+  149 tok  ·  12.77 s  ·  Audio 11.78 s  ·  $0.0079
+  Hier steht "LEGO DreamZzz" und darunter "Albtraum-Haischiff" — das ist ein
+  Schiff, das wie ein gruseliger Hai aussieht und durch den Traumhimmel
+  fliegt! LEGO DreamZzz ist eine Welt, in der Kinder im Traum zu Helden
+  werden und gegen böse Albtraum-Monster kämpfen. Das Besondere an diesem
+  Haischiff ist, dass es wirklich gebaut werden kann — Stein für Stein,
+  genau wie du es auf dem Bild siehst!
+
+[img07_katalog_einfach_.jpg] de rep 1
+  135 tok  ·  7.22 s  ·  Audio 5.17 s  ·  $0.0077
+  Hier steht „Alles neu im August" – das bedeutet, diese Spielzeuge sind
+  ganz frisch und wurden neu erfunden! Das große Schiff sieht aus wie ein
+  fliegender Hai mit Flügeln und einem riesigen gelben Auge – das kommt aus
+  einer Welt voller Träume und Albträume, wo alles möglich ist. Das
+  Besondere an LEGO ist, dass du so ein Schiff selbst Stein für Stein
+  zusammenbauen kannst, fast wie ein echter Erfinder!
+
+[img07_katalog_einfach_.jpg] de rep 2
+  195 tok  ·  6.85 s  ·  Audio 4.55 s  ·  $0.0086
+  Hier steht "LEGO DreamZzz" und darunter "Albtraum-Haischiff" – das ist ein
+  riesiges Lego-Set, das wie ein gruseliges fliegendes Hai-Schiff aussieht,
+  mit Flügeln, einem großen Auge und scharfen Zähnen! Das Wort "Albtraum"
+  kennst du vielleicht: das ist ein böser, gruseliger Traum, den man nachts
+  haben kann – und genau darum geht es bei DreamZzz, denn die Helden kämpfen
+  in einer Welt aus Träumen und Albträumen. Und "Alles neu im August" steht
+  da noch – das bedeutet, dieses coole Set ist ganz frisch erschienen!
+
+[img07_katalog_einfach_.jpg] de rep 3
+  167 tok  ·  5.85 s  ·  Audio 3.17 s  ·  $0.0081
+  Hier steht „Alles neu im August" – das bedeutet, dass dieses Lego-Set
+  brandneu ist und Kinder es gerade erst kaufen können! Das Set heißt
+  „Albtraum-Haischiff" und kostet fast 140 Euro – es ist also ein ganz
+  besonderes, großes Spielzeug für Kinder ab 10 Jahren. Das Schiff sieht aus
+  wie ein fliegender Hai mit Flügeln, Augen und vielen Waffen, weil es aus
+  der Welt der Träume und Albträume kommt – stell dir vor, du kannst damit
+  durch deine eigenen Träume fliegen!
+
+[img07_katalog_einfach_.jpg] de rep 4
+  213 tok  ·  10.21 s  ·  Audio 6.48 s  ·  $0.0088
+  Hier steht „Alles neu im August" – das bedeutet, dass dieses coole
+  Spielzeug ganz frisch in die Läden gekommen ist! Das Schiff sieht aus wie
+  ein riesiger Hai, der fliegen kann, mit Flügeln wie eine Fledermaus – das
+  ist das „Albtraum-Haischiff" aus der LEGO DreamZzz-Welt, wo alles in einer
+  Traumwelt spielt, in der Träume und Albträume lebendig werden. Das Wort
+  „Albtraum" kennst du vielleicht – das ist ein böser, gruseliger Traum, und
+  genau das sieht man an diesem Schiff: Es sieht dunkel und ein bisschen
+  unheimlich aus, aber als Spielzeug macht es natürlich riesigen Spaß!
+
+[img07_katalog_einfach_.jpg] de rep 5
+  170 tok  ·  5.88 s  ·  Audio 3.52 s  ·  $0.0082
+  Hier steht „Alles neu im August!" – das bedeutet, dass dieses Lego-Set
+  ganz frisch erschienen ist und man es vorher noch gar nicht kaufen konnte.
+  Es heißt „Albtraum-Haischiff" und ist ein fliegendes Schiff, das wie ein
+  riesiger Hai mit Flügeln aussieht – perfekt für eine Welt, in der Träume
+  und Alpträume lebendig werden. Das Wort „Albtraum" kommt übrigens von
+  „Alb", einem alten deutschen Wort für ein Geisterwesen, das man sich
+  früher vorstellte, wenn man schlechte Träume hatte.
+
+[img07_katalog_einfach_.jpg] de rep 6
+  159 tok  ·  5.61 s  ·  Audio 3.22 s  ·  $0.0080
+  Hier steht „Alles neu im August!" – das bedeutet, dass dieses Lego-Set
+  brandneu ist und gerade erst in die Läden gekommen ist. Das Schiff sieht
+  aus wie ein riesiger Hai, der fliegen kann – mit Flügeln, einem großen
+  gelben Auge und vielen dunklen Details, damit es schön unheimlich wirkt.
+  Es gehört zur Lego-Reihe „Dreamzzz", in der es um Träume und Albträume
+  geht – und ein fliegendes Albtraum-Haischiff passt da natürlich perfekt
+  dazu!
+
+[img07_katalog_einfach_.jpg] de rep 7
+  177 tok  ·  6.05 s  ·  Audio 3.77 s  ·  $0.0083
+  Hier steht "Alles neu im August!" – das bedeutet, dass diese Spielzeuge
+  ganz frisch erschienen sind und man sie vorher noch nirgendwo kaufen
+  konnte. Das große Schiff sieht aus wie ein fliegender Hai mit Flügeln,
+  Zahnrädern und einem riesigen Auge – das ist ein sogenanntes
+  "Albtraum-Haischiff", also ein Schiff aus einem bösen Traum. Bei diesem
+  Lego-Set kannst du das Schiff selbst Stück für Stück zusammenbauen, und
+  weil es über zehnjährige Kinder gedacht ist, stecken da ganz viele
+  knifflige Teile drin!
+
+[img07_katalog_einfach_.jpg] de rep 8
+  154 tok  ·  11.96 s  ·  Audio 9.65 s  ·  $0.0079
+  Hier steht „Alles neu im August" – das bedeutet, dass diese Spielzeuge
+  ganz frisch neu erschienen sind und man sie vorher noch nirgendwo kaufen
+  konnte! Das riesige fliegende Haifisch-Schiff kommt aus der LEGO-Welt
+  namens DreamZzz, wo alles in einer Traumwelt spielt, in der Kinder gegen
+  Albträume kämpfen. Besonders cool ist, dass das Schiff wie ein echter Hai
+  aussieht, aber gleichzeitig fliegen kann – als wäre ein Albtraum lebendig
+  geworden!
+
+[img07_katalog_einfach_.jpg] de rep 9
+  166 tok  ·  6.05 s  ·  Audio 3.89 s  ·  $0.0081
+  Hier steht „Alles neu im August" – das bedeutet, dass dieses Lego-Set ganz
+  frisch erschienen ist und man es vorher noch nirgendwo kaufen konnte. Das
+  Set heißt „Albtraum-Haischiff" und gehört zur Lego-Reihe „Dreamzzz", bei
+  der es um eine Welt aus Träumen und Alpträumen geht. Das Wort „Albtraum"
+  kommt übrigens daher, dass früher die Menschen glaubten, ein böser Geist
+  namens „Mahr" reite nachts auf schlafenden Menschen und verursache so die
+  schlimmen Träume!
+
+[img07_katalog_einfach_.jpg] de rep 10
+  126 tok  ·  5.24 s  ·  Audio 3.29 s  ·  $0.0075
+  Hier steht "Alles neu im August" und das bedeutet: Diese Lego-Sets sind
+  brandneu und wurden gerade erst erfunden! Das Haischiff ist ein riesiges,
+  fliegendes Schiff, das aussieht wie ein gruseliger Hai mit Flügeln und
+  einem großen gelben Auge. Es gehört zur Lego Dreamzzz-Welt, in der Kinder
+  und ihre Traumfreunde gegen finstere Albtraum-Wesen kämpfen.
+
+[img07_katalog_einfach_.jpg] en warmup
+  115 tok  ·  6.86 s  ·  Audio 5.56 s  ·  $0.0070
+  This is a page from a LEGO catalogue, showing a set called the
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in German! It
+  belongs to the LEGO DreamZzz series, which is all about a world where
+  children enter their dreams and have to fight against nightmare creatures.
+  The price shown is 139 euros and 99 cents, and it says it is for children
+  aged 10 and older — so it is quite a big and tricky build!
+
+[img07_katalog_einfach_.jpg] en rep 1
+  125 tok  ·  5.16 s  ·  Audio 3.34 s  ·  $0.0072
+  This is a page from a LEGO catalogue, and it shows a set called
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in German! It
+  belongs to the LEGO DreamZzz theme, which is all about a world of dreams
+  and nightmares where kids have to fight against scary dream monsters. The
+  word "Albtraum" is really interesting — "Alb" comes from an old word for a
+  spooky spirit that people believed sat on your chest while you slept and
+  gave you bad dreams!
+
+[img07_katalog_einfach_.jpg] en rep 2
+  100 tok  ·  4.21 s  ·  Audio 2.85 s  ·  $0.0068
+  This is a page from a LEGO catalogue showing a set called the Nightmare
+  Shark Ship from the LEGO DreamZzz series. DreamZzz is about children who
+  can enter a dream world while they sleep, where they fight against
+  nightmares to protect the land of dreams. The German words "Alles Neu
+  August" mean "All New in August," which tells us this was a brand new set
+  when the catalogue came out!
+
+[img07_katalog_einfach_.jpg] en rep 3
+  101 tok  ·  4.51 s  ·  Audio 3.40 s  ·  $0.0068
+  This is a page from a LEGO catalogue, and it shows a set called
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in English! It
+  belongs to the LEGO Dreamzzz series, which is all about a dream world
+  where children become heroes who fight against scary nightmare creatures.
+  The word "Neu" on the page means "New," so this was a brand new set when
+  this catalogue was printed!
+
+[img07_katalog_einfach_.jpg] en rep 4
+  106 tok  ·  4.07 s  ·  Audio 2.79 s  ·  $0.0069
+  This is a page from a LEGO catalogue, and it shows a set called the
+  Nightmare Shark Ship from the LEGO DreamZzz series! DreamZzz is about
+  children who can enter a dream world while they sleep, where they fight
+  against nightmares and dark creatures. The word "Albtraum" on the page is
+  German and means "nightmare," so this spooky flying shark ship is actually
+  a villain's vessel from the world of bad dreams!
+
+[img07_katalog_einfach_.jpg] en rep 5
+  155 tok  ·  5.43 s  ·  Audio 3.75 s  ·  $0.0076
+  Das ist eine Seite aus einem LEGO-Katalog, und das Set heißt
+  „Albtraum-Haischiff" – das bedeutet, es ist ein Schiff, das wie ein
+  gruseliger Hai aussieht, aber aus einem Traum kommt! Es gehört zur
+  LEGO-Serie „Dreamzzz", bei der es um Kinder geht, die in eine magische
+  Traumwelt reisen und gegen Albtraumwesen kämpfen. Das Wort „Albtraum"
+  kennst du vielleicht – das ist ein schlechter, gruseliger Traum, den man
+  nachts hat!
+
+[img07_katalog_einfach_.jpg] en rep 6
+  136 tok  ·  5.27 s  ·  Audio 3.31 s  ·  $0.0073
+  This is a page from a LEGO catalogue, and it shows a set called
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in English! It
+  belongs to the LEGO DreamZzz series, which is all about a world of dreams
+  and nightmares where children fight against scary dream monsters. The word
+  "Albtraum" is a fun German word — "Alb" comes from an old word for a scary
+  spirit that sits on you while you sleep, and "Traum" means dream, so
+  together it means a bad dream that really frightens you!
+
+[img07_katalog_einfach_.jpg] en rep 7
+  132 tok  ·  5.78 s  ·  Audio 4.55 s  ·  $0.0073
+  This is a page from a LEGO catalogue, and it shows a set from the LEGO
+  DreamZzz series — that is a theme all about dreams, nightmares, and
+  magical worlds you visit when you sleep! The German text at the bottom
+  says "Albtraum-Haischiff," which means "Nightmare Shark Ship" — "Albtraum"
+  is the German word for nightmare, which is the scary kind of dream you
+  sometimes have at night. What makes this set really special is that the
+  shark is also a flying ship, because in the dream world, anything is
+  possible!
+
+[img07_katalog_einfach_.jpg] en rep 8
+  120 tok  ·  5.84 s  ·  Audio 4.26 s  ·  $0.0071
+  This is a page from a LEGO catalogue, and it shows a set from the LEGO
+  Dreamzzz collection — a theme all about dreams and nightmares! The text
+  says "Albtraum-Haischiff," which is German and means "Nightmare Shark
+  Ship" — a flying ship that looks like a scary shark from a bad dream. What
+  makes it extra special is that LEGO designed it so you can build it in two
+  different ways, once as a daytime dream version and once as a spooky
+  nightmare version!
+
+[img07_katalog_einfach_.jpg] en rep 9
+  125 tok  ·  5.13 s  ·  Audio 3.51 s  ·  $0.0072
+  This is a page from a LEGO catalogue, showing a set called the
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in German! It
+  belongs to the LEGO DreamZzz series, which is all about a dream world
+  where kids fight against nightmares and scary creatures. The word
+  "Albtraum" is a great one to know — "Alb" comes from an old word for a
+  spooky spirit that creeps into your dreams at night, and "Traum" simply
+  means dream!
+
+[img07_katalog_einfach_.jpg] en rep 10
+  114 tok  ·  7.92 s  ·  Audio 6.28 s  ·  $0.0070
+  This is a page from a LEGO catalogue showing a set called the
+  "Albtraum-Haischiff" — that means "Nightmare Shark Ship" in German! It
+  belongs to the LEGO DreamZzz series, which is all about a world where
+  children enter their dreams and have to fight against scary nightmare
+  creatures. The price shown is 139 euros and 99 cents, and it is
+  recommended for children aged 10 and older — so it is quite a big and
+  tricky build!
+
+[img08_katalog_komplex_.jpg] de warmup
+  165 tok  ·  6.31 s  ·  Audio 5.12 s  ·  $0.0081
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das Lego-Ninjago-Kartenspiel, bei dem man
+  mit Karten kämpft, die verschiedene Ninja-Figuren zeigen. Das Wort
+  "Reihenfolge" bedeutet, dass du die Figuren in einer bestimmten Ordnung
+  aufstellen musst, damit du gewinnst. Spannend ist, dass Ninjago schon seit
+  vielen Jahren Kinder auf der ganzen Welt begeistert, weil jeder Ninja eine
+  besondere Kraft hat!
+
+[img08_katalog_komplex_.jpg] de rep 1
+  197 tok  ·  5.97 s  ·  Audio 4.29 s  ·  $0.0086
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Sammelkartenspiel, bei
+  dem man Karten mit Ninja-Figuren sammeln und gegeneinander spielen kann.
+  Ein "Drehwurm" ist übrigens ein lustiges deutsches Wort für jemanden, der
+  sich ständig dreht und nicht stillsitzen kann – vielleicht haben die
+  Ninjas genau das in dieser Mission erlebt! Auf der rechten Seite gibt ein
+  echter Spieler Tipps, zum Beispiel dass es beim Kartenspiel nicht nur auf
+  starke Karten ankommt, sondern auch darauf, dass die Karten gut
+  zusammenpassen.
+
+[img08_katalog_komplex_.jpg] de rep 2
+  181 tok  ·  5.73 s  ·  Audio 3.76 s  ·  $0.0084
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das Lego Ninjago Kartenspiel, bei dem man
+  verschiedene Ninja-Figuren sammeln und damit spielen kann. Ein "Drehwurm"
+  ist übrigens jemand, der sich immer dreht und wendet – vielleicht müssen
+  die Ninja in dieser Mission besonders geschickt ausweichen! Auf der
+  rechten Seite gibt ein echter Karten-Experte Tipps, zum Beispiel dass es
+  beim Spielen nicht nur auf starke Karten ankommt, sondern auch darauf,
+  dass die Karten gut zusammenpassen.
+
+[img08_katalog_komplex_.jpg] de rep 3
+  211 tok  ·  6.63 s  ·  Audio 4.61 s  ·  $0.0088
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Sammelkartenspiel, bei
+  dem man Karten mit Ninja-Figuren sammeln und gegeneinander spielen kann.
+  Ein "Drehwurm" ist übrigens kein echter Wurm, sondern ein lustiges
+  deutsches Wort für jemanden, der sich ständig dreht und zappelt – oder
+  manchmal auch für einen Ohrwurm, also ein Lied, das man nicht mehr aus dem
+  Kopf bekommt! Die Ninja-Figuren auf der linken Seite heißen laut dem Heft
+  Lloyd, Sora, Euphrasia, Cole, Nya, Wyldfyre, Zane und Kai.
+
+[img08_katalog_komplex_.jpg] de rep 4
+  194 tok  ·  6.33 s  ·  Audio 4.55 s  ·  $0.0085
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist eine Zeitschrift über das LEGO Ninjago
+  Sammelkartenspiel, bei dem man Karten mit verschiedenen Ninja-Figuren
+  sammelt und gegeneinander spielen kann. Das Wort "Reihenfolge" bedeutet,
+  dass man die Figuren in einer bestimmten Ordnung aufstellen muss – wie bei
+  einem Rätsel, das man lösen soll! Spannend ist, dass die Ninja-Figuren,
+  die du hier als bunte LEGO-Männchen siehst, ursprünglich aus einer
+  Fernsehserie kommen, in der jeder Ninja eine besondere Superkraft hat.
+
+[img08_katalog_komplex_.jpg] de rep 5
+  205 tok  ·  8.44 s  ·  Audio 6.57 s  ·  $0.0087
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Sammelkartenspiel, bei
+  dem man Karten von Ninja-Figuren wie Kai, Zane und Nya sammeln und
+  gegeneinander spielen kann. Ein "Drehwurm" ist übrigens kein echter Wurm,
+  sondern ein lustiges deutsches Wort für jemanden, der sich ständig dreht
+  und zappelt – oder es kann auch eine besondere Mission im Spiel bedeuten.
+  Sammelkartenspiele macht besonders, dass man immer neue Karten findet und
+  sein eigenes Deck, also seine eigene Kartensammlung, zusammenstellt, um
+  damit andere Spieler zu besiegen.
+
+[img08_katalog_komplex_.jpg] de rep 6
+  197 tok  ·  7.15 s  ·  Audio 5.43 s  ·  $0.0086
+  Hier steht „Mission Drehwurm" und auf der anderen Seite „Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Sammelkartenspiel, bei
+  dem man Karten mit seinen Lieblingsfiguren sammelt und damit gegen andere
+  spielt. Die bunten Figuren links heißen zum Beispiel Lloyd, Nya, Zane und
+  Kai – das sind die Ninja-Helden aus der Ninjago-Geschichte, und jede Figur
+  hat eine besondere Fähigkeit. Das Wort „Reihenfolge" auf der linken Seite
+  bedeutet, dass man die Figuren in einer bestimmten Ordnung aufstellen muss
+  – das ist wichtig, damit man das Spiel richtig spielen kann!
+
+[img08_katalog_komplex_.jpg] de rep 7
+  148 tok  ·  6.15 s  ·  Audio 3.69 s  ·  $0.0079
+  Hier steht "Meister der Karten" – das klingt toll, oder? Das bedeutet,
+  dass jemand richtig gut darin ist, Karten zu sammeln und zu spielen, so
+  wie bei einem Kartenspiel, bei dem man überlegen muss, welche Karten gut
+  zusammenpassen. Auf der anderen Seite siehst du "Mission Drehwurm" – ein
+  Drehwurm ist jemand, der sich immer dreht und wendet, und das ist hier
+  wohl eine spannende Aufgabe für die Ninjago-Helden!
+
+[img08_katalog_komplex_.jpg] de rep 8
+  205 tok  ·  7.57 s  ·  Audio 5.70 s  ·  $0.0087
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Sammelkartenspiel, bei
+  dem man Karten mit Ninja-Figuren sammeln und damit spielen kann. Ein
+  echter Karten-Experte erklärt darin zum Beispiel, dass es nicht nur auf
+  die starken Werte der Karten ankommt, sondern auch darauf, dass die Karten
+  gut zusammenpassen. Beim "Mission Drehwurm"-Rätsel musst du die Figuren in
+  die richtige Reihenfolge bringen – die Lösung steht schon drin: Lloyd,
+  Sora, Euphrasia, Cole, Nya, Wyldfire, Zane und Kai!
+
+[img08_katalog_komplex_.jpg] de rep 9
+  177 tok  ·  5.65 s  ·  Audio 4.30 s  ·  $0.0083
+  Hier steht "Mission Drehwurm" und auf der anderen Seite "Meister der
+  Karten" – das ist ein Heft über das LEGO Ninjago Kartenspiel, bei dem man
+  mit Karten kämpft, auf denen die Ninja-Figuren abgebildet sind. Unten
+  links siehst du die richtige Reihenfolge der Figuren, die du beim Spiel
+  aufstellen musst – das ist wie ein kleines Rätsel, das du lösen kannst!
+  Ein "Meister der Karten" ist übrigens jemand, der das Spiel so gut kennt,
+  dass er weiß, welche Karten gut zusammenpassen.
+
+[img08_katalog_komplex_.jpg] de rep 10
+  179 tok  ·  7.48 s  ·  Audio 3.79 s  ·  $0.0083
+  Hier sehe ich ein Magazin über LEGO Ninjago! Auf der linken Seite steht
+  "Mission Drehwurm" – das ist eine Aufgabe, bei der du die Figuren in die
+  richtige Reihenfolge bringen musst: Lloyd, Sora, Euphrasia, Cole, Nya,
+  Wyldfire, Zane und Kai. Auf der rechten Seite heißt es "Meister der
+  Karten" – da gibt jemand Tipps, wie man beim Ninjago-Kartenspiel richtig
+  gut wird, zum Beispiel dass es nicht nur auf starke Karten ankommt,
+  sondern auch darauf, dass sie gut zusammenpassen!
+
+[img08_katalog_komplex_.jpg] en warmup
+  110 tok  ·  4.40 s  ·  Audio 2.23 s  ·  $0.0069
+  This is a magazine about LEGO Ninjago, and it is written in German! The
+  big yellow letters on the left say "Mission Drehwurm" — "Drehwurm" means
+  "spinning worm" in English, which sounds like a tricky ninja mission. On
+  the right page it says "Meister der Karten," which means "Master of
+  Cards," and it looks like it explains how to play a card game with your
+  favourite Ninjago characters.
+
+[img08_katalog_komplex_.jpg] en rep 1
+  152 tok  ·  4.79 s  ·  Audio 2.02 s  ·  $0.0076
+  Das ist ein LEGO Ninjago Magazin auf Deutsch! Auf der linken Seite steht
+  "Mission Drehwurm" – ein Drehwurm ist eigentlich ein Wirbelwind, und in
+  Ninjago benutzen die Ninjas Wirbelwind-Bewegungen als ihre geheime
+  Kampfkunst. Auf der rechten Seite steht "Meister der Karten" – das
+  bedeutet, dass es in diesem Heft auch ein Sammelkarten-Spiel gibt, bei dem
+  man mit seinen Lieblings-Ninja-Figuren spielen kann!
+
+[img08_katalog_komplex_.jpg] en rep 2
+  111 tok  ·  4.50 s  ·  Audio 2.45 s  ·  $0.0069
+  This is a magazine about LEGO Ninjago, and it is written in German! On the
+  left page it says "Mission Drehwurm" — "Drehwurm" means something like
+  "spinning worm" or "twister," which sounds like a really wild ninja
+  adventure. On the right page it says "Meister der Karten," which means
+  "Master of Cards," so it looks like the ninja heroes also have a card game
+  you can play with their special powers!
+
+[img08_katalog_komplex_.jpg] en rep 3
+  116 tok  ·  5.14 s  ·  Audio 2.77 s  ·  $0.0070
+  This is a magazine about LEGO Ninjago, and it is written in German! On the
+  left page it says "Mission Drehwurm" — "Drehwurm" means something like
+  "spinning worm" or "twister" in German, which sounds like a really
+  exciting ninja mission. The right page is called "Meister der Karten,"
+  which means "Master of Cards," and it looks like it explains how to play a
+  card game that goes along with the Ninjago world.
+
+[img08_katalog_komplex_.jpg] en rep 4
+  114 tok  ·  7.18 s  ·  Audio 5.01 s  ·  $0.0070
+  This is a magazine about LEGO Ninjago, and it is written in German! The
+  big word "Drehwurm" on the left page means something like "spinning worm"
+  or "dizzy worm" in English, and it sounds like the name of a fun mission
+  or game you can play. On the right page it says "Meister der Karten,"
+  which means "Master of Cards," so this part is all about a card game you
+  can play with the Ninjago characters!
+
+[img08_katalog_komplex_.jpg] en rep 5
+  135 tok  ·  8.39 s  ·  Audio 5.83 s  ·  $0.0073
+  This is a magazine page about LEGO Ninjago, and it's written in German! On
+  the left page it says "Mission Drehwurm," which means "Mission Whirlwind"
+  or "Mission Spinning Top" — Drehwurm is a fun German word that describes
+  something that spins and twists around. The right page is called "Meister
+  der Karten," which means "Master of Cards," and it looks like it's about a
+  card game you can play with Ninjago characters, where the cards have
+  special powers and effects that work together like a team.
+
+[img08_katalog_komplex_.jpg] en rep 6
+  148 tok  ·  4.99 s  ·  Audio 3.25 s  ·  $0.0075
+  Das ist ein Heft über LEGO Ninjago, und auf den Seiten geht es um eine
+  Mission namens "Drehwurm" und um Karten, die man sammeln oder spielen
+  kann. "Meister der Karten" bedeutet, dass jemand besonders gut darin ist,
+  die Karten richtig einzusetzen, so wie ein echter Profi! Die
+  Ninjago-Figuren, die du siehst, sind Helden aus einer Welt voller
+  Ninja-Abenteuer, und jede Figur hat besondere Kräfte.
+
+[img08_katalog_komplex_.jpg] en rep 7
+  157 tok  ·  12.17 s  ·  Audio 10.15 s  ·  $0.0076
+  Das hier ist ein Heft über LEGO Ninjago, und auf der linken Seite steht
+  "Mission Drehwurm" und auf der rechten "Meister der Karten". Das Wort
+  "Meister" bedeutet, dass jemand etwas besonders gut kann, wie ein
+  Champion! Die Ninjago-Figuren, die du siehst, sind Ninja-Helden aus einer
+  Welt voller Abenteuer, und es sieht so aus, als würden sie in diesem Heft
+  auch ein Kartenspiel erklären, bei dem du mit Karten kämpfen kannst.
+
+[img08_katalog_komplex_.jpg] en rep 8
+  114 tok  ·  7.55 s  ·  Audio 5.39 s  ·  $0.0070
+  Oh, how exciting, this is a magazine about LEGO Ninjago! On the left page
+  it says "Mission Drehwurm" — "Drehwurm" is a funny German word that means
+  something like "spinning worm," and it describes a dizzy, twirling
+  feeling! On the right page it says "Meister der Karten," which means
+  "Master of Cards," and it looks like it explains how to play a card game
+  with your favourite Ninjago characters.
+
+[img08_katalog_komplex_.jpg] en rep 9
+  137 tok  ·  7.66 s  ·  Audio 5.87 s  ·  $0.0073
+  This is a magazine about LEGO Ninjago, which is a world full of ninja
+  heroes who fight against evil using special elemental powers like fire,
+  ice, and lightning. On the left page it says "Mission Drehwurm" —
+  "Drehwurm" is a German word that means "spinning worm" or "whirlwind,"
+  which sounds like a very exciting ninja mission! On the right page it says
+  "Meister der Karten," which means "Master of Cards," and that part is
+  about a card game where you collect cards with your favourite Ninjago
+  characters on them.
+
+[img08_katalog_komplex_.jpg] en rep 10
+  126 tok  ·  8.04 s  ·  Audio 5.93 s  ·  $0.0072
+  This is a magazine about LEGO Ninjago, a world where ninja heroes fight
+  evil using special powers like fire, ice, and lightning! On the left page
+  it says "Mission Drehwurm" — "Drehwurm" is a German word that means
+  "spinning worm" or "twister," which sounds like a really exciting
+  adventure mission. On the right page it says "Meister der Karten," which
+  means "Master of Cards," and it looks like it explains how to play a card
+  game with your favourite Ninjago characters!
+
+[img09_katalog_mittel_.jpg] de warmup
+  146 tok  ·  5.85 s  ·  Audio 3.90 s  ·  $0.0078
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele verschiedene
+  Hogwarts-Bauset zeigt! LEGO Harry Potter ist deshalb so besonders, weil
+  man damit Orte aus den Büchern und Filmen nachbauen kann, zum Beispiel den
+  Gryffindor-Schlafsaal oder den Quidditch-Platz, wo Harry auf seinem Besen
+  fliegt. Das Wort "Neu" auf einer der Seiten bedeutet, dass diese Sets ganz
+  frisch erschienen sind und man sie gerade erst kaufen konnte.
+
+[img09_katalog_mittel_.jpg] de rep 1
+  142 tok  ·  5.81 s  ·  Audio 4.08 s  ·  $0.0078
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele tolle Bauset aus
+  der Zauberwelt zeigt! Besonders spannend ist das Quidditch-Set, denn
+  Quidditch ist der Lieblingssport der Zauberer in Hogwarts, bei dem man auf
+  Besen durch die Luft fliegt und versucht, den goldenen Schnatz zu fangen.
+  Das Wort "Neu" auf dem Katalog verrät, dass dieses Set gerade erst
+  erschienen ist und man es jetzt kaufen kann.
+
+[img09_katalog_mittel_.jpg] de rep 2
+  133 tok  ·  6.37 s  ·  Audio 4.63 s  ·  $0.0076
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele verschiedene
+  Bauset aus der Zauberwelt zeigt! LEGO sind kleine Kunststoffsteine, die
+  man zusammenstecken kann, um tolle Modelle zu bauen, und danach kann man
+  sie wieder auseinandernehmen und etwas völlig Neues erfinden. Das Wort
+  "Neu" bedeutet, dass manche dieser Sets gerade erst in den Laden gekommen
+  sind und man sie vorher noch nirgendwo kaufen konnte.
+
+[img09_katalog_mittel_.jpg] de rep 3
+  150 tok  ·  5.78 s  ·  Audio 3.17 s  ·  $0.0079
+  Hier siehst du einen LEGO Harry Potter Katalog, der tolle Bauset aus der
+  Zauberwelt von Hogwarts zeigt! Eines der Sets zeigt einen Quidditch-Platz,
+  und Quidditch ist der berühmte Zauberer-Sport, bei dem die Spieler auf
+  fliegenden Besen durch die Luft rasen und versuchen, Bälle durch Ringe zu
+  schießen. Das Wort "Neu" auf dem Katalog verrät, dass dieses Set ganz
+  frisch erschienen ist und man es gerade erst kaufen kann!
+
+[img09_katalog_mittel_.jpg] de rep 4
+  165 tok  ·  6.43 s  ·  Audio 4.07 s  ·  $0.0081
+  Hier siehst du einen Katalog mit LEGO Harry Potter Sets – das sind
+  Bausätze, mit denen du berühmte Orte und Szenen aus den
+  Harry-Potter-Büchern und -Filmen nachbauen kannst. Zum Beispiel gibt es
+  ein Quidditch-Feld, das ist der fliegende Zauberer-Sport, bei dem man auf
+  Besen durch die Luft rast und einen goldenen Ball namens Schnatz fangen
+  muss. Das Wort „Neu" bedeutet, dass manche dieser Sets gerade erst in die
+  Läden gekommen sind und man sie vorher noch gar nicht kaufen konnte!
+
+[img09_katalog_mittel_.jpg] de rep 5
+  169 tok  ·  9.15 s  ·  Audio 6.14 s  ·  $0.0082
+  Hier siehst du einen Katalog mit LEGO Harry Potter Sets! LEGO Harry Potter
+  ist eine Spielzeugwelt, bei der du berühmte Orte und Szenen aus den
+  Harry-Potter-Büchern und -Filmen nachbauen kannst, zum Beispiel das
+  Schloss Hogwarts oder den Quidditch-Platz, wo Zauberschüler auf Besen
+  durch die Luft fliegen und versuchen, einen goldenen Ball namens Goldener
+  Schnatz zu fangen. Das Wort "Neu" auf dem Katalog bedeutet, dass manche
+  Sets gerade erst erfunden wurden und man sie noch nicht lange kaufen kann.
+
+[img09_katalog_mittel_.jpg] de rep 6
+  160 tok  ·  5.93 s  ·  Audio 3.24 s  ·  $0.0080
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele tolle Bauset aus
+  der Zauberwelt zeigt! Eines der Wörter, das ich dort lese, ist "Neu", und
+  das bedeutet, dass dieses Set gerade erst erschienen ist und man es noch
+  nicht lange kaufen kann. Besonders spannend ist das Quidditch-Set, denn
+  Quidditch ist der beliebteste Sport in der Zauberwelt, bei dem die Spieler
+  auf fliegenden Besen durch die Luft rasen und versuchen, einen goldenen
+  Ball namens "Goldener Schnatz" zu fangen!
+
+[img09_katalog_mittel_.jpg] de rep 7
+  151 tok  ·  7.91 s  ·  Audio 5.96 s  ·  $0.0079
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele verschiedene
+  Bausets aus der Zauberwelt von Hogwarts zeigt. LEGO sind kleine bunte
+  Plastiksteine, die man zusammenstecken kann, um tolle Welten zu bauen –
+  und wenn man möchte, kann man sie danach auch wieder auseinandernehmen und
+  etwas ganz Neues erfinden. Das Wort "Neu" auf der rechten Seite bedeutet,
+  dass dieses Set gerade erst in den Laden gekommen ist und man es vorher
+  noch gar nicht kaufen konnte.
+
+[img09_katalog_mittel_.jpg] de rep 8
+  149 tok  ·  5.63 s  ·  Audio 3.43 s  ·  $0.0079
+  Hier siehst du einen LEGO Harry Potter Katalog, der verschiedene Bausätze
+  aus der Zauberwelt von Hogwarts zeigt. Besonders spannend ist das
+  Quidditch-Set, denn Quidditch ist der beliebteste Sport in der Zauberwelt,
+  bei dem Spieler auf fliegenden Besen durch die Luft rasen und versuchen,
+  einen goldenen Ball namens „Schnatz" zu fangen. Mit LEGO kannst du dir
+  diese magische Welt selbst nachbauen und deine eigenen Abenteuer erfinden!
+
+[img09_katalog_mittel_.jpg] de rep 9
+  145 tok  ·  5.22 s  ·  Audio 2.44 s  ·  $0.0078
+  Hier siehst du einen Katalog mit LEGO Harry Potter Sets! Lego Harry Potter
+  ist eine Spielzeug-Reihe, bei der du berühmte Orte und Szenen aus den
+  Harry-Potter-Büchern und -Filmen nachbauen kannst, zum Beispiel das
+  Zaubererquidditch-Stadion oder Räume aus der Zauberschule Hogwarts. Das
+  Wort "Neu" auf einer der Seiten bedeutet, dass dieses Set ganz frisch
+  erschienen ist und noch nicht lange im Laden zu kaufen war!
+
+[img09_katalog_mittel_.jpg] de rep 10
+  113 tok  ·  4.57 s  ·  Audio 3.40 s  ·  $0.0073
+  Hier siehst du einen LEGO Harry Potter Katalog, der viele tolle Bauset aus
+  der Zauberwelt zeigt! LEGO sind kleine Plastiksteine, die man
+  zusammenstecken kann, um Orte wie Hogwarts oder einen Quidditch-Platz
+  nachzubauen. Das Wort „Neu" bedeutet, dass manche Sets gerade erst
+  erfunden wurden und man sie ganz frisch kaufen kann.
+
+[img09_katalog_mittel_.jpg] en warmup
+  107 tok  ·  4.45 s  ·  Audio 2.80 s  ·  $0.0069
+  This is a LEGO Harry Potter catalogue, and it shows lots of magical
+  building sets from the famous Harry Potter stories! One of the sets shows
+  a Quidditch pitch, which is the flying sports field from Harry Potter
+  where players zoom around on broomsticks and try to catch a tiny golden
+  ball called the Snitch. The word "Neu" on the page is German and means
+  "New," so this catalogue is written in German and is telling children
+  about brand new sets they can build!
+
+[img09_katalog_mittel_.jpg] en rep 1
+  81 tok  ·  3.66 s  ·  Audio 2.25 s  ·  $0.0065
+  This is a LEGO catalogue showing sets from the Harry Potter world! LEGO
+  are small plastic bricks that you snap together to build scenes and
+  buildings from the Harry Potter stories — like Hogwarts castle, where
+  Harry learns magic. The word "Neu" on the right page means "New" in
+  German, so those are brand new sets that just came out!
+
+[img09_katalog_mittel_.jpg] en rep 2
+  113 tok  ·  4.84 s  ·  Audio 2.50 s  ·  $0.0070
+  This is a LEGO catalogue showing sets from the Harry Potter world! LEGO
+  are small plastic bricks that you click together to build scenes and
+  buildings from your favourite stories, and these ones let you build places
+  like Hogwarts castle and even a Quidditch pitch, which is the flying
+  sports field where Harry plays on his broomstick. The word "Neu" you can
+  see on the right page is German and just means "New", so this catalogue is
+  showing off brand new sets that just came out!
+
+[img09_katalog_mittel_.jpg] en rep 3
+  118 tok  ·  4.64 s  ·  Audio 3.09 s  ·  $0.0071
+  This is a LEGO catalogue showing the Harry Potter collection, and the word
+  "Neu" you can see means "New" in German, so this catalogue comes from
+  Germany or Austria! LEGO Harry Potter sets let you build famous places
+  from the books and films, like the Gryffindor common room and the
+  Quidditch pitch, and then play with tiny figures of Harry and his friends.
+  What makes LEGO so special is that you can take it all apart and rebuild
+  it however you like, so the fun never really ends!
+
+[img09_katalog_mittel_.jpg] en rep 4
+  109 tok  ·  5.15 s  ·  Audio 3.76 s  ·  $0.0069
+  This is a LEGO Harry Potter catalogue, showing lots of magical building
+  sets you can collect and play with! LEGO bricks snap together so you can
+  build Hogwarts rooms, the Quidditch pitch, and other places from the Harry
+  Potter story, then take them apart and build something new. The word "Neu"
+  written on one of the sets is German and means "New", so this catalogue
+  comes from Germany or Austria and is showing off brand new sets that just
+  arrived in the shops!
+
+[img09_katalog_mittel_.jpg] en rep 5
+  122 tok  ·  4.73 s  ·  Audio 3.22 s  ·  $0.0071
+  This is a LEGO catalogue showing the Harry Potter series, and the word
+  "Neu" you can see on the right page means "New" in German, so this
+  catalogue comes from Germany! LEGO Harry Potter sets let you build famous
+  places from the books and films, like the Gryffindor common room and the
+  Quidditch pitch, and then play with tiny figures of your favourite
+  characters. The really special thing about LEGO is that you can take
+  everything apart and rebuild it in your own way, so your imagination never
+  runs out of ideas!
+
+[img09_katalog_mittel_.jpg] en rep 6
+  130 tok  ·  5.68 s  ·  Audio 4.45 s  ·  $0.0072
+  This is a LEGO catalogue showing the Harry Potter collection, and the word
+  "Neu" on the right page means "New" in German, so this catalogue is
+  written for children in Germany or Austria! One of the sets shows a
+  Quidditch pitch, which is the magical flying sport from the Harry Potter
+  stories where players zoom around on broomsticks trying to catch a tiny
+  golden ball called the Snitch. What makes LEGO Harry Potter so special is
+  that you can build the same magical places from the books and films, like
+  Hogwarts castle, right on your own table at home.
+
+[img09_katalog_mittel_.jpg] en rep 7
+  140 tok  ·  5.95 s  ·  Audio 3.46 s  ·  $0.0074
+  Das ist ein Katalog von LEGO Harry Potter! LEGO sind kleine Plastiksteine,
+  aus denen man tolle Dinge zusammenbauen kann – und bei Harry Potter kann
+  man zum Beispiel die Schule Hogwarts oder ein Quidditch-Spiel nachbauen.
+  Quidditch ist ein Zauberer-Sport aus den Harry-Potter-Büchern, bei dem die
+  Spieler auf fliegenden Besen durch die Luft sausen und versuchen, einen
+  goldenen Ball namens „Goldener Schnatz" zu fangen!
+
+[img09_katalog_mittel_.jpg] en rep 8
+  120 tok  ·  5.21 s  ·  Audio 3.65 s  ·  $0.0071
+  This is a LEGO catalogue showing the Harry Potter collection, and LEGO
+  comes from Denmark, where a carpenter named Ole Kirk Christiansen invented
+  the little plastic bricks back in the 1940s! The word "Neu" written on the
+  right page is German and means "New," which tells you that the Quidditch
+  set shown there has just come out. Quidditch is the magical flying sport
+  from the Harry Potter stories, where players zoom around on broomsticks
+  trying to catch a tiny golden ball called the Golden Snitch!
+
+[img09_katalog_mittel_.jpg] en rep 9
+  136 tok  ·  8.02 s  ·  Audio 5.29 s  ·  $0.0073
+  Das ist ein LEGO Harry Potter Katalog! LEGO sind kleine Bausteine, mit
+  denen du tolle Welten zusammenbauen kannst – und hier sind es Welten aus
+  dem Zauberschulfilm Harry Potter, zum Beispiel ein Quidditch-Feld, wo
+  Zauberer auf Besen fliegen und einen goldenen Ball namens Schnatz fangen
+  müssen. Das Wort "Neu" auf der rechten Seite bedeutet, dass manche dieser
+  Bausätze ganz frisch im Laden sind!
+
+[img09_katalog_mittel_.jpg] en rep 10
+  133 tok  ·  7.51 s  ·  Audio 5.03 s  ·  $0.0073
+  Das ist ein LEGO Harry Potter Katalog! LEGO sind kleine bunte Bausteine,
+  aus denen man tolle Welten zusammenstecken kann – und hier kannst du Orte
+  aus den Harry Potter Büchern und Filmen nachbauen, zum Beispiel den
+  Gryffindor-Schlafsaal oder ein Quidditch-Spiel. Das Wort "Neu" auf der
+  rechten Seite bedeutet, dass dieses Set ganz frisch erschienen ist und man
+  es gerade erst kaufen kann!
+
+[img10_kinderbuch_einfach_.jpg] de warmup
+  137 tok  ·  6.74 s  ·  Audio 6.34 s  ·  $0.0077
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh
+  glücklich und gut gelaunt ist – genau wie du vielleicht, wenn du draußen
+  spielst! Und weißt du, warum Bären „Brumm" machen? Sie brummen, um
+  miteinander zu reden, so wie wir sprechen – das ist ihre ganz eigene
+  Sprache.
+
+[img10_kinderbuch_einfach_.jpg] de rep 1
+  134 tok  ·  5.30 s  ·  Audio 5.12 s  ·  $0.0076
+  Hier steht: "Das kleine Reh schaut fröhlich her" und "Brumm, sagen der
+  große und der kleine Bär." Das Wort "fröhlich" bedeutet, dass das Reh
+  glücklich und gut gelaunt ist, genau wie du vielleicht bist, wenn du
+  draußen spielst. Weißt du noch etwas Tolles über Rehe? Sie haben weiße
+  Punkte auf dem Fell, wenn sie klein sind, damit sie sich im Wald
+  verstecken können!
+
+[img10_kinderbuch_einfach_.jpg] de rep 2
+  120 tok  ·  6.16 s  ·  Audio 5.99 s  ·  $0.0074
+  Hier steht geschrieben: „Das kleine Reh schaut fröhlich her" und „Brumm,
+  sagen der große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass
+  das Reh glücklich und froh ist – genau wie du, wenn du lachst! Bären sagen
+  übrigens wirklich „Brumm", weil sie tiefe, brummende Laute machen, um
+  miteinander zu reden.
+
+[img10_kinderbuch_einfach_.jpg] de rep 3
+  114 tok  ·  4.81 s  ·  Audio 4.51 s  ·  $0.0073
+  Hier steht: "Das kleine Reh schaut fröhlich her" und "Brumm, sagen der
+  große und der kleine Bär." Das Wort "fröhlich" bedeutet, dass das Reh ganz
+  glücklich und froh ist. Wusstest du, dass Rehe und Bären wirklich beide im
+  Wald leben, aber Rehe sehr scheu sind und Bären lieber aus dem Weg gehen?
+
+[img10_kinderbuch_einfach_.jpg] de rep 4
+  109 tok  ·  4.50 s  ·  Audio 3.77 s  ·  $0.0073
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh
+  glücklich ist und sich freut. Weißt du, dass Rehe und Bären wirklich im
+  selben Wald leben können, aber im echten Leben eher Abstand voneinander
+  halten?
+
+[img10_kinderbuch_einfach_.jpg] de rep 5
+  125 tok  ·  4.64 s  ·  Audio 4.26 s  ·  $0.0075
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh ganz
+  glücklich und zufrieden ist. Weißt du, warum Bären „Brumm" sagen? Weil sie
+  wirklich brummende Laute machen, um miteinander zu sprechen, genau wie wir
+  Worte benutzen!
+
+[img10_kinderbuch_einfach_.jpg] de rep 6
+  144 tok  ·  5.35 s  ·  Audio 4.75 s  ·  $0.0078
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh
+  glücklich und gut gelaunt ist – genau wie du vielleicht, wenn du draußen
+  spielst! Wusstest du, dass echte Rehkinder, die man Kitze nennt, weiße
+  Punkte auf dem Fell haben, damit sie sich im Wald verstecken können, genau
+  wie das Reh auf diesem Bild?
+
+[img10_kinderbuch_einfach_.jpg] de rep 7
+  121 tok  ·  5.07 s  ·  Audio 4.97 s  ·  $0.0075
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh
+  glücklich und munter ist, so wie du vielleicht bist, wenn du draußen
+  spielst. Weißt du, dass Rehe und Bären wirklich beide im Wald leben, sich
+  aber meistens aus dem Weg gehen?
+
+[img10_kinderbuch_einfach_.jpg] de rep 8
+  114 tok  ·  4.42 s  ·  Audio 3.91 s  ·  $0.0073
+  Hier steht: "Das kleine Reh schaut fröhlich her" und "Brumm, sagen der
+  große und der kleine Bär." Das Wort "fröhlich" bedeutet, dass das Reh
+  glücklich und munter ist, genau wie du, wenn du lachst! Wusstest du, dass
+  Rehe und Bären wirklich beide im Wald leben, sich aber meistens aus dem
+  Weg gehen?
+
+[img10_kinderbuch_einfach_.jpg] de rep 9
+  127 tok  ·  4.76 s  ·  Audio 4.13 s  ·  $0.0075
+  Hier steht: „Das kleine Reh schaut fröhlich her" – und auf der anderen
+  Seite: „Brumm, sagen der große und der kleine Bär." Das Wort „fröhlich"
+  bedeutet, dass das Reh guter Laune ist und sich freut, die anderen Tiere
+  zu sehen. Weißt du, dass Rehe in echten Wäldern tatsächlich manchmal Bären
+  begegnen – und dann ganz schnell weglaufen?
+
+[img10_kinderbuch_einfach_.jpg] de rep 10
+  133 tok  ·  4.64 s  ·  Audio 4.33 s  ·  $0.0076
+  Hier steht: „Das kleine Reh schaut fröhlich her" und „Brumm, sagen der
+  große und der kleine Bär." Das Wort „fröhlich" bedeutet, dass das Reh ganz
+  glücklich und zufrieden ist, genau wie du, wenn du lachst. Weißt du, dass
+  echte Rehkinder, die man Kitze nennt, weiße Punkte auf dem Fell haben,
+  damit sie im Wald zwischen den Sonnenstrahlen gut versteckt sind?
+
+[img10_kinderbuch_einfach_.jpg] en warmup
+  137 tok  ·  5.57 s  ·  Audio 5.57 s  ·  $0.0073
+  This is a German children's book, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks around happily" — and on
+  the other page: "Brumm, sagen der große und der kleine Bär" — which means
+  "Grumm, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we might say "growl" in English! Bears
+  cannot really talk, but in stories they always get their own special
+  sound, and that is what makes animal books so magical.
+
+[img10_kinderbuch_einfach_.jpg] en rep 1
+  120 tok  ·  4.20 s  ·  Audio 2.15 s  ·  $0.0071
+  This is a children's book written in German, and it shows forest animals!
+  On the left it says "Das kleine Reh schaut fröhlich her," which means "The
+  little deer looks on happily," and on the right it says "Brumm, sagen der
+  große und der kleine Bär," which means "Growl, say the big and the little
+  bear." The word "Brumm" is the sound a bear makes in German, just like we
+  say "roar" or "growl" in English!
+
+[img10_kinderbuch_einfach_.jpg] en rep 2
+  108 tok  ·  5.64 s  ·  Audio 3.30 s  ·  $0.0069
+  Das kleine Reh schaut fröhlich her. Und Brumm, sagen der große und der
+  kleine Bär.
+
+  Das Wort „fröhlich" bedeutet, dass man glücklich ist und strahlt – genau
+  wie du, wenn du lachst! Rehe leben im Wald und sind sehr schüchtern,
+  deshalb sieht man sie meistens nur früh morgens, wenn es noch still ist.
+
+[img10_kinderbuch_einfach_.jpg] en rep 3
+  134 tok  ·  5.98 s  ·  Audio 5.98 s  ·  $0.0073
+  This is a German children's book, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks on happily" — and on the
+  other page: "Brumm, sagen der große und der kleine Bär" — which means
+  "Growl, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we say "growl" or "roar" in English! Bears
+  and deer really do live in the same forests, so maybe in this story they
+  are neighbours.
+
+[img10_kinderbuch_einfach_.jpg] en rep 4
+  141 tok  ·  5.57 s  ·  Audio 5.56 s  ·  $0.0074
+  This is a German children's book, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks on happily" — and on the
+  other page: "Brumm, sagen der große und der kleine Bär" — which means
+  "Growl, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we say "roar" or "growl" in English! Bears
+  really do make a deep rumbling sound, and that is why people all over the
+  world use special words just to describe it.
+
+[img10_kinderbuch_einfach_.jpg] en rep 5
+  130 tok  ·  4.89 s  ·  Audio 2.67 s  ·  $0.0072
+  This is a children's book written in German! It says: "Das kleine Reh
+  schaut fröhlich her" — that means "The little deer looks on happily" — and
+  on the other page: "Brumm, sagen der große und der kleine Bär" — which
+  means "Growl, say the big and the little bear." The word "Brumm" is the
+  sound a bear makes in German, just like we say "roar" or "growl" in
+  English — isn't it fun that animals sound different depending on which
+  language you speak?
+
+[img10_kinderbuch_einfach_.jpg] en rep 6
+  143 tok  ·  5.34 s  ·  Audio 5.34 s  ·  $0.0074
+  This is a German children's book, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks around happily" — and on
+  the other page: "Brumm, sagen der große und der kleine Bär" — which means
+  "Growl, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we might say "roar" or "grr" in English!
+  Bears in real forests do make deep rumbling sounds to talk to each other,
+  so this little book is teaching you the sounds animals make.
+
+[img10_kinderbuch_einfach_.jpg] en rep 7
+  118 tok  ·  4.89 s  ·  Audio 1.89 s  ·  $0.0071
+  Das kleine Reh schaut fröhlich her. Brumm, sagen der große und der kleine
+  Bär.
+
+  Das Wort „fröhlich" bedeutet, dass man glücklich ist und lacht – genau wie
+  du vielleicht gerade! Rehe und Bären leben beide im Wald, aber in der
+  Natur würden sie sich eher aus dem Weg gehen – hier im Buch sind sie
+  einfach nette Nachbarn.
+
+[img10_kinderbuch_einfach_.jpg] en rep 8
+  142 tok  ·  5.40 s  ·  Audio 5.39 s  ·  $0.0074
+  This is a German children's book, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks on happily" — and on the
+  other side: "Brumm, sagen der große und der kleine Bär" — which means
+  "Growl, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we say "roar" or "growl" in English! Books
+  like this with thick, sturdy pages are made especially for little hands,
+  so you can turn the pages easily without tearing them.
+
+[img10_kinderbuch_einfach_.jpg] en rep 9
+  140 tok  ·  6.01 s  ·  Audio 6.01 s  ·  $0.0074
+  This is a children's book in German, and it says: "Das kleine Reh schaut
+  fröhlich her" — that means "The little deer looks on happily" — and on the
+  other side: "Brumm, sagen der große und der kleine Bär" — which means
+  "Growl, say the big and the little bear." The word "Brumm" is the sound a
+  bear makes in German, just like we say "roar" or "growl" in English! Board
+  books like this one are made with thick, sturdy pages so little hands can
+  turn them easily without tearing them.
+
+[img10_kinderbuch_einfach_.jpg] en rep 10
+  122 tok  ·  6.28 s  ·  Audio 6.27 s  ·  $0.0071
+  Here is what it says: "Das kleine Reh schaut fröhlich her" — that means
+  "The little deer looks on happily." And on the other side: "Brumm, sagen
+  der große und der kleine Bär" — that means "Growl, say the big and the
+  little bear." The word "Brumm" is the sound a bear makes in German, just
+  like we say "roar" or "grr" in English — isn't it fun that animals sound
+  different depending on which language you speak?
+
+[img11_kinderbuch_komplex_.jpg] de warmup
+  159 tok  ·  6.13 s  ·  Audio 3.79 s  ·  $0.0080
+  Hier sehe ich ein Wörterbuch für Kinder auf Deutsch, mit den Buchstaben I,
+  J und K. Auf der linken Seite stehen Wörter wie „die Insel", „der Igel",
+  „der Joghurt" und „der Jaguar" – das sind alles Dinge und Tiere, die mit I
+  oder J beginnen. Auf der rechten Seite geht es mit K weiter, zum Beispiel
+  „der Kran" – das ist eine riesige Maschine, die schwere Dinge hochheben
+  kann, die kein Mensch alleine tragen könnte!
+
+[img11_kinderbuch_komplex_.jpg] de rep 1
+  128 tok  ·  8.98 s  ·  Audio 7.22 s  ·  $0.0076
+  Hier sehe ich ein buntes Wörterbuch auf Deutsch, das Bilder mit Wörtern
+  zeigt, die mit den Buchstaben I, J und K beginnen. Zum Beispiel sehe ich
+  den Igel, der Jaguar, den Kran und das Karussell. Ein Kran ist übrigens
+  ein riesige Maschine, mit der Bauarbeiter schwere Dinge ganz hoch in die
+  Luft heben können, damit sie ein Haus bauen können!
+
+[img11_kinderbuch_komplex_.jpg] de rep 2
+  147 tok  ·  6.19 s  ·  Audio 3.73 s  ·  $0.0078
+  Hier sehe ich ein Wörterbuch für Kinder mit den Buchstaben I, J und K! Auf
+  der linken Seite sind Wörter wie „der Igel", „die Insel", „der Joghurt"
+  und „der Jaguar" zu sehen, und auf der rechten Seite Wörter wie „der
+  Kran", „die Kerze" und „das Karussell". Ein Kran ist übrigens so stark,
+  dass er schwere Dinge heben kann, die viele, viele Menschen zusammen
+  niemals tragen könnten!
+
+[img11_kinderbuch_komplex_.jpg] de rep 3
+  156 tok  ·  6.13 s  ·  Audio 5.01 s  ·  $0.0080
+  Hier sehe ich ein Wörterbuch auf Deutsch, das die Buchstaben I, J und K
+  zeigt — mit vielen bunten Bildern wie einem Igel, einem Jaguar, einem Kran
+  und einem Karussell. Ein Wörterbuch ist wie ein Schatz: Es erklärt, was
+  Wörter bedeuten, und hilft dir, neue Wörter zu lernen. Das Tolle ist, dass
+  du in diesem Buch einfach zum richtigen Buchstaben blätterst, wenn du ein
+  Wort suchst — wie bei einem Abenteuer von A bis Z!
+
+[img11_kinderbuch_komplex_.jpg] de rep 4
+  135 tok  ·  4.62 s  ·  Audio 3.06 s  ·  $0.0077
+  Hier sehe ich ein buntes Wörterbuch auf Deutsch, das Bilder von Dingen
+  zeigt, die mit den Buchstaben I, J und K beginnen. Zum Beispiel sieht man
+  einen Igel, ein Iglu, einen Jaguar, einen Joghurt und einen Kran. Solche
+  Bildwörterbücher sind tolle Helfer, wenn man eine neue Sprache lernen
+  möchte, weil man das Wort gleich mit dem Bild im Kopf verbinden kann!
+
+[img11_kinderbuch_komplex_.jpg] de rep 5
+  157 tok  ·  6.60 s  ·  Audio 5.11 s  ·  $0.0080
+  Hier sehe ich ein Wörterbuch auf Deutsch, das Bilder mit ihren Namen zeigt
+  — zum Beispiel einen Kran, ein Karussell, einen Käse und ein Krokodil,
+  alles mit dem Buchstaben K. Ein Kran ist eine riesige Maschine, die
+  schwere Dinge hochhebt, die kein Mensch alleine tragen könnte — zum
+  Beispiel ganze Betonblöcke beim Hausbau. Das Tolle ist, dass der Fahrer
+  ganz oben in einem kleinen Häuschen sitzt und von dort alles steuert!
+
+[img11_kinderbuch_komplex_.jpg] de rep 6
+  137 tok  ·  4.43 s  ·  Audio 3.10 s  ·  $0.0077
+  Hier sehe ich ein Wörterbuch auf Deutsch, das Bilder mit ihren Namen
+  zeigt, zum Beispiel einen Igel, eine Insel, einen Jaguar und einen Kran.
+  Ein Wörterbuch hilft dir, neue Wörter zu lernen, indem es das Bild zeigt
+  und dazu schreibt, wie das Ding heißt. Das ist besonders praktisch, weil
+  du so ganz leicht verstehst, was ein Wort bedeutet, auch wenn du es noch
+  nie gehört hast.
+
+[img11_kinderbuch_komplex_.jpg] de rep 7
+  137 tok  ·  5.26 s  ·  Audio 3.43 s  ·  $0.0077
+  Hier steht „der Kran" – ein Kran ist eine riesige Maschine, die
+  superschwere Dinge hochheben kann, die kein Mensch alleine tragen könnte.
+  Auf Baustellen heben Kräne zum Beispiel ganze Betonteile hoch in die Luft,
+  damit Häuser gebaut werden können. Der Fahrer sitzt ganz oben in einer
+  kleinen Kabine und steuert den langen Ausleger von dort oben – das ist
+  fast wie in einem Cockpit!
+
+[img11_kinderbuch_komplex_.jpg] de rep 8
+  162 tok  ·  5.55 s  ·  Audio 3.77 s  ·  $0.0081
+  Hier sehe ich ein Wörterbuch mit den Buchstaben I, J und K, das viele
+  Dinge zeigt und erklärt. Auf der linken Seite zum Beispiel der Igel: Der
+  Igel hat bis zu 8000 Stacheln auf seinem Rücken, die ihn vor Feinden
+  schützen, und wenn er sich erschreckt, rollt er sich zu einer stacheligen
+  Kugel zusammen. Auf der rechten Seite sieht man einen Kran, der so stark
+  ist, dass er schwere Lasten heben kann, die tausende von Menschen zusammen
+  nicht tragen könnten!
+
+[img11_kinderbuch_komplex_.jpg] de rep 9
+  150 tok  ·  5.97 s  ·  Audio 5.04 s  ·  $0.0079
+  Hier sehe ich ein buntes Wörterbuch auf Deutsch, das Wörter mit den
+  Buchstaben I, J und K zeigt — zum Beispiel der Igel, der Jaguar, der Kran
+  und das Jo-Jo. Ein Jo-Jo ist ein tolles Spielzeug, das an einer Schnur auf
+  und ab saust, und wenn man viel übt, kann man damit sogar Kunststücke
+  machen! Bücher wie dieses helfen Kindern dabei, neue Wörter zu lernen,
+  indem jedes Wort ein passendes Bild daneben hat.
+
+[img11_kinderbuch_komplex_.jpg] de rep 10
+  162 tok  ·  5.36 s  ·  Audio 4.02 s  ·  $0.0081
+  Hier sehe ich ein buntes Bildwörterbuch auf Deutsch, das Wörter mit den
+  Buchstaben I, J und K zeigt – zum Beispiel die Iglu, die Insel, der Igel,
+  der Jaguar, der Kran und die Kerze. Ein Wörterbuch ist ein besonderes
+  Buch, das dir hilft, neue Wörter zu lernen und zu verstehen, was sie
+  bedeuten. Das Tolle daran ist: Je mehr Wörter du kennst, desto besser
+  kannst du mit anderen Menschen sprechen und ihnen erzählen, was du denkst
+  und fühlst!
+
+[img11_kinderbuch_komplex_.jpg] en warmup
+  136 tok  ·  6.14 s  ·  Audio 4.33 s  ·  $0.0073
+  This is a page from a German picture dictionary, and it is showing words
+  that start with the letters I, J, and K! On the left page you can see
+  things like "der Igel" which means hedgehog, "das Jo-Jo" which means
+  yo-yo, and "der Jaguar" which is a big wild cat that lives in the
+  rainforests of South America. On the right page there is "der Kran" which
+  means crane, and "die Kerze" which means candle, and the big red letter K
+  is there to show you that all those words begin with K in German!
+
+[img11_kinderbuch_komplex_.jpg] en rep 1
+  112 tok  ·  4.64 s  ·  Audio 3.20 s  ·  $0.0070
+  This is a page from a German picture dictionary, showing words that start
+  with the letters I, J, and K! On the left page you can see things like
+  "der Igel" — that is the hedgehog — and "das Jo-Jo," which is a yo-yo that
+  goes up and down on a string by using a clever spinning trick. On the
+  right page, "der Kran" is the big red crane, and cranes are so strong they
+  can lift things heavier than a hundred cars!
+
+[img11_kinderbuch_komplex_.jpg] en rep 2
+  97 tok  ·  4.02 s  ·  Audio 2.36 s  ·  $0.0067
+  This looks like a German picture dictionary for children, open to the
+  letters I, J, and K! The words on these pages teach you German names for
+  things like "der Igel" which means hedgehog, "das Jo-Jo" which is a yo-yo,
+  and "der Kran" which means crane. A crane is a giant machine used on
+  building sites to lift super heavy things that no human could ever carry
+  on their own!
+
+[img11_kinderbuch_komplex_.jpg] en rep 3
+  118 tok  ·  5.48 s  ·  Audio 3.60 s  ·  $0.0071
+  This looks like a German children's picture dictionary, open to the
+  letters I, J, and K! The word "der Igel" means "the hedgehog" in German,
+  and hedgehogs are really special because they can roll themselves into a
+  tight ball when they are scared, so their prickly spines protect them all
+  around. On the other page you can see "der Kran," which is the German word
+  for "crane," and real cranes can lift things that are so heavy, hundreds
+  of people together could not move them!
+
+[img11_kinderbuch_komplex_.jpg] en rep 4
+  102 tok  ·  5.33 s  ·  Audio 3.50 s  ·  $0.0068
+  This is a German picture dictionary for children, open to the letters I,
+  J, and K! The words and pictures help you learn German names for things
+  you already know, like "der Igel" means "the hedgehog," and "der Kran"
+  means "the crane," that big red machine that lifts heavy things on
+  building sites. Dictionaries like this are like treasure maps for words —
+  every time you open a new page, you discover something new!
+
+[img11_kinderbuch_komplex_.jpg] en rep 5
+  116 tok  ·  11.27 s  ·  Audio 8.93 s  ·  $0.0070
+  This is a German children's picture dictionary, open to the letters I, J,
+  and K! It shows things like an igloo, which is a house built entirely out
+  of blocks of snow and ice that keeps people surprisingly warm inside, and
+  a jaguar, which is a wild spotted cat that loves to swim, unlike most
+  other big cats. On the K page you can spot a crane, called "der Kran" in
+  German, which is a giant machine used on building sites to lift things
+  that are far too heavy for any person to carry!
+
+[img11_kinderbuch_komplex_.jpg] en rep 6
+  80 tok  ·  4.03 s  ·  Audio 2.18 s  ·  $0.0065
+  Oh, what a fun page from a German alphabet book! The letter J and K pages
+  are showing you words like "der Jaguar" — that is a big wild cat that
+  lives in the rainforests of South America and is one of the fastest and
+  strongest hunters there! Did you know a jaguar can swim really well, which
+  is very unusual for a big cat?
+
+[img11_kinderbuch_komplex_.jpg] en rep 7
+  95 tok  ·  4.42 s  ·  Audio 3.00 s  ·  $0.0067
+  This is a German picture dictionary for children, open to the letters I,
+  J, and K! It shows words like "der Igel" which means hedgehog, "das Jo-Jo"
+  which is a yo-yo, and "der Kran" which means crane. A crane is a giant
+  machine that construction workers use to lift very heavy things high up
+  into the air, things so heavy that no person could ever carry them!
+
+[img11_kinderbuch_komplex_.jpg] en rep 8
+  103 tok  ·  3.87 s  ·  Audio 2.78 s  ·  $0.0068
+  This is a page from a German picture dictionary, showing words that start
+  with the letters I, J, and K! The word "der Igel" means "the hedgehog" in
+  German, and hedgehogs are special because they have up to 5,000 tiny
+  spines on their back to protect themselves from enemies. The word "der
+  Kran" means "the crane," and cranes are so strong they can lift things
+  heavier than a whole elephant!
+
+[img11_kinderbuch_komplex_.jpg] en rep 9
+  95 tok  ·  4.33 s  ·  Audio 2.71 s  ·  $0.0067
+  This is a German picture dictionary open to the letters I, J, and K! It
+  shows words like "der Igel" which means hedgehog, "das Jo-Jo" which is a
+  yo-yo, and "der Kran" which means crane, the big machine that lifts heavy
+  things on building sites. Did you know that a hedgehog has about five
+  thousand spines on its back to protect itself from enemies?
+
+[img11_kinderbuch_komplex_.jpg] en rep 10
+  129 tok  ·  4.93 s  ·  Audio 2.44 s  ·  $0.0072
+  This is a German picture dictionary for children, open on the letters I,
+  J, and K! On the left page you can see words like "der Igel" for the
+  hedgehog, "die Insel" for the island, and "das Jo-Jo" for the yo-yo — and
+  did you know a yo-yo can spin so fast it looks like it is standing still?
+  On the right page the letter K brings us "der Kran," which is the big
+  crane that builders use to lift super heavy things high up into the sky
+  where no person could ever carry them alone.
+
+[img12_kinderbuch_mittel_.jpg] de warmup
+  172 tok  ·  6.59 s  ·  Audio 6.38 s  ·  $0.0082
+  Da steht auf der Seite etwas geschrieben, das ungefähr so geht: „Ein Kind,
+  das sich für Baumaschinen interessiert, kann hier beobachten, wie eine
+  Baustelle mit all ihren Fahrzeugen zum Leben erwacht." Der Kran ist das
+  Wichtigste auf einer Baustelle, denn er kann schwere Dinge heben, die kein
+  Mensch alleine tragen könnte – manchmal sogar mehrere Tonnen auf einmal!
+  Und der grüne Lastwagen bringt Steine und Sand dorthin, wo sie gebraucht
+  werden, damit die Bauarbeiter das Haus immer höher bauen können.
+
+[img12_kinderbuch_mittel_.jpg] de rep 1
+  130 tok  ·  6.64 s  ·  Audio 4.49 s  ·  $0.0076
+  Auf der Baustelle arbeiten viele Menschen zusammen, damit ein neues Haus
+  entsteht. Der große gelbe Kran hebt schwere Dinge hoch, die kein Mensch
+  alleine tragen könnte, zum Beispiel den schweren grünen Behälter voller
+  Beton. Beton ist ein besonderer Baustoff, der zuerst flüssig ist wie Brei,
+  aber wenn er trocknet, wird er hart wie Stein und hält das Haus zusammen.
+
+[img12_kinderbuch_mittel_.jpg] de rep 2
+  162 tok  ·  7.67 s  ·  Audio 6.61 s  ·  $0.0081
+  Da steht auf der Seite: "Ein Kind, das nicht mit Baumaschinen spielt, ist
+  wie ein Haus, das man bis zum großen Abzweig nicht zu Leben bringt." Der
+  Kran, den du siehst, ist ein ganz besonderes Werkzeug: Er kann schwere
+  Dinge wie Betonblöcke hochheben, die kein Mensch alleine tragen könnte.
+  Das Wort "Kran" kommt übrigens vom langen Hals des Kranichs, weil ein Kran
+  genauso lang und dünn in die Höhe ragt wie dieser schöne Vogel!
+
+[img12_kinderbuch_mittel_.jpg] de rep 3
+  106 tok  ·  6.26 s  ·  Audio 5.12 s  ·  $0.0072
+  Auf der Baustelle arbeiten ganz viele Menschen zusammen, damit ein neues
+  Haus entsteht. Der große gelbe Kran hebt schwere Dinge hoch, die kein
+  Mensch alleine tragen könnte, zum Beispiel Betonkübel oder dicke
+  Steinblöcke. Das Tolle ist: So ein Kran kann manchmal höher sein als ein
+  ganzes Hochhaus!
+
+[img12_kinderbuch_mittel_.jpg] de rep 4
+  119 tok  ·  5.54 s  ·  Audio 3.95 s  ·  $0.0074
+  Auf der Baustelle arbeiten viele Menschen zusammen, damit ein neues Haus
+  entsteht – das kann viele Monate dauern! Der große gelbe Kran hebt schwere
+  Dinge hoch, die kein Mensch alleine tragen könnte, zum Beispiel Steine
+  oder Beton. Der grüne Lastwagen bringt all das Material zur Baustelle,
+  denn ohne Nachschub könnte gar nicht weitergebaut werden.
+
+[img12_kinderbuch_mittel_.jpg] de rep 5
+  112 tok  ·  4.35 s  ·  Audio 2.72 s  ·  $0.0073
+  Auf der Baustelle arbeiten ganz viele Menschen zusammen, damit ein neues
+  Haus entsteht! Der große gelbe Kran ist dabei besonders wichtig: Er kann
+  schwere Dinge hoch in die Luft heben, die kein Mensch alleine tragen
+  könnte. Der grüne Lastwagen bringt das Baumaterial zur Baustelle, damit
+  die Arbeiter immer genug zum Bauen haben.
+
+[img12_kinderbuch_mittel_.jpg] de rep 6
+  160 tok  ·  5.79 s  ·  Audio 4.01 s  ·  $0.0080
+  Auf dem Bild steht ein großer gelber Kran, und der macht etwas ganz
+  Besonderes: Er kann schwere Dinge hoch in die Luft heben, die kein Mensch
+  alleine tragen könnte. Der grüne Lastwagen hat die Steine und das
+  Baumaterial zur Baustelle gebracht, und jetzt arbeiten viele Menschen
+  zusammen, damit aus Steinen und Balken ein echtes Haus wird. Das Spannende
+  ist, dass ein Haus von unten nach oben gebaut wird, Schicht für Schicht,
+  wie ein riesiges Puzzle aus Steinen.
+
+[img12_kinderbuch_mittel_.jpg] de rep 7
+  122 tok  ·  6.01 s  ·  Audio 3.94 s  ·  $0.0075
+  Auf der Baustelle arbeiten viele Menschen zusammen, damit ein neues Haus
+  entsteht. Der große gelbe Kran ist besonders wichtig: Er kann schwere
+  Dinge wie Steine oder Betonkübel hochheben, weil sein langer Ausleger wie
+  ein riesiger Arm funktioniert. Das Tolle daran ist, dass der Kranführer
+  ganz oben in einer kleinen Kabine sitzt und von dort alles genau sehen
+  kann!
+
+[img12_kinderbuch_mittel_.jpg] de rep 8
+  128 tok  ·  5.63 s  ·  Audio 4.35 s  ·  $0.0076
+  Auf der Baustelle arbeiten viele Menschen zusammen, damit ein neues Haus
+  entsteht – das dauert oft viele Monate! Der große gelbe Kran hebt schwere
+  Dinge hoch in die Luft, die kein Mensch alleine tragen könnte, zum
+  Beispiel Steine oder Beton. Der Text im Bild sagt, dass es dem Kind Spaß
+  macht, die Baustelle zu entdecken und all die aufregenden Dinge dort zu
+  sehen.
+
+[img12_kinderbuch_mittel_.jpg] de rep 9
+  111 tok  ·  4.46 s  ·  Audio 2.73 s  ·  $0.0073
+  Hier auf der Baustelle arbeiten viele Menschen zusammen, damit ein neues
+  Haus entsteht! Der große gelbe Kran hebt schwere Dinge hoch, die kein
+  Mensch alleine tragen könnte, zum Beispiel Steine oder Beton. Der grüne
+  Lastwagen bringt all das Material zur Baustelle, denn ohne ihn müsste man
+  alles zu Fuß schleppen!
+
+[img12_kinderbuch_mittel_.jpg] de rep 10
+  113 tok  ·  5.46 s  ·  Audio 3.77 s  ·  $0.0073
+  Auf der Baustelle arbeiten viele Menschen zusammen, damit aus einzelnen
+  Steinen ein richtiges Haus wird! Der große gelbe Kran ist besonders
+  wichtig, denn er kann schwere Dinge hochheben, die kein Mensch alleine
+  tragen könnte. Der grüne Lastwagen bringt immer wieder neues Material,
+  damit die Bauarbeiter niemals warten müssen und fleißig weiterarbeiten
+  können.
+
+[img12_kinderbuch_mittel_.jpg] en warmup
+  88 tok  ·  5.99 s  ·  Audio 4.66 s  ·  $0.0066
+  This is a building site, where workers are building a brand new house! The
+  big yellow tower with the long arm is called a crane, and it works a bit
+  like a really strong arm that can lift super heavy things high up into the
+  air. The green truck brought all the heavy stones and materials to the
+  site, because without a truck like that, the workers would have to carry
+  everything themselves, which would take forever!
+
+[img12_kinderbuch_mittel_.jpg] en rep 1
+  97 tok  ·  5.44 s  ·  Audio 3.39 s  ·  $0.0067
+  This is a building site, where workers are busy putting up a new house!
+  The big yellow crane is like a giant arm — it lifts really heavy things,
+  like that green bucket full of concrete, high up into the air so the
+  workers on top can use it. Concrete is a special mixture of sand, water
+  and cement that starts out runny like porridge but gets rock hard as it
+  dries, and that is what holds the whole building together!
+
+[img12_kinderbuch_mittel_.jpg] en rep 2
+  89 tok  ·  4.28 s  ·  Audio 2.80 s  ·  $0.0066
+  This picture shows a busy building site, and the tall yellow thing in the
+  middle is called a crane! A crane can lift super heavy things high up into
+  the air, like those big grey stone blocks, so the workers don't have to
+  carry them by hand. The green truck brings all the heavy materials to the
+  site, and together the crane and the truck are like a team that helps
+  build a whole new house from scratch!
+
+[img12_kinderbuch_mittel_.jpg] en rep 3
+  103 tok  ·  5.26 s  ·  Audio 3.55 s  ·  $0.0068
+  Das ist eine Baustelle, auf der ein großes Gebäude gebaut wird! Der gelbe
+  Kran hebt schwere Dinge hoch, die kein Mensch alleine tragen könnte – er
+  ist so stark wie viele, viele Männer zusammen. Die Bauarbeiter arbeiten
+  alle zusammen als Team, damit das Haus eines Tages fertig wird und
+  Menschen darin wohnen können.
+
+[img12_kinderbuch_mittel_.jpg] en rep 4
+  118 tok  ·  4.62 s  ·  Audio 2.47 s  ·  $0.0071
+  Das ist eine Baustelle, wo ein neues Haus gebaut wird! Der große gelbe
+  Kran kann ganz schwere Dinge hoch in die Luft heben, weil er innen starke
+  Stahlseile hat, fast wie ein riesiger Arm. Das Spannende ist: Bevor die
+  Bauarbeiter anfangen, muss jemand genau ausrechnen, wie das Haus später
+  aussehen soll, damit es nicht umfällt.
+
+[img12_kinderbuch_mittel_.jpg] en rep 5
+  115 tok  ·  5.07 s  ·  Audio 2.66 s  ·  $0.0070
+  Das ist eine Baustelle, wo ein neues Haus gebaut wird! Der große gelbe
+  Kran kann superschwere Dinge in die Luft heben, die kein Mensch alleine
+  tragen könnte, und der grüne Lastwagen bringt das Baumaterial dorthin. Das
+  Spannende ist: Bevor ein Haus fertig ist, arbeiten viele verschiedene
+  Menschen viele Monate lang daran zusammen!
+
+[img12_kinderbuch_mittel_.jpg] en rep 6
+  86 tok  ·  3.81 s  ·  Audio 2.06 s  ·  $0.0066
+  Oh, what a busy building site! That big yellow crane can lift things that
+  are way too heavy for any person — like huge buckets of wet concrete — and
+  swing them high up into the air so the builders on the upper floor can use
+  them. The truck brings all the heavy materials to the site, and without it
+  and the crane working together, building a house would take a very, very
+  long time!
+
+[img12_kinderbuch_mittel_.jpg] en rep 7
+  113 tok  ·  7.13 s  ·  Audio 5.23 s  ·  $0.0070
+  Das ist eine Baustelle, wo ein neues Haus gebaut wird! Der große gelbe
+  Kran kann ganz schwere Dinge in die Höhe heben, die kein Mensch alleine
+  tragen könnte, zum Beispiel Steine oder Beton. Der grüne Lastwagen bringt
+  all die Materialien zur Baustelle, die die Bauarbeiter brauchen, um das
+  Haus fertig zu bauen.
+
+[img12_kinderbuch_mittel_.jpg] en rep 8
+  92 tok  ·  7.03 s  ·  Audio 6.06 s  ·  $0.0067
+  What you can see here is a big construction site, and the tall yellow
+  thing in the middle is called a crane! A crane works like a really long
+  arm that can lift super heavy things — like those grey stone blocks — high
+  up into the air so the workers don't have to carry them. The people in the
+  hard hats are building a house, brick by brick, and the truck brought all
+  the materials they need to do that.
+
+[img12_kinderbuch_mittel_.jpg] en rep 9
+  127 tok  ·  8.05 s  ·  Audio 5.47 s  ·  $0.0072
+  Das ist eine Baustelle, wo ein neues Haus gebaut wird! Der große gelbe
+  Kran kann schwere Dinge hochheben, die ein Mensch niemals alleine tragen
+  könnte – stell dir vor, er hebt gerade einen riesigen Eimer mit flüssigem
+  Beton in die Luft. Der grüne Lastwagen hat die schweren Steine und das
+  Material angeliefert, denn ohne solche Lieferungen könnte gar nichts
+  gebaut werden.
+
+[img12_kinderbuch_mittel_.jpg] en rep 10
+  128 tok  ·  8.07 s  ·  Audio 5.59 s  ·  $0.0072
+  Das ist eine Baustelle, wo ein neues Haus gebaut wird! Der große gelbe
+  Kran kann ganz schwere Dinge hochheben, die kein Mensch alleine tragen
+  könnte, zum Beispiel die grüne Wanne mit Beton, die oben hängt. Der grüne
+  Lastwagen bringt Materialien zur Baustelle, und die Bauarbeiter mit ihren
+  Helmen arbeiten alle zusammen, damit das Haus eines Tages fertig wird.
+
+[img13_text_einfach_.jpg] de warmup
+  136 tok  ·  4.62 s  ·  Audio 2.37 s  ·  $0.0077
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Unten steht: „Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort „schnuppern" bedeutet, ganz tief und neugierig zu riechen –
+  so wie ein Hund, der alles mit der Nase erforscht. Weißt du, dass du mit
+  deiner Nase über zehntausend verschiedene Düfte unterscheiden kannst?
+
+[img13_text_einfach_.jpg] de rep 1
+  147 tok  ·  8.19 s  ·  Audio 5.91 s  ·  $0.0078
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Darunter liest man: „Leon schnuppert an der Blume. Sie
+  riecht gut." Das Wort „schnuppern" bedeutet, ganz tief und neugierig zu
+  schnüffeln – genau so, wie Hunde das immer machen, wenn sie etwas
+  Spannendes entdecken. Wusstest du, dass wir mit unserer Nase Tausende von
+  verschiedenen Gerüchen unterscheiden können?
+
+[img13_text_einfach_.jpg] de rep 2
+  150 tok  ·  4.99 s  ·  Audio 2.47 s  ·  $0.0079
+  Hier steht "Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Unten steht: "Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort "schnuppern" bedeutet, ganz tief und neugierig zu riechen –
+  so wie du es vielleicht auch machst, wenn frisch gebackener Kuchen aus dem
+  Ofen kommt. Unser Geruchssinn ist besonders schlau: Er kann uns sogar
+  warnen, zum Beispiel wenn etwas verbrennt!
+
+[img13_text_einfach_.jpg] de rep 3
+  125 tok  ·  7.94 s  ·  Audio 5.96 s  ·  $0.0075
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Unten liest du: „Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort „schnuppern" bedeutet, ganz vorsichtig und neugierig zu
+  riechen, so wie ein Hündchen es macht. Weißt du, dass deine Nase über
+  tausend verschiedene Düfte unterscheiden kann?
+
+[img13_text_einfach_.jpg] de rep 4
+  127 tok  ·  4.86 s  ·  Audio 2.79 s  ·  $0.0075
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Unten liest man: „Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort „schnuppern" bedeutet, ganz vorsichtig und neugierig an
+  etwas zu riechen – genau so, wie Hunde das immer machen. Weißt du, was
+  deine Lieblings-Blume riecht?
+
+[img13_text_einfach_.jpg] de rep 5
+  136 tok  ·  8.46 s  ·  Audio 7.05 s  ·  $0.0077
+  Hier steht „Riechen" – das ist einer von unseren fünf Sinnen, mit denen
+  wir die Welt entdecken! Unten liest du: „Leon schnuppert an der Blume. Sie
+  riecht gut." Das Wort „schnuppern" bedeutet, ganz tief und neugierig zu
+  riechen, so wie es Hunde machen, wenn sie etwas Spannendes entdecken.
+  Wusstest du, dass unsere Nase über tausend verschiedene Düfte
+  unterscheiden kann?
+
+[img13_text_einfach_.jpg] de rep 6
+  140 tok  ·  8.22 s  ·  Audio 6.20 s  ·  $0.0077
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt entdecken! Darunter liest man: „Leon schnuppert an der Blume. Sie
+  riecht gut." Das Wort „schnuppern" bedeutet, ganz tief und neugierig zu
+  riechen – so wie ein Hund, der etwas Spannendes erschnüffelt. Wusstest du,
+  dass unsere Nase sogar Tausende von verschiedenen Düften erkennen kann?
+
+[img13_text_einfach_.jpg] de rep 7
+  132 tok  ·  7.93 s  ·  Audio 6.21 s  ·  $0.0076
+  Hier steht "Riechen" – das ist eine unserer fünf Sinne, mit dem wir Düfte
+  wahrnehmen. Darunter steht: "Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort "schnuppern" bedeutet, ganz vorsichtig und neugierig zu
+  riechen, so wie ein Hund, der eine interessante Spur entdeckt. Wusstest
+  du, dass unsere Nase über tausend verschiedene Düfte unterscheiden kann?
+
+[img13_text_einfach_.jpg] de rep 8
+  138 tok  ·  11.49 s  ·  Audio 9.61 s  ·  $0.0077
+  Hier steht „Riechen" – das bedeutet, wir benutzen unsere Nase, um zu
+  schnuppern! Unten steht: „Leon schnuppert an der Blume. Sie riecht gut."
+  Das Wort „schnuppern" bedeutet, ganz tief und neugierig zu riechen – genau
+  wie du es vielleicht selbst schon mal bei einer Blume gemacht hast.
+  Wusstest du, dass Blumen so gut riechen, damit Schmetterlinge und Bienen
+  angelockt werden?
+
+[img13_text_einfach_.jpg] de rep 9
+  138 tok  ·  7.67 s  ·  Audio 5.52 s  ·  $0.0077
+  Hier steht „Riechen" – das ist eine unserer fünf Sinne, mit denen wir die
+  Welt erleben! Unten liest du: „Leon schnuppert an der Blume. Sie riecht
+  gut." Das Wort „schnuppern" bedeutet, ganz tief und neugierig an etwas zu
+  riechen – genau wie ein Hund, der alles mit der Nase erkundet. Weißt du,
+  dass wir mit unserer Nase tausende verschiedene Gerüche unterscheiden
+  können?
+
+[img13_text_einfach_.jpg] de rep 10
+  112 tok  ·  6.92 s  ·  Audio 5.83 s  ·  $0.0073
+  Hier steht „Riechen" – das ist einer von unseren fünf Sinnen, mit denen
+  wir die Welt entdecken! Unser Näschen kann ganz viele verschiedene Düfte
+  erkennen, zum Beispiel den süßen Duft einer Blume oder den leckeren Geruch
+  von frisch gebackenem Kuchen. Weißt du, was dein Lieblingsgeruch ist?
+
+[img13_text_einfach_.jpg] en warmup
+  105 tok  ·  4.16 s  ·  Audio 2.64 s  ·  $0.0069
+  Das Wort "Riechen" bedeutet, dass wir mit unserer Nase Dinge wahrnehmen
+  können. Leon schnuppert an der Blume, und sie riecht gut — das steht auch
+  unten auf der Seite! Unsere Nase ist so toll, dass sie tausende
+  verschiedene Gerüche erkennen kann, zum Beispiel Blumen, Kuchen oder den
+  Regen.
+
+[img13_text_einfach_.jpg] en rep 1
+  112 tok  ·  5.21 s  ·  Audio 3.74 s  ·  $0.0070
+  Das Buch heißt "Riechen" – das bedeutet, du kannst mit deiner Nase Dinge
+  wahrnehmen! Unten steht: "Leon schnuppert an der Blume. Sie riecht gut."
+  Schnuppern ist ein lustiges Wort für ganz tief und vorsichtig an etwas
+  riechen – genau so, wie ein Hund es macht, wenn er etwas Interessantes
+  findet!
+
+[img13_text_einfach_.jpg] en rep 2
+  89 tok  ·  4.23 s  ·  Audio 2.63 s  ·  $0.0066
+  This book is about smelling, which in German is called "Riechen"! It says:
+  "Leon schnuppert an der Blume. Sie riecht gut." That means: "Leon sniffs
+  the flower. It smells good." Smelling is one of your five senses, and your
+  nose can tell the difference between hundreds of different smells, like
+  flowers, food, or rain!
+
+[img13_text_einfach_.jpg] en rep 3
+  108 tok  ·  5.44 s  ·  Audio 3.72 s  ·  $0.0069
+  This page is from a German children's book, and it says "Riechen" — that
+  means "smelling"! At the bottom it says "Leon schnuppert an der Blume. Sie
+  riecht gut." — which means "Leon sniffs the flower. It smells good."
+  Smelling is one of your five senses, and did you know that your nose can
+  tell apart thousands of different smells, like flowers, freshly baked
+  bread, or rain on the ground?
+
+[img13_text_einfach_.jpg] en rep 4
+  97 tok  ·  4.78 s  ·  Audio 2.90 s  ·  $0.0067
+  This page is about smelling, which is called "Riechen" in German! It says
+  "Leon schnuppert an der Blume. Sie riecht gut." — that means Leon is
+  sniffing the flower, and it smells good. "Schnuppern" is a fun word for
+  the little sniffs you take when you want to smell something carefully,
+  just like you might do with fresh cookies or a bouquet of flowers!
+
+[img13_text_einfach_.jpg] en rep 5
+  126 tok  ·  5.21 s  ·  Audio 3.53 s  ·  $0.0072
+  Das Buch heißt "Riechen" und unten steht: "Leon schnuppert an der Blume.
+  Sie riecht gut." Das Wort "schnuppert" bedeutet, dass man ganz tief durch
+  die Nase einatmet, um einen Duft zu fühlen – genau wie du es machst, wenn
+  du an einer Blume riechst! Riechen ist einer von fünf Sinnen, mit denen
+  wir die Welt um uns herum entdecken können.
+
+[img13_text_einfach_.jpg] en rep 6
+  98 tok  ·  4.66 s  ·  Audio 2.75 s  ·  $0.0068
+  This page is about "Riechen" – that means smelling! Leon schnuppert an der
+  Blume. Sie riecht gut. – that means: Leon sniffs the flower. It smells
+  good. "Schnuppern" is a funny word for taking a little sniff with your
+  nose, like when you smell something yummy baking in the kitchen. Did you
+  know your nose can tell the difference between thousands of different
+  smells?
+
+[img13_text_einfach_.jpg] en rep 7
+  157 tok  ·  6.29 s  ·  Audio 3.75 s  ·  $0.0076
+  Hier steht "Riechen" – das bedeutet, dass wir mit unserer Nase
+  herausfinden, wie etwas riecht! Unten steht: "Leon schnuppert an der
+  Blume. Sie riecht gut." Schnuppern ist ein lustiges Wort – es bedeutet,
+  ganz tief mit der Nase einzuatmen, so wie du es vielleicht bei frisch
+  gebackenem Kuchen machst. Blumen haben einen besonderen Duft, weil sie
+  damit Bienen und Schmetterlinge anlocken – die sind dann auch gleich auf
+  dem Bild zu sehen!
+
+[img13_text_einfach_.jpg] en rep 8
+  131 tok  ·  5.10 s  ·  Audio 4.11 s  ·  $0.0072
+  Hier steht "Riechen" – das bedeutet, dass wir mit unserer Nase Dinge
+  wahrnehmen können, wie zum Beispiel den schönen Duft einer Blume. Unten
+  steht: "Leon schnuppert an der Blume. Sie riecht gut." Das tolle an Blumen
+  ist, dass sie ihren Duft benutzen, um Schmetterlinge und Bienen anzulocken
+  – genau wie den Schmetterling, den du auf dem Bild siehst!
+
+[img13_text_einfach_.jpg] en rep 9
+  116 tok  ·  4.83 s  ·  Audio 3.36 s  ·  $0.0070
+  Das Buch heißt "Riechen" – das bedeutet, mit der Nase einen Duft
+  wahrnehmen. Unten steht: "Leon schnuppert an der Blume. Sie riecht gut."
+  Schnuppern ist, wenn man ganz vorsichtig und neugierig mit der Nase
+  einatmet, um zu riechen, wie etwas duftet – genau wie du es vielleicht bei
+  einer Blume machst!
+
+[img13_text_einfach_.jpg] en rep 10
+  90 tok  ·  4.07 s  ·  Audio 2.47 s  ·  $0.0066
+  This book is about smelling, which is one of your five senses! It says
+  "Leon schnuppert an der Blume. Sie riecht gut." — that means Leon is
+  sniffing the flower and it smells nice. "Riechen" is the German word for
+  smelling, and your nose can tell the difference between thousands of
+  different smells, like flowers, fresh bread, or rain!
+
+[img14_text_komplex_.jpg] de warmup
+  157 tok  ·  5.61 s  ·  Audio 2.88 s  ·  $0.0080
+  Hier steht etwas aus einem Krimi-Buch auf Deutsch, und ich lese dir einen
+  Satz vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das
+  bedeutet, dass jemand ein Geheimnis hat und es nicht verraten will, obwohl
+  andere Leute versuchen, die Wahrheit herauszufinden. Das Wort „Geheimnis"
+  kommt übrigens vom alten deutschen Wort für „Heim", weil man früher Dinge
+  nur mit den Menschen geteilt hat, die im gleichen Haus gewohnt haben!
+
+[img14_text_komplex_.jpg] de rep 1
+  156 tok  ·  6.09 s  ·  Audio 4.14 s  ·  $0.0080
+  Hier steht etwas aus einem Krimi-Buch auf Deutsch, und ich lese dir einen
+  Teil vor: „Das ist das Problem mit Indizien – sie sind nicht stichhaltig.
+  Wir brauchen einen Zeugen, der uns sagen kann, welche Rolle Lunders bei
+  Holly Skoles Mord gespielt hat." Ein „Indiz" ist ein Hinweis, den
+  Detektive oder Richter sammeln, um herauszufinden, wer etwas Schlimmes
+  getan hat – wie ein Puzzlestück, das hilft, die Wahrheit zusammenzusetzen.
+
+[img14_text_komplex_.jpg] de rep 2
+  155 tok  ·  6.27 s  ·  Audio 4.56 s  ·  $0.0080
+  Hier steht etwas aus einem spannenden Krimi auf Deutsch, und ich lese dir
+  einen Teil vor: „Das ist das Problem mit Indizien – sie sind nicht
+  nachhaltig. Und da wir keine eidesstattliche Aussage von Lunders bekommen,
+  bis wir vor Gericht sind, wissen wir nicht, was er behaupten wird." Das
+  Wort „Indizien" bedeutet Hinweise oder Beweise, die zeigen sollen, ob
+  jemand etwas Schlimmes getan hat – wie ein Puzzlestück, das hilft, ein
+  Rätsel zu lösen.
+
+[img14_text_komplex_.jpg] de rep 3
+  156 tok  ·  5.42 s  ·  Audio 2.88 s  ·  $0.0080
+  Ich lese dir ein Stück vor: „Das ist das Problem mit Indizien – sie sind
+  nicht stichhaltig. Und da wir keine eidesstattliche Aussage von Lunders
+  bekommen, bis wir vor Gericht sind, wissen wir nicht, was er behaupten und
+  welche Theorie er aufstellen wird." Das Wort „Indizien" bedeutet Hinweise
+  oder Spuren, die zeigen könnten, dass jemand etwas getan hat – aber sie
+  beweisen es noch nicht ganz sicher, deshalb braucht man vor Gericht mehr
+  als nur Indizien.
+
+[img14_text_komplex_.jpg] de rep 4
+  127 tok  ·  4.86 s  ·  Audio 4.56 s  ·  $0.0075
+  Ich lese dir mal einen Satz vor: „Das ist das Problem mit Indizien – sie
+  sind nicht nachhaltig." Ein Indiz ist ein Hinweis, zum Beispiel ein
+  Fußabdruck im Sand, der zeigt, dass jemand dagewesen ist – aber er beweist
+  noch nicht genau, wer es war. In diesem Buch geht es offenbar um einen
+  Krimi, wo jemand herausfinden muss, wer wirklich einen Mord begangen hat.
+
+[img14_text_komplex_.jpg] de rep 5
+  126 tok  ·  5.44 s  ·  Audio 3.93 s  ·  $0.0075
+  Ich lese dir ein Stück vor: „Das ist das Problem mit Indizien – sie sind
+  nicht nachhaltig. Wir brauchen einen Zeugen, der uns sagen kann, welche
+  Rolle Lunders bei Holly Skoles Mord gespielt hat." Das Wort „Indizien"
+  bedeutet Hinweise oder Zeichen, die zeigen könnten, dass jemand etwas
+  Schlimmes getan hat – aber die noch keinen sicheren Beweis darstellen.
+
+[img14_text_komplex_.jpg] de rep 6
+  150 tok  ·  6.67 s  ·  Audio 5.16 s  ·  $0.0079
+  Hier steht etwas aus einem spannenden Krimi-Buch auf Deutsch, und ich lese
+  dir einen Teil vor: „Das ist das Problem mit Indizien – sie sind nicht
+  nachhaltig. Wir brauchen einen Zeugen, der uns sagen kann, welche Rolle
+  Lunders bei Holly Skoles Mord gespielt hat." Ein Indiz ist ein Hinweis,
+  den Detektive oder Polizisten sammeln, um herauszufinden, wer etwas
+  Schlechtes getan hat – wie ein Puzzleteil, das zur Wahrheit führt.
+
+[img14_text_komplex_.jpg] de rep 7
+  170 tok  ·  6.16 s  ·  Audio 2.73 s  ·  $0.0082
+  Hier steht ein spannender Text aus einem Krimi-Buch auf Deutsch! Ich lese
+  dir einen Teil vor: „Das ist das Problem mit Indizien – sie sind nicht
+  nachhaltig. Und da wir keine eidesstattliche Aussage von Lunders bekommen,
+  bis wir vor Gericht sind, wissen wir nicht, was er behaupten und welche
+  Theorie er aufstellen wird." Ein „Indiz" ist ein Hinweis, den die Polizei
+  sammelt, um herauszufinden, wer etwas Böses getan hat – so wie ein
+  Puzzleteil, das zur Lösung eines Rätsels beiträgt.
+
+[img14_text_komplex_.jpg] de rep 8
+  125 tok  ·  6.93 s  ·  Audio 4.51 s  ·  $0.0075
+  Ich lese dir etwas vor: „Er redet nicht. Manny Alvarez hat es schon
+  versucht." Das ist aus einem Krimi, einer spannenden Geschichte, in der
+  Detektive einen Mord aufklären wollen und nach Zeugen suchen, die ihnen
+  die Wahrheit verraten. Das Wort „Zeuge" bedeutet: jemand, der etwas
+  gesehen hat und es dann anderen erzählen kann, zum Beispiel vor Gericht.
+
+[img14_text_komplex_.jpg] de rep 9
+  146 tok  ·  7.29 s  ·  Audio 4.95 s  ·  $0.0078
+  Ich lese dir mal einen Teil vor: „Das ist das Problem mit Indizien – sie
+  sind nicht nachhaltig. Wir brauchen einen Zeugen, der uns sagen kann,
+  welche Rolle Lunders bei Holly Skoles Mord gespielt hat." Das Wort
+  „Indizien" bedeutet Hinweise oder Zeichen, die zeigen könnten, dass jemand
+  etwas Schlimmes getan hat – aber die noch keinen sicheren Beweis
+  darstellen, zum Beispiel ein Fußabdruck in der Nähe eines Tatorts.
+
+[img14_text_komplex_.jpg] de rep 10
+  138 tok  ·  5.24 s  ·  Audio 3.50 s  ·  $0.0077
+  Hier steht etwas über einen Zeugen, der sagen soll, welche Rolle jemand
+  bei einem Mord gespielt hat, und dass es nicht viel Zeit gibt. Das Wort
+  „Indizien" bedeutet Hinweise oder Spuren, die zeigen, dass jemand etwas
+  getan haben könnte, aber kein direkter Beweis sind. Das ist wie wenn du
+  siehst, dass Kekskrümel auf dem Boden liegen, aber nicht genau weißt, wer
+  den Keks gegessen hat.
+
+[img14_text_komplex_.jpg] en warmup
+  112 tok  ·  4.28 s  ·  Audio 2.20 s  ·  $0.0070
+  Das ist eine Seite aus einem Buch auf Deutsch! Ich lese dir einen Satz
+  vor: „Wir brauchen einen Zeugen, der uns sagen kann, welche Rolle Lunders
+  bei Holly Skoles Mord gespielt hat." Ein Zeuge ist jemand, der etwas
+  gesehen oder gehört hat und es dann vor Gericht erzählt, damit die
+  Wahrheit herausgefunden werden kann.
+
+[img14_text_komplex_.jpg] en rep 1
+  136 tok  ·  4.53 s  ·  Audio 2.90 s  ·  $0.0073
+  Das ist eine Seite aus einem Buch auf Deutsch, und ich lese dir einen Satz
+  daraus vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das
+  Wort „versucht" bedeutet, dass jemand etwas probiert hat, aber es
+  vielleicht nicht geschafft hat. Es klingt so, als wäre das ein spannender
+  Krimi für Erwachsene, bei dem es um ein Geheimnis geht, das jemand nicht
+  verraten möchte!
+
+[img14_text_komplex_.jpg] en rep 2
+  141 tok  ·  4.56 s  ·  Audio 2.67 s  ·  $0.0074
+  Das ist eine Seite aus einem Buch auf Deutsch, und ich lese dir einen Satz
+  daraus vor: "Er redet nicht. Manny Alvarez hat es schon versucht." Das
+  Wort "versucht" bedeutet, dass jemand etwas probiert hat, aber es
+  vielleicht nicht geschafft hat, so wie wenn du versuchst, ein schwieriges
+  Puzzle zu lösen. Es sieht aus wie ein spannender Krimi, also eine
+  Geschichte mit Geheimnissen und Rätseln, die gelöst werden müssen!
+
+[img14_text_komplex_.jpg] en rep 3
+  105 tok  ·  4.36 s  ·  Audio 2.05 s  ·  $0.0069
+  Das ist eine Seite aus einem Buch auf Deutsch! Ich lese dir einen Teil
+  vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  „Zeuge" kommt auch vor – ein Zeuge ist jemand, der etwas gesehen oder
+  gehört hat und es dann vor Gericht erzählen darf, damit die Wahrheit
+  herauskommt.
+
+[img14_text_komplex_.jpg] en rep 4
+  134 tok  ·  4.73 s  ·  Audio 2.80 s  ·  $0.0073
+  Das ist eine Seite aus einem deutschen Buch, und ich lese dir einen Satz
+  daraus vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das
+  Wort „Zeuge" kommt auch vor – ein Zeuge ist jemand, der etwas gesehen oder
+  gehört hat und es dann vor Gericht erzählt, damit die Wahrheit
+  herausgefunden werden kann. Es klingt so, als ob in dieser Geschichte
+  jemand ein großes Geheimnis hütet!
+
+[img14_text_komplex_.jpg] en rep 5
+  144 tok  ·  4.76 s  ·  Audio 2.46 s  ·  $0.0074
+  Das ist eine Seite aus einem Buch auf Deutsch, und ich lese dir einen Satz
+  vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  „versucht" bedeutet, dass jemand etwas probiert hat – so wie wenn du
+  versuchst, ein schwieriges Puzzle zu lösen, aber es noch nicht geschafft
+  hast. Das Buch erzählt eine spannende Geschichte über einen Mord und einen
+  geheimnisvollen Club – das klingt nach einem Krimi für Erwachsene!
+
+[img14_text_komplex_.jpg] en rep 6
+  102 tok  ·  3.70 s  ·  Audio 2.08 s  ·  $0.0068
+  Das ist eine Seite aus einem Buch auf Deutsch! Ich lese dir einen Satz
+  vor: "Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  "versucht" bedeutet, dass jemand etwas probiert hat, aber es hat
+  vielleicht nicht geklappt – so wie wenn du versuchst, ein schwieriges
+  Puzzle zu lösen!
+
+[img14_text_komplex_.jpg] en rep 7
+  102 tok  ·  3.80 s  ·  Audio 1.79 s  ·  $0.0068
+  Das ist eine Seite aus einem Buch auf Deutsch! Ich lese dir einen Satz
+  vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  „versucht" bedeutet, dass jemand etwas probiert hat – so wie wenn du
+  versuchst, ein schwieriges Puzzle zu lösen, aber es noch nicht ganz
+  geschafft hast.
+
+[img14_text_komplex_.jpg] en rep 8
+  128 tok  ·  4.76 s  ·  Audio 3.27 s  ·  $0.0072
+  Das ist eine Seite aus einem Buch auf Deutsch, und ich lese dir einen Satz
+  vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  „versucht" bedeutet, dass jemand etwas probiert hat, aber es vielleicht
+  nicht geschafft hat. Dieses Buch sieht aus wie eine spannende
+  Detektivgeschichte für Erwachsene, bei der es um einen Mord und einen
+  geheimen Club geht!
+
+[img14_text_komplex_.jpg] en rep 9
+  99 tok  ·  3.81 s  ·  Audio 2.26 s  ·  $0.0068
+  Das ist eine Seite aus einem Buch auf Deutsch! Ich lese dir einen Satz
+  vor: "Er redet nicht. Manny Alvarez hat es schon versucht." Das Wort
+  "versucht" bedeutet, dass jemand etwas probiert hat, also sich sehr bemüht
+  hat, etwas zu tun, aber es vielleicht nicht geschafft hat.
+
+[img14_text_komplex_.jpg] en rep 10
+  133 tok  ·  6.16 s  ·  Audio 4.02 s  ·  $0.0073
+  Das ist eine Seite aus einem deutschen Buch, und ich lese dir einen Satz
+  daraus vor: „Er redet nicht. Manny Alvarez hat es schon versucht." Das
+  Wort „Zeuge" kommt auch vor – ein Zeuge ist jemand, der etwas gesehen oder
+  gehört hat und es dann vor Gericht erzählt, damit die Wahrheit
+  herausgefunden werden kann. Es klingt so, als wäre dieses Buch eine
+  spannende Detektivgeschichte!
+
+[img15_text_mittel_.jpg] de warmup
+  184 tok  ·  6.04 s  ·  Audio 3.30 s  ·  $0.0084
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus gebratenem Lachs mit einer luftig-sahnigen Soße aus
+  Zitronensaft. Der Lachs ist ein ganz besonderer Fisch, denn er wird im
+  Meer groß, schwimmt dann aber flussaufwärts zurück dorthin, wo er als
+  kleines Fischlein geschlüpft ist. Das Wort „Schaum" im Rezept bedeutet,
+  dass man Eier und Zitronensaft so lange schlägt, bis die Mischung ganz
+  leicht und luftig wird, fast wie Seifenblasen – nur zum Essen!
+
+[img15_text_mittel_.jpg] de rep 1
+  150 tok  ·  4.95 s  ·  Audio 2.55 s  ·  $0.0079
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch! Lachs ist ein besonderer Fisch, denn er wird im Meer
+  geboren, schwimmt dann in Flüsse, und sein Fleisch ist schön orangefarben,
+  weil er kleine Krebstierchen frisst. Der Zitronenschaum ist eine fluffige
+  Soße aus Eigelb und Zitronensaft, die man aufschlägt wie Sahne – das
+  klingt ziemlich lecker, oder?
+
+[img15_text_mittel_.jpg] de rep 2
+  169 tok  ·  5.81 s  ·  Audio 3.94 s  ·  $0.0082
+  Hier steht ein Rezept auf Deutsch: „Lachssteaks mit Zitronenschaum" – das
+  ist ein Gericht aus gebratenem Lachs mit einer luftig-leichten Soße aus
+  Zitronensaft. Lachs ist ein Fisch, der in kalten Meeren und Flüssen lebt
+  und für seine orangefarbene Farbe bekannt ist, weil er viele kleine
+  Krebstiere frisst. Das Wort „Schaum" im Rezept bedeutet, dass die Soße
+  ganz leicht und luftig aufgeschlagen wird – ein bisschen wie Seifenschaum,
+  aber natürlich zum Essen!
+
+[img15_text_mittel_.jpg] de rep 3
+  161 tok  ·  5.06 s  ·  Audio 2.75 s  ·  $0.0081
+  Dieses Kochbuch zeigt ein Rezept für "Lachssteaks mit Zitronenschaum" –
+  das ist ein leckeres Gericht aus Fisch! Lachs ist ein besonderer Fisch,
+  weil er sein ganzes Leben zwischen dem Meer und dem Fluss hin- und
+  herwandert, und sein Fleisch ist schön rosa. Der "Zitronenschaum" klingt
+  wie Zauberei, aber er entsteht ganz einfach, wenn man Eier mit
+  Zitronensaft kräftig aufschlägt, bis eine luftige, fluffige Masse
+  entsteht.
+
+[img15_text_mittel_.jpg] de rep 4
+  142 tok  ·  5.14 s  ·  Audio 3.92 s  ·  $0.0078
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch mit einer luftig-schaumigen Soße aus Zitronensaft. Der
+  Lachs ist ein ganz besonderer Fisch, denn er wird im Meer groß, schwimmt
+  dann aber flussaufwärts zurück dorthin, wo er als kleines Ei lag. Die
+  Zitrone macht den Schaum schön frisch und leicht sauer, damit der Fisch
+  nicht zu schwer schmeckt.
+
+[img15_text_mittel_.jpg] de rep 5
+  157 tok  ·  6.19 s  ·  Audio 3.89 s  ·  $0.0080
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch! Lachs ist ein besonderer Fisch, der im Meer lebt, aber
+  zum Laichen – also um seine Eier abzulegen – in Flüsse schwimmt, manchmal
+  sogar Wasserfälle hinaufspringt. Der Zitronenschaum ist eine luftige Soße
+  aus Eigelb und Zitronensaft, die man mit einem Schneebesen so lange
+  schlägt, bis sie schaumig und leicht wie eine Wolke wird.
+
+[img15_text_mittel_.jpg] de rep 6
+  142 tok  ·  6.17 s  ·  Audio 4.23 s  ·  $0.0078
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch! Lachs ist ein besonderer Fisch, der rosa Fleisch hat
+  und sehr gesund ist, weil er viele gute Fettsäuren enthält, die deinem
+  Gehirn beim Denken helfen. Der Zitronenschaum ist eine fluffige Soße aus
+  Eigelb und Zitronensaft, die man aufschlägt wie Sahne – das klingt lecker,
+  oder?
+
+[img15_text_mittel_.jpg] de rep 7
+  174 tok  ·  6.00 s  ·  Audio 3.42 s  ·  $0.0082
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch mit einer luftig-sahnigen Soße aus Zitronensaft. Der
+  Lachs ist ein ganz besonderer Fisch, denn er wird im Meer groß, schwimmt
+  aber zum Laichen zurück in den Fluss, in dem er geboren wurde – manchmal
+  springt er dabei sogar Wasserfälle hoch! Das Wort „Schaum" im Rezept
+  bedeutet, dass die Soße durch Rühren ganz fluffig und leicht gemacht wird,
+  fast wie Seifenschaum, nur zum Essen.
+
+[img15_text_mittel_.jpg] de rep 8
+  159 tok  ·  5.52 s  ·  Audio 2.96 s  ·  $0.0080
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch! Lachs ist ein besonderer Fisch, der im Meer lebt und
+  für seine Wanderungen bekannt ist: Er schwimmt nämlich flussaufwärts, also
+  gegen die Strömung, um seine Eier abzulegen. Der Zitronenschaum klingt
+  spannend, oder? Er wird aus Eigelb und Zitronensaft aufgeschlagen, bis er
+  ganz luftig und schaumig wird – fast wie Magie in der Küche!
+
+[img15_text_mittel_.jpg] de rep 9
+  171 tok  ·  5.25 s  ·  Audio 2.82 s  ·  $0.0082
+  Hier steht ein Rezept auf Deutsch, und es heißt „Lachssteaks mit
+  Zitronenschaum" – das ist ein Gericht aus Fisch! Lachs ist ein besonderer
+  Fisch mit rosa Fleisch, der in kalten Flüssen und im Meer lebt und super
+  gesund ist, weil er viele gute Nährstoffe für deinen Körper hat. Der
+  Zitronenschaum klingt wie Zauber, aber er wird ganz einfach gemacht: Man
+  schlägt Eigelb mit Zitronensaft, bis es schaumig und luftig wird – fast
+  wie kleine Wolken auf dem Fisch!
+
+[img15_text_mittel_.jpg] de rep 10
+  137 tok  ·  6.61 s  ·  Audio 6.60 s  ·  $0.0077
+  Hier steht ein Rezept für „Lachssteaks mit Zitronenschaum" – das ist ein
+  Gericht aus Fisch! Lachs ist ein besonderer Fisch, denn er wird im Meer
+  geboren, schwimmt dann in Flüsse, und sein Fleisch ist schön orange-rosa.
+  Der Zitronenschaum klingt spannend: dabei werden Eigelb und Zitronensaft
+  so lange geschlagen, bis eine luftige, schaumige Soße entsteht – fast wie
+  Magie!
+
+[img15_text_mittel_.jpg] en warmup
+  134 tok  ·  4.45 s  ·  Audio 2.61 s  ·  $0.0073
+  Das ist ein Kochbuch auf Deutsch, und die Seite zeigt ein Rezept namens
+  "Lachssteaks mit Zitronenschaum". Ein Lachs ist ein großer, pinker Fisch,
+  der in Flüssen und im Meer lebt und besonders lecker und gesund ist. Der
+  "Zitronenschaum" ist eine fluffige Soße aus Zitronensaft und Eiern, die
+  man schlägt, bis sie so leicht und luftig wird wie eine kleine Wolke!
+
+[img15_text_mittel_.jpg] en rep 1
+  147 tok  ·  4.98 s  ·  Audio 2.80 s  ·  $0.0075
+  Das ist ein Kochbuch auf Deutsch, und die Seite zeigt ein Rezept namens
+  "Lachssteaks mit Zitronenschaum". Ein Lachssteak ist ein Stück vom Lachs,
+  das ist ein pinker Fisch, der im kalten Meer lebt. Das Besondere an diesem
+  Rezept ist der "Zitronenschaum" – das ist eine luftige, fluffige Soße aus
+  Zitronensaft und Eiern, die man aufschlägt wie Sahne, damit sie ganz
+  leicht und schaumig wird!
+
+[img15_text_mittel_.jpg] en rep 2
+  119 tok  ·  4.15 s  ·  Audio 3.63 s  ·  $0.0071
+  Das ist ein Kochbuch auf Deutsch, und oben steht der Name des Rezepts:
+  "Lachssteaks mit Zitronenschaum." Ein Lachssteak ist ein Stück vom Lachs,
+  das ist ein pinker Fisch, der in kalten Meeren schwimmt. Und
+  Zitronenschaum ist eine fluffige Soße aus Zitronensaft, die man dazu isst
+  – klingt lecker, oder?
+
+[img15_text_mittel_.jpg] en rep 3
+  134 tok  ·  4.43 s  ·  Audio 2.96 s  ·  $0.0073
+  Das ist ein Kochbuch auf Deutsch, und der Titel des Rezepts heißt
+  "Lachssteaks mit Zitronenschaum". Ein Lachssteak ist ein dickes Stück vom
+  Lachs, das ist ein Fisch mit rosa Fleisch, der in kalten Meeren lebt. Und
+  Zitronenschaum ist eine luftige, fluffige Soße aus Zitronensaft und Eiern,
+  die man über den Fisch gibt, damit er besonders lecker schmeckt!
+
+[img15_text_mittel_.jpg] en rep 4
+  132 tok  ·  4.45 s  ·  Audio 2.74 s  ·  $0.0073
+  Das ist ein Kochbuch auf Deutsch, und die Überschrift heißt "Lachssteaks
+  mit Zitronenschaum"! Ein Lachssteak ist ein Stück vom Lachs, das ist ein
+  pinker Fisch, der in kalten Meeren und Flüssen lebt. Und "Zitronenschaum"
+  ist eine fluffige, luftige Soße aus Zitronensaft, die man über den Fisch
+  gießt, damit er besonders lecker schmeckt!
+
+[img15_text_mittel_.jpg] en rep 5
+  141 tok  ·  4.65 s  ·  Audio 2.77 s  ·  $0.0074
+  Das ist ein Kochbuch auf Deutsch, und die Seite zeigt ein Rezept namens
+  "Lachssteaks mit Zitronenschaum". Ein Lachssteak ist ein Stück vom Lachs,
+  das ist ein pinker Fisch, der im Meer lebt und sehr lecker und gesund ist.
+  Und "Zitronenschaum" ist eine fluffige Soße aus Zitronensaft und Eiern,
+  die man dazu isst – stell dir vor wie eine kleine gelbe Wolke auf dem
+  Fisch!
+
+[img15_text_mittel_.jpg] en rep 6
+  127 tok  ·  4.37 s  ·  Audio 2.49 s  ·  $0.0072
+  Das ist ein Rezept auf Deutsch, und es heißt "Lachssteaks mit
+  Zitronenschaum"! Ein Lachs ist ein großer rosa Fisch, der im Meer und in
+  Flüssen lebt und sehr lecker und gesund ist. Der Zitronenschaum ist eine
+  fluffige Soße aus Zitronensaft und Eiern, die man aufschlägt, bis sie
+  schaumig wird, fast wie Seifenschaum, nur zum Essen!
+
+[img15_text_mittel_.jpg] en rep 7
+  126 tok  ·  4.48 s  ·  Audio 2.53 s  ·  $0.0072
+  Das ist ein Rezept auf Deutsch, und es heißt "Lachssteaks mit
+  Zitronenschaum"! Ein Lachs ist ein großer, pinker Fisch, der in kalten
+  Flüssen und im Meer lebt und besonders lecker und gesund ist. Der
+  "Zitronenschaum" ist eine fluffige Soße aus Zitronensaft und Eiern, die
+  man aufschlägt wie Sahne, damit sie schaumig und leicht wird.
+
+[img15_text_mittel_.jpg] en rep 8
+  128 tok  ·  4.27 s  ·  Audio 2.74 s  ·  $0.0072
+  Das ist ein Kochbuch auf Deutsch, und der Titel des Rezepts lautet
+  „Lachssteaks mit Zitronenschaum". Ein Lachssteak ist ein Stück vom Lachs,
+  das ist ein pinker Fisch, der im kalten Meer lebt und sehr lecker und
+  gesund ist. Zitronenschaum ist eine luftige, fluffige Soße aus
+  Zitronensaft, die man über den Fisch gibt, damit er noch besser schmeckt!
+
+[img15_text_mittel_.jpg] en rep 9
+  124 tok  ·  4.38 s  ·  Audio 3.73 s  ·  $0.0071
+  Das ist ein Kochbuch auf Deutsch, und es zeigt ein Rezept namens
+  "Lachssteaks mit Zitronenschaum." Ein Lachs ist ein großer rosa Fisch, der
+  in kalten Flüssen und im Meer lebt und als sehr gesundes Essen gilt. Das
+  Wort "Schaum" bedeutet, dass die Zitronensauce ganz luftig und leicht
+  aufgeschlagen wird, fast wie eine Wolke aus Geschmack!
+
+[img15_text_mittel_.jpg] en rep 10
+  165 tok  ·  5.28 s  ·  Audio 2.73 s  ·  $0.0078
+  Das ist ein Kochbuch auf Deutsch, und die Überschrift heißt "Lachssteaks
+  mit Zitronenschaum". Ein Lachssteak ist ein Stück vom Lachs, das ist ein
+  pinker Fisch, der im Meer lebt und sehr lecker und gesund ist. Der
+  Zitronenschaum ist eine fluffige Soße aus Zitronensaft und Eiern, die man
+  dazu serviert, und "Schaum" nennt man das, weil man die Soße so lange
+  schlägt, bis sie ganz luftig und schaumig wird, wie Seifenblasen auf dem
+  Teller!
