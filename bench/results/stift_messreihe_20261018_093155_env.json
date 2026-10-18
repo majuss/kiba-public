@@ -1,0 +1,31 @@
+{
+  "beginn": "2026-10-18T09:31:56+02:00",
+  "pen_build": "Oct 14 2026 20:46:28",
+  "pen_ip": "192.168.1.169",
+  "server": "http://192.168.1.216:5001",
+  "backend_info": {
+    "backend": "cloud",
+    "model": "claude-sonnet-4-6",
+    "onprem_url": "http://192.168.1.235:8080"
+  },
+  "bilder": [
+    "alltag einfach.jpg",
+    "alltag komplex.jpg",
+    "alltag mittel.jpg",
+    "bilderbuch einfach.jpg",
+    "bilderbuch komplex.jpg",
+    "bilderbuch mittel.jpg",
+    "katalog einfach.jpg",
+    "katalog komplex.jpg",
+    "katalog mittel.jpg",
+    "kinderbuch einfach.jpg",
+    "kinderbuch komplex.jpg",
+    "kinderbuch mittel.jpg",
+    "text einfach.jpg",
+    "text komplex.jpg",
+    "text mittel.jpg"
+  ],
+  "wdh": 2,
+  "settle_s": 2.5,
+  "ausloesung": "POST /api/capture (wie Loslassen des Tasters)"
+}
