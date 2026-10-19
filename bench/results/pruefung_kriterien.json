@@ -1,5 +1,5 @@
 {
-  "beschreibung": "Einzelkriterien je bewerteter Antwort (Stufe 2 des Bewertungsprotokolls). Vorbereitet von Claude Code, vom Autor zu bestätigen. Zuordnung über die SHA-256-Prüfsumme des Antworttexts wie in bewertung_qualitaet.json.",
+  "beschreibung": "Einzelkriterien je bewerteter Antwort (Stufe 2 des Bewertungsprotokolls). Vorbereitet von Claude Code, vom Autor am 19.10.2026 bestätigt. Zuordnung über die SHA-256-Prüfsumme des Antworttexts wie in bewertung_qualitaet.json.",
   "regel": "Semantisch korrekt ist eine lesbare Antwort ohne Befund. Ein Befund ist ein falsch benanntes Motiv, ein sinnentstellend wiedergegebener oder erfundener Text, eine Aussage, die dem Bild oder einer Quelle widerspricht, oder eine als Tatsache dargestellte Angabe, die keine Quelle stützt. Kleine Abweichungen im Wortlaut, als Vermutung formulierte Aussagen, kindgerechte Vereinfachungen und Deutungen der Bildgeschichte sind Hinweise und kein Befund.",
   "form": {
     "lesbar": "durchgehend lesbarer Text",

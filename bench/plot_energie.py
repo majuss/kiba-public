@@ -104,9 +104,9 @@ def main() -> int:
     label style={{font=\small}}, tick label style={{font=\footnotesize}},
 ]
 % Spannweite je Sekunde
-\addplot[draw=none, name path=oben] table[x=t, y=pmax] {{figures/energie_verlauf.dat}};
-\addplot[draw=none, name path=unten] table[x=t, y=pmin] {{figures/energie_verlauf.dat}};
-\addplot[blue!12] fill between[of=oben and unten];
+\addplot[draw=none, name path=oben, forget plot] table[x=t, y=pmax] {{figures/energie_verlauf.dat}};
+\addplot[draw=none, name path=unten, forget plot] table[x=t, y=pmin] {{figures/energie_verlauf.dat}};
+\addplot[blue!12, area legend] fill between[of=oben and unten];
 \addlegendentry{{Spannweite je Sekunde}}
 
 % Median je Sekunde
@@ -119,14 +119,15 @@ def main() -> int:
 \addlegendimage{{red!70!black, dashed, line width=0.7pt}}
 \addlegendentry{{Leerlauf {de(leer_med)}\,W}}
 
-\node[anchor=west, font=\footnotesize, text=blue!70!black]
-    at (axis cs:{t_ende/60*0.55:.2f},{last_med+0.55:.2f}) {{Median unter Last {de(last_med)}\,W}};
+% Beschriftung unterhalb der Kurve, dort liegen keine Messpunkte
+\node[anchor=north, font=\footnotesize, text=blue!70!black]
+    at (axis cs:{t_ende/60*0.55:.2f},{last_med-0.45:.2f}) {{Median unter Last {de(last_med)}\,W}};
 
 % Beginn des Benchmarks
 \draw[gray, dotted, line width=0.7pt]
     (axis cs:{t_start/60:.3f},3) -- (axis cs:{t_start/60:.3f},7.2);
-\node[anchor=south west, font=\footnotesize, text=gray!60!black, rotate=90]
-    at (axis cs:{t_start/60:.3f},3.15) {{Benchmark startet}};
+\node[anchor=north west, font=\footnotesize, text=gray!60!black, fill=white, inner sep=1pt]
+    at (axis cs:{t_start/60+0.15:.3f},7.1) {{Start des Benchmarks}};
 \end{{axis}}
 \end{{tikzpicture}}
 \caption[Leistungsaufnahme des Edge-Pfads]{{Leistungsaufnahme des Edge-Aufbaus

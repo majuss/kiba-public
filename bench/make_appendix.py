@@ -458,9 +458,11 @@ def write_criteria_table(out_dir: Path) -> Path | None:
                 first += rf"\newline Lauf {p['lauf']}"
             b = by_sha.get((arch, p["antwort_sha256"]), {})
             value = RATING_LABEL.get(b.get("bewertung", ""), "")
-            if b.get("quelle") == "claude-code" and b.get("bewertung_autor"):
+            if b.get("bewertung_autor") and b["bewertung_autor"] != b.get("bewertung"):
+                # Abwertung nach der Kriterienprüfung. Unbestätigt mit Stern.
+                star = "*" if b.get("quelle") == "claude-code" else ""
                 verdict = (RATING_LABEL[b["bewertung_autor"]] + r" $\rightarrow$ "
-                           + value + "*")
+                           + value + star)
             else:
                 verdict = value
             items = ([("Befund", f) for f in p["befunde"]]
@@ -479,7 +481,8 @@ def write_criteria_table(out_dir: Path) -> Path | None:
                r"lesbar. \textit{Befund} heißt, die Antwort gilt als nicht "
                r"semantisch korrekt. \textit{Hinweis} heißt, die Stelle ist "
                r"ungenau, begründet nach der Regel aber keinen Befund. Vorbereitet von "
-               r"Claude Code, mit * markierte Urteile sind Vorschläge.")
+               r"Claude Code und vom Autor bestätigt. Ein Pfeil zeigt die Abwertung des "
+               r"Gesamturteils nach der Prüfung.")
     lines = [criteria_head(caption, "kriterien_befunde")] + rows + [r"\end{longtable}", ""]
     path = out_dir / "kriterien_befunde.tex"
     path.write_text("\n".join(lines), encoding="utf-8")
